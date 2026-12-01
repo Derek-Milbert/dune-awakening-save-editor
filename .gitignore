@@ -2,6 +2,8 @@
 backups/
 # old standalone recipe picker, not part of the editor
 /index.html
+# per-account data (what this account owns) - never commit
+local/
 __pycache__/
 *.pyc
 *.editor_tmp

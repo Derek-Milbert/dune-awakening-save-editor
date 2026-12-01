@@ -3,12 +3,13 @@ rebuilds every catalogue in data/ and the icon images in web/icons/, and flags w
 
 usage: python tools/update_game_data.py --retoc <retoc.exe> --paks <...\\DuneSandbox\\Content\\Paks> --work <scratch dir>
            [--previous <dir with the previous data/*.json>] [--old-save <game.db> --new-save <game.db>] [--build N] [--date YYYY-MM-DD]
-           [--skip-extract]
+           [--protect-save <game.db> ...] [--skip-extract]
 
 --previous   a copy of data/ from before the update (e.g. `git show HEAD:data/items.json` into a folder); entries that are not in it
              get "new": 1. Without it nothing is flagged.
 --old-save / --new-save   two saves from before / after the update; trait ("keystone") ids that only the new save has are flagged
              new (the game adds them to the save's specialization table when it first loads the save).
+--protect-save   a real save whose entries must never be removed by the WIP filter (repeatable; see tools/filter_wip.py)
 --skip-extract   reuse the files already in --work (re-run the builders only).
 Needs Pillow (pip install pillow) for the icons. data/skills.json is not rebuilt here (it is derived from a save: see
 tools/build_skills_data.py)."""
@@ -56,6 +57,10 @@ def main(a):
     run(PY, os.path.join(HERE, 'build_customization_data.py'), x, os.path.join(loc, 'ST_Localization_Items.json'))
     run(PY, os.path.join(HERE, 'build_keystone_data.py'), content, loc)
     run(PY, os.path.join(HERE, 'build_recipe_data.py'), os.path.join(content, 'Systems'), *(['--previous', os.path.join(prev, 'recipes.json')] if prev else []))
+    wip = [PY, os.path.join(HERE, 'filter_wip.py')]
+    for i, x in enumerate(a):
+        if x == '--protect-save': wip += ['--protect-save', a[i + 1]]
+    run(*wip)                                   # drop unfinished / placeholder entries (never ones a real save holds)
     enrich = [PY, os.path.join(HERE, 'enrich_catalogues.py')]
     if prev: enrich += ['--previous', prev]
     if opt('--old-save'): enrich += ['--old-save', opt('--old-save')]

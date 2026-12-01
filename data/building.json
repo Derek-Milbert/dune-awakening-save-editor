@@ -2761,16 +2761,6 @@
 "named": true,
 "i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
-"MTX_Atre_TeaSet_Patent": {
-"name": "XX_REMOVE",
-"desc": "",
-"pieces": [
-"MTX_Atre_TeaSet_LowerBar_Placeable",
-"MTX_Atre_TeaSet_UpperBar_Placeable"
-],
-"named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
-},
 "MTX_Atre_TeaSet_Patent2": {
 "name": "Contemplation Sofa and Chair Set",
 "desc": "A sofa and chair set in the style of the Contemplation Tea House.",
@@ -2797,16 +2787,6 @@
 "pieces": [
 "MTX_Atre_TeaSet_Table_Placeable",
 "MTX_Atre_TeaSet_TeaService_Placeable"
-],
-"named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
-},
-"MTX_MovieTeaser_Patent": {
-"name": "NA_MovieTeaser_Patent_Name",
-"desc": "NA_MovieTeaser_Patent_shortdesc",
-"pieces": [
-"MTX_MovieTeaser_FirePlace_Placeable",
-"MTX_Env_Prop_MovieTeaser_Throne_Placeable"
 ],
 "named": true,
 "i": "T_UI_IconPlacChoamWatercisternSmall01I_D"

@@ -305,3 +305,6 @@ label.chk { display: inline-flex; align-items: center; gap: 7px; font-size: 13px
 
 .kind.store { color: var(--bad); font-weight: 600; }
 .tbtn { margin-top: 8px; }
+
+.kind.own { color: var(--ok); font-weight: 600; } .kind.prem { color: var(--muted); font-weight: 600; }
+ul.cl { margin: 6px 0 0; padding-left: 18px; font-size: 13px; } ul.cl li { margin: 3px 0; }

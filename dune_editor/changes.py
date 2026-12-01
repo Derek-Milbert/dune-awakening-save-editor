@@ -2,7 +2,7 @@
 The original save is kept as a second SQLite file by savefile.Save, so a diff is just two snapshots."""
 from __future__ import annotations
 
-from . import editors
+from . import editors, ownership
 from .editors import load_json
 
 _MAX_LINES = 40
@@ -45,6 +45,7 @@ def summary(conn):
         'backpack': [len([i for i in bp['items'] if i['slot'] < (bp['max_items'] or 10 ** 9)]), bp['max_items']] if bp else [0, 0],
         'items': len(snap['items']),
         'meta': load_json('meta.json'),
+        'ownership': ({'skins': len(o.get('skins', [])), 'building': o['building'] if o.get('building') == 'all' else len(o.get('building', [])), 'taken': o.get('taken')} if (o := ownership.load()) else None),
     }
 
 

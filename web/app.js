@@ -117,7 +117,7 @@ const meter = p => h('div', { class: 'meter' }, h('i', { style: `width:${p}%` })
 const icon = svgText => { const s = h('span', { class: 'ico' }); s.innerHTML = svgText; return s; };
 async function renderOverview(v) {
   if (!S.skills) S.skills = await api('/api/skills');
-  const [sum, chg] = await Promise.all([api('/api/summary'), api('/api/changes')]);
+  const [sum, chg, cl] = await Promise.all([api('/api/summary'), api('/api/changes'), api('/api/cleanup')]);
   const ov = S.st.overview, sk = S.skills.state;
   const sol = ov.currency.find(c => c.id === 0).balance, scr = ov.currency.find(c => c.id === 1).balance;
   const inp = (id, val, max = 2000000000) => h('input', { type: 'number', id, value: val, min: 0, max, step: 1 });
@@ -172,11 +172,30 @@ async function renderOverview(v) {
       await api('/api/skills', { total_points: +$('inTot').value, unspent_points: +$('inUns').value, total_xp: +$('inXp').value });
       S.skills = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.');
     }) }, 'Apply'), h('span', { class: 'note', style: 'flex:1;min-width:200px' }, `Level = total skill points + 1 (now LVL ${sk.total_points + 1}). Unspent points are separate from skill ranks.`)));
+  const own = sum.ownership;
+  const ownPanel = h('div', { class: 'panel' }, h('h3', { class: 'ph' }, 'Premium items you own'),
+    own ? h('p', { class: 'note', style: 'margin:0 0 12px' }, `Recorded ${own.taken}: ${fmt(own.skins)} premium skins and swatches; building sets: ${own.building === 'all' ? 'all owned' : fmt(own.building) + ' premium sets'}. Premium (MTX) items are tagged owned / not owned in the Skins and Building tabs.`)
+        : h('p', { class: 'note', style: 'margin:0 0 12px' }, 'The MTX prefix covers purchases, gifts, DLC and event rewards, so ownership is read from your save: the game removes premium skins your account does not own when it loads a save. Record what your save holds now to tag items as owned.'),
+    h('button', { class: 'btn', onclick: guard(async () => {
+      const all = h('input', { type: 'checkbox' });
+      if (!await ask('Record the premium items you own?', [h('p', {}, 'Uses the save as it was when you opened it (not your staged edits). Best done on a save the game has loaded since your last edits.'),
+        h('label', { class: 'chk' }, all, 'I own every building set the game offers')], 'Record')) return;
+      await api('/api/ownership', { all_building: all.checked }); S.cust = null; S.building = null; await refreshState(); render(); toast('Recorded. Premium items are now tagged owned / not owned.');
+    }) }, own ? 'Record again' : 'Record what I own'));
+  const clGroups = [['building', 'Building sets'], ['skins', 'Skins & swatches'], ['items', 'Inventory items'], ['recipes', 'Recipes']].filter(([k]) => cl[k] && cl[k].length);
+  const cleanup = h('div', { class: 'panel' }, h('h3', { class: 'ph' }, 'Cleanup'),
+    cl.total ? [h('p', { class: 'note', style: 'margin:0 0 10px' }, `Your save holds ${cl.total} unfinished / test entr${cl.total === 1 ? 'y' : 'ies'} (placeholder names such as XX_ / PH_ / NOTUSED).`),
+      ...clGroups.map(([k, label]) => h('details', { class: 'dmore' }, h('summary', {}, `${label} (${cl[k].length})`), h('ul', { class: 'cl' }, cl[k].map(x => h('li', {}, `${x.name} `, h('code', {}, x.id)))))),
+      h('button', { class: 'btn primary', style: 'margin-top:12px', onclick: guard(async () => {
+        if (!await ask('Remove these entries from your save?', h('p', {}, `${cl.total} entries are staged for removal; nothing changes in the game until you write.`), 'Stage removal')) return;
+        await api('/api/cleanup', {}); S.cust = S.building = S.inv = S.recipes = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.');
+      }) }, `Remove ${cl.total} from my save`)]
+      : h('p', { class: 'note', style: 'margin:0' }, 'No unfinished or test entries found in your save.'));
   const save = h('details', { class: 'panel savebox' }, h('summary', {}, 'Save file'), h('dl', { class: 'kv', style: 'margin-top:12px' },
     h('dt', {}, 'File'), h('dd', {}, S.st.open), h('dt', {}, 'Character'), h('dd', {}, `${ov.name} (${ov.funcom_id})`), h('dt', {}, 'Steam ID'), h('dd', {}, ov.platform_id)));
 
   v.replaceChildren(hero, ...(whatsNew ? [h('h2', { class: 'sect' }, 'New in this update'), whatsNew] : []), h('h2', { class: 'sect' }, 'Your collection'), grid, h('h2', { class: 'sect' }, 'Pending changes'),
-    h('div', { class: 'dash' }, changes, h('div', { class: 'stack' }, level, save)));
+    h('div', { class: 'dash' }, changes, h('div', { class: 'stack' }, level, ownPanel, cleanup, save)));
 }
 
 /* ------------------------------------------------------------------ skills */
@@ -419,6 +438,7 @@ async function renderBuilding(v) {
   const P = S.bPending, cat = S.building.catalog, F = S.bFilter = S.bFilter || { q: '', show: 'all', group: 'all' };
   const dirty = JSON.stringify([...P.sets].sort()) !== JSON.stringify([...S.building.sets].sort()) || JSON.stringify(P.pieces) !== JSON.stringify(S.building.pieces);
   const have = new Set(P.sets), q = F.q.trim().toLowerCase();
+  const bOwn = S.building.ownership || {}, isPrem = id => /^(MTX_|MKT_|TMobile)/i.test(id), bOwned = id => bOwn.building === 'all' || (bOwn.building || []).includes(id);
   const all = Object.entries(cat.sets).map(([id, s]) => ({ id, ...s, group: bGroup(id) }));
   const shown = all.filter(s => (!F.onlyNew || s.new) && (F.show === 'all' || (F.show === 'have') === have.has(s.id)) && (F.group === 'all' || s.group === F.group)
     && (!q || s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q) || s.pieces.some(p => (cat.pieces[p] || p).toLowerCase().includes(q))));
@@ -431,7 +451,7 @@ async function renderBuilding(v) {
     F.q = search.value; clearTimeout(S.bT);
     S.bT = setTimeout(async () => { await renderBuilding(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(F.q.length, F.q.length); }, 250);
   });
-  const card = s => ctile(have.has(s.id), `${s.name}\n${s.id}`, [h('div', { class: 'nm' }, s.name), h('div', { class: 'meta' }, `${s.pieces.length} piece${s.pieces.length === 1 ? '' : 's'}` + (s.desc ? ' \u00b7 ' + s.desc : '')),
+  const card = s => ctile(have.has(s.id), `${s.name}\n${s.id}`, [h('div', { class: 'nm' }, s.name), h('div', { class: 'meta' }, `${s.pieces.length} piece${s.pieces.length === 1 ? '' : 's'}` + (s.desc ? ' \u00b7 ' + s.desc : ''), isPrem(s.id) ? h('span', { class: 'kind ' + (!bOwn.taken ? 'prem' : bOwned(s.id) ? 'own' : 'store') }, !bOwn.taken ? ' \u00b7 Premium' : bOwned(s.id) ? ' \u00b7 Premium \u00b7 owned' : ' \u00b7 Premium \u00b7 not owned') : null),
     s.pieces.length ? h('details', {}, h('summary', { class: 'meta' }, 'Pieces'), h('div', { class: 'meta' }, s.pieces.map(p => cat.pieces[p] || p).join(' \u00b7 '))) : null], () => toggle(s.id), s.i, s.new);
   const setAll = (es, on) => { const ids = new Set(es.map(x => x.id)); P.sets = on ? [...new Set([...P.sets, ...ids])] : P.sets.filter(x => !ids.has(x)); renderBuilding(v); };
   const newPieces = h('details', { class: 'panel', style: 'margin-top:22px' }, h('summary', {}, `“New piece” markers in your save (${P.pieces.length}) — advanced`),
@@ -471,8 +491,9 @@ async function renderCustom(v) {
   const orig = new Set(S.cust.owned), q = F.q.trim().toLowerCase();
   const dirty = P.size !== orig.size || [...P].some(x => !orig.has(x));
   const known = new Set(cat.map(e => e.id)), unknown = [...P].filter(x => !known.has(x));
-  const unlockOf = S.cust.unlock || {}, isStore = id => /^(MTX_|TMobile)/.test(id);
-  const shown = cat.filter(e => (!F.onlyNew || e.new) && (F.kind === 'all' || e.kind === F.kind) && (F.domain === 'all' || e.domain === F.domain)
+  const unlockOf = S.cust.unlock || {}, own = S.cust.ownership || {}, ownSkins = new Set(own.skins || []), hasOwn = !!own.taken;
+  const isPrem = id => /^(MTX_|MKT_|TMobile)/i.test(id);
+  const shown = cat.filter(e => (!F.onlyNew || e.new) && !(F.hideUnowned && hasOwn && isPrem(e.id) && !ownSkins.has(e.id)) && (F.kind === 'all' || e.kind === F.kind) && (F.domain === 'all' || e.domain === F.domain)
     && (F.show === 'all' || (F.show === 'have') === P.has(e.id)) && (!q || e.name.toLowerCase().includes(q) || e.id.toLowerCase().includes(q) || slotLabel(e).toLowerCase().includes(q)));
   const inDomain = d => cat.filter(e => d === 'all' || e.domain === d);
   const toggle = id => { if (P.has(id)) P.delete(id); else P.add(id); renderCustom(v); };
@@ -484,8 +505,10 @@ async function renderCustom(v) {
     S.cT = setTimeout(async () => { await renderCustom(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(F.q.length, F.q.length); }, 250);
   });
   const card = e => ctile(P.has(e.id), `${e.name}\n${e.id}${e.desc ? '\n' + e.desc : ''}`, [h('div', { class: 'nm' }, e.name),
-    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)), isStore(e.id) ? h('span', { class: 'kind store', title: 'Store item: the game removes these again unless your account owns them' }, ' \u00b7 Store') : null),
-    unlockOf[e.id] ? h('button', { class: 'btn sm tbtn', title: 'Adds the in-game unlock item for this skin to your backpack (staged)', onclick: guard(async () => {
+    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)), isPrem(e.id) ? h('span', { class: 'kind ' + (!hasOwn ? 'prem' : ownSkins.has(e.id) ? 'own' : 'store'),
+      title: !hasOwn ? 'Premium (MTX) item: the game removes premium skins that your account does not own' : ownSkins.has(e.id) ? 'Premium item your account owns' : 'Premium item your account does not own: the game removes it again when it loads the save' },
+      !hasOwn ? ' \u00b7 Premium' : ownSkins.has(e.id) ? ' \u00b7 Premium \u00b7 owned' : ' \u00b7 Premium \u00b7 not owned') : null),
+    unlockOf[e.id] && (!isPrem(e.id) || ownSkins.has(e.id)) ? h('button', { class: 'btn sm tbtn', title: 'Adds the in-game unlock item for this skin to your backpack (staged)', onclick: guard(async () => {
       await api('/api/inventory', { ops: [{ op: 'add', inv: S.cust.backpack, template: unlockOf[e.id], qty: 1 }] }); S.inv = null; await refreshState();
       toast(`Added the “${e.name}” unlock item to your backpack (staged). Write to game, then use it in the game.`); renderCustom(v);
     }) }, 'Get unlock item') : null], () => toggle(e.id), e.i, e.new);
@@ -498,9 +521,8 @@ async function renderCustom(v) {
       h('span', {}, dirty ? 'Customisation changes pending' : `${cat.filter(e => P.has(e.id)).length} of ${cat.length} skins & swatches unlocked`), h('span', { style: 'margin-left:auto' }),
       h('button', { class: 'btn', disabled: !dirty, onclick: () => { S.cust = null; renderCustom(v); } }, 'Revert'),
       h('button', { class: 'btn primary', disabled: !dirty, onclick: guard(async () => {
-        const store = [...P].filter(x => !orig.has(x) && isStore(x));
-        if (store.length && !await ask('Store items are usually removed by the game', [h('p', {}, `${store.length} of the skins you ticked are store (MTX) items. The game checks them against your account when it loads the save and removes the ones you don't own, so they will most likely disappear again.`),
-          h('p', {}, 'Better: use “Get unlock item” on the tile (or add the item in the Inventory tab) and use that item in the game.')], 'Apply anyway')) return;
+        const store = [...P].filter(x => !orig.has(x) && isPrem(x) && !ownSkins.has(x));
+        if (store.length && !await ask('Premium items you do not own are removed by the game', [h('p', {}, `${store.length} of the skins you ticked are premium (MTX) items that your account does not own${hasOwn ? '' : ' (as far as this editor knows: record what you own on the Overview first)'}. The game checks them against your account when it loads the save and removes the ones you do not own, so they will most likely disappear again.`)], 'Apply anyway')) return;
         await api('/api/customization', { owned: [...P] }); S.cust = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.'); }) }, 'Apply')),
       h('div', { class: 'row', style: 'margin-top:12px' }, search,
         h('button', { class: 'btn sm', onclick: () => bulk(true) }, `Unlock all shown (${shown.length})`), h('button', { class: 'btn sm', onclick: () => bulk(false) }, 'Lock all shown')),
@@ -510,7 +532,8 @@ async function renderCustom(v) {
         chip('Skins & swatches', F.kind === 'all', () => { F.kind = 'all'; renderCustom(v); }), chip('Skins only', F.kind === 'skin', () => { F.kind = 'skin'; renderCustom(v); }), chip('Swatches only', F.kind === 'swatch', () => { F.kind = 'swatch'; renderCustom(v); }),
         h('span', { style: 'width:14px' }),
         chip('All', F.show === 'all', () => { F.show = 'all'; renderCustom(v); }), chip('Unlocked', F.show === 'have', () => { F.show = 'have'; renderCustom(v); }), chip('Locked', F.show === 'no', () => { F.show = 'no'; renderCustom(v); }), h('span', { style: 'width:14px' }),
-        chip(`New (${cat.filter(e => e.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderCustom(v); }))),
+        chip(`New (${cat.filter(e => e.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderCustom(v); }),
+        ...(hasOwn ? [chip(`Hide premium I do not own (${cat.filter(e => isPrem(e.id) && !ownSkins.has(e.id)).length})`, !!F.hideUnowned, () => { F.hideUnowned = !F.hideUnowned; renderCustom(v); })] : []))),
     aboutBox('Catalogue read from the game files: every skin (mesh / material variant) and swatch (dye pack) for armor, stillsuits, weapons, vehicles and placeables. Unlocking adds the entry to your customisation library. Store (MTX) skins are re-checked by the game against your account and are removed again when you do not own them: for those use “Get unlock item”, which puts the game’s own unlock consumable in your backpack. Store & event items are normally sold or given as rewards.'),
     ...(unknown.length ? [h('div', { class: 'note', style: 'margin-top:10px' }, `Kept as-is (not in the catalogue): ${unknown.join(', ')}`)] : []),
     h('h2', { class: 'sect' }, `Skins & swatches (${shown.length})`),
@@ -605,7 +628,7 @@ async function renderInventory(v) {
     return h('div', { class: 'panel side' },
       h('div', { class: 'row' }, h('h3', { class: 'ph', style: 'margin:0' }, 'Add to backpack'), h('span', { style: 'margin-left:auto' }), h('button', { class: 'btn sm', onclick: () => { F.mode = 'view'; again(); } }, 'Close')),
       h('div', { class: 'note', style: 'margin:8px 0 12px' }, F.slot != null ? `Target: slot ${F.slot + 1}` : 'Target: first free slot', free != null ? ` · ${free} of ${backpack.max_items} slots free` : ''),
-      search, h('div', { style: 'height:10px' }), sel, h('div', { class: 'row', style: 'margin-top:10px;gap:18px' }, tog(`New only (${Object.values(cat).filter(e => e.new && !e.ph && e.c !== 'contract').length})`, 'onlyNew'), tog('Show unfinished', 'ph')),
+      search, h('div', { style: 'height:10px' }), sel, h('div', { class: 'row', style: 'margin-top:10px;gap:18px' }, tog(`New only (${Object.values(cat).filter(e => e.new && !e.ph && e.c !== 'contract').length})`, 'onlyNew'), tog('Show entries without a game name', 'ph')),
       h('div', { class: 'pick' }, pool.length ? pool.slice(0, 80).map(([id, e]) => h('button', { class: 'pickrow' + (id === chosen ? ' sel' : ''), onclick: () => { F.sel = id; again(); } },
         h('span', { class: 'pn' }, iconOr(e.i, iGlyph(e.c), 'rowpic'), h('span', {}, e.n, e.new ? newTag() : null)), h('span', { class: 'meta' }, (e.g ? e.g.split('.').pop() + ' ' : '') + (e.t ? 'T' + e.t : '') + (e.m > 1 ? ` ×${fmt(e.m)}` : '')))) : [h('div', { class: 'muted', style: 'padding:14px' }, 'No items match.')]),
       pool.length > 80 ? h('div', { class: 'note' }, `First 80 of ${fmt(pool.length)} matches — refine the search.`) : null,

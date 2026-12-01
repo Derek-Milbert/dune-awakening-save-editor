@@ -10,7 +10,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
-from . import changes, editors, savefile
+from . import changes, editors, ownership, savefile
 from .editors import EditError, load_json
 from .savefile import Save, SaveError
 
@@ -53,11 +53,13 @@ def route_get(path, q):
         s = _need_save()
         return {'catalog': load_json('recipes.json'), 'known': editors.get_recipes(s.conn)}
     if path == '/api/building':
-        return {**editors.get_building(_need_save().conn), 'catalog': load_json('building.json')}
+        return {**editors.get_building(_need_save().conn), 'catalog': load_json('building.json'), 'ownership': ownership.load()}
+    if path == '/api/cleanup':
+        return ownership.cleanup_preview(_need_save().conn)
     if path == '/api/customization':
         conn = _need_save().conn
         bp = next((g['id'] for g in editors.get_inventory(conn) if g['can_add']), None)
-        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(conn), 'unlock': editors.unlock_items(), 'backpack': bp}
+        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(conn), 'unlock': editors.unlock_items(), 'backpack': bp, 'ownership': ownership.load()}
     if path == '/api/inventory':
         return {'catalog': editors.load_json('items.json'), 'inventories': editors.get_inventory(_need_save().conn)}
     if path == '/api/summary':
@@ -110,6 +112,16 @@ def route_post(path, body):
         res = editors.apply_inventory(c, body.get('ops', []))
         s.dirty = True
         return res
+    elif path == '/api/cleanup':
+        res = ownership.apply_cleanup(c)
+        s.dirty = True
+        return res
+    elif path == '/api/ownership':
+        orig = s.original()                       # the save as the game left it, not the staged edits
+        try:
+            return ownership.snapshot(orig, bool(body.get('all_building')))
+        finally:
+            orig.close()
     elif path == '/api/building':
         editors.set_building(c, sets=body.get('sets'), pieces=body.get('pieces'))
     elif path == '/api/discard':

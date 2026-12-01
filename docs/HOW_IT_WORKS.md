@@ -183,6 +183,15 @@ tables directly (their docstrings say exactly which files and filters to use).
 **You do not need any of this to use the editor**; the generated JSON and icons are included. You only need it to refresh the
 catalogues after a game patch. The text and pictures in these files belong to the game's publisher.
 
+### Unfinished entries and ownership
+
+* `tools/filter_wip.py` drops entries whose in-game name is developer text (`XX_`, `PH_`, `NOTUSED`, `NA_`...) from the catalogues and
+  writes them to `data/removed_wip.json`. Anything a real save holds (`--protect-save`) is kept: the game itself put it there. The Overview's
+  Cleanup panel uses that list to find leftovers in a save (`dune_editor/ownership.py`).
+* The `MTX_` prefix is not proof of purchase. `tools/mark_owned.py` (or the Overview's *Record what I own*) records the premium skins a
+  save holds, because the game removes premium skins the account does not own when it loads a save. The record lives in `local/owned.json`
+  (git-ignored: it describes one account).
+
 ### Re-indexing after a game update
 
 One command extracts the data tables and icon textures, rebuilds every catalogue and the icon images, and flags what is new:

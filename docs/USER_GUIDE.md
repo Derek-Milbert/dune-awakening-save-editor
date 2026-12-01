@@ -98,6 +98,15 @@ which file is open, a warning if the game is running, and the **Discard changes 
   **Apply wallet**. **Max** fills in the limit.
 * **New in this update:** after a game update, a panel lists what the update added (items, recipes, building sets, skins and
   swatches, specialization traits) with a button for each that opens the matching tab already filtered to the **NEW** entries.
+* **Premium items you own:** the game's `MTX_` prefix covers purchases, gifts, DLC and event rewards, so the id alone does not say what
+  you own. **Record what I own** reads your save (the game drops premium skins your account does not own when it loads a save) and
+  remembers the premium skins it holds; you can also say you own every building set. The result is stored in `local/owned.json`, which
+  is never committed. Premium skins and sets are then tagged **Premium · owned** (green) or **Premium · not owned** (red), and the
+  Skins tab gets a **Hide premium I do not own** filter. Without a recording they just say **Premium**.
+* **Cleanup:** the editor's catalogues leave out unfinished / test entries (names such as `XX_`, `PH_`, `NOTUSED`); the full list is in
+  `data/removed_wip.json`. If your save still holds some of them, this panel lists them and **Remove from my save** stages their removal
+  (building sets, skins, inventory items). Entries a save already holds are never filtered out of the catalogue, because the game
+  itself put them there.
 * **Collection tiles:** how much of each collection you have: building sets learned, skins and swatches unlocked,
   recipes known, skill nodes ranked, specialization levels, backpack slots used. Click a tile to open that tab.
 * **Pending changes:** the list of staged edits with *Discard all* and *Write to game* buttons.
@@ -156,11 +165,10 @@ placeables, each with its slot (for example *Light armor › Feet*). Tick to unl
 category chips, skins vs swatches, and unlocked vs locked; use **Unlock all / Lock all** per group or
 **Unlock all shown** for the current filter. Press **Apply**. Hover a tile to see its internal id.
 
-Some entries are store or event cosmetics that the game normally sells or hands out as rewards. Store (MTX) skins carry a red
-**Store** tag. The game re-checks those against your account when it loads the save and **removes the ones you do not own**, so ticking
-them usually does not stick (the editor warns you when you apply them). Many of them have an in-game *unlock item* instead; the
-**Get unlock item** button on the tile puts that item in your backpack (staged). Write to game, start the game and use the item there.
-That route is experimental: it relies on the game accepting its own item for a skin you did not buy.
+Premium (MTX) skins carry a **Premium** tag (see *Premium items you own* above for owned / not owned). The game re-checks premium skins
+against your account when it loads the save and **removes the ones you do not own**, so ticking those usually does not stick (the editor
+warns you before you apply them). Skins you own, and ordinary skins, can have an in-game *unlock item*: the **Get unlock item** button puts
+it in your backpack (staged), and you use it in the game.
 
 ### Inventory
 

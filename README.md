@@ -30,7 +30,8 @@ The catalogues were re-indexed from the updated game files (build 26983797, 2026
 **338 items** (new unique weapons and armor, Polar Cap / Choam gear, augments, cosmetics, event items), **127 recipes**,
 **75 building sets** (storage containers, Rapid Refinery, Kaitain gardens and other store packs), **36 skins and swatches** and
 **30 specialization traits** (slow resistance, cold protection, ice refining and mining, vendor sell price, vehicle augment slots...).
-Items, building sets, skins, recipes and traits now show their **in-game icons and descriptions**. Skill nodes and the two wallet
+Unfinished / test entries are filtered out (`data/removed_wip.json`), and the Overview has a **Cleanup** panel and a **Record what I own** button
+that tags premium (MTX) skins and building sets as owned or not owned from your own save. Items, building sets, skins, recipes and traits now show their **in-game icons and descriptions**. Skill nodes and the two wallet
 currencies (Solari, House Script) are unchanged by this update. To index a later update yourself see
 [How it works](docs/HOW_IT_WORKS.md#6-the-data-catalogues).
 
