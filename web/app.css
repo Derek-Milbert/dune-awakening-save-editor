@@ -302,3 +302,6 @@ input[type=range] { width: 100%; accent-color: var(--copper-deep); }
 label.chk { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: var(--muted); cursor: pointer; }
 .rc .row .iw.rowpic { width: 34px; height: 34px; }
 .ks { display: flex; flex-direction: column; align-items: center; gap: 4px; } .ks .kn { text-align: center; line-height: 1.2; }
+
+.kind.store { color: var(--bad); font-weight: 600; }
+.tbtn { margin-top: 8px; }

@@ -16,7 +16,7 @@ import json, os, subprocess, sys, shutil, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 PY = sys.executable
-FILTERS = ['Systems/Items/', 'Systems/Customization/', 'Systems/Building/Data/', 'Systems/Currency/', 'Systems/Specialization/',
+FILTERS = ['Systems/Items/', 'Customization/', 'Systems/Building/Data/', 'Systems/Currency/', 'Systems/Specialization/',
            'Systems/TechKnowledge/', 'Dune/Localization/', 'Systems/Crafting/']
 
 
@@ -58,6 +58,7 @@ def main(a):
     run(PY, os.path.join(HERE, 'build_recipe_data.py'), os.path.join(content, 'Systems'), *(['--previous', os.path.join(prev, 'recipes.json')] if prev else []))
     enrich = [PY, os.path.join(HERE, 'enrich_catalogues.py')]
     if prev: enrich += ['--previous', prev]
+    if opt('--old-save'): enrich += ['--old-save', opt('--old-save')]
     for k in ('--build', '--date'):
         if opt(k): enrich += [k, opt(k)]
     run(*enrich)

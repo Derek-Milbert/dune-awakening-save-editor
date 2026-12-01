@@ -168,7 +168,7 @@ game install with scripts in `tools/`:
 | `data/skills.json` | class skill nodes and shared abilities / perks | `tools/build_skills_data.py` (needs a save + `_work/loc_skills.json`) |
 | `data/recipes.json` | 339 Tier 6 / unique recipes with names, descriptions and icons | `tools/build_recipe_data.py` (crafting-recipe table + `items.json`) |
 | `data/building.json` | 351 building sets and their 1,106 pieces (+ icon, description) | `tools/build_building_data.py`, `tools/enrich_catalogues.py` |
-| `data/customization.json` | 828 skins and swatches | `tools/build_customization_data.py`, `tools/enrich_catalogues.py` |
+| `data/customization.json` | 848 skins and swatches | `tools/build_customization_data.py`, `tools/enrich_catalogues.py` |
 | `data/items.json` | ~2,900 items: name `n`, category `c`, stack size `m`, tier `t`, description `s`/`l`, icon `i`, `new`, `ph` (placeholder) | `tools/build_item_data.py` |
 | `data/keystones.json` | name, description and icon of every specialization trait | `tools/build_keystone_data.py` |
 | `data/meta.json` | game build / date of the data, counts of new entries, the new trait ids | `tools/enrich_catalogues.py`, `tools/update_game_data.py` |

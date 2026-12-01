@@ -307,6 +307,21 @@ def _custom_array(root):
     return arr
 
 
+def unlock_items():
+    """skin / swatch id -> the consumable 'unlock item' that the game itself uses to grant it (group Consumables.Customizations)"""
+    items = load_json('items.json')
+    cons = {k: v for k, v in items.items() if v.get('g', '').startswith('Consumables.Customizations') and not v.get('ph')}
+    by_name = {}
+    for k, v in cons.items():
+        by_name.setdefault(v['n'].lower(), k)
+    out = {}
+    for e in load_json('customization.json'):
+        cand = next((c for c in (e['id'] + '_Variant', e['id']) if c in cons), None) or by_name.get(e['name'].lower())
+        if cand:
+            out[e['id']] = cand
+    return out
+
+
 def get_customization(conn):
     return [e.get('m_CustomizationId').value for e in _custom_array(pawn_props(conn)).value if e.get('m_CustomizationId') is not None]
 
@@ -342,7 +357,7 @@ def get_building(conn):
 
 def set_building(conn, sets=None, pieces=None):
     cid = ids(conn)['state_id']
-    name = re.compile(r'^[A-Za-z0-9_\-]{2,120}$')
+    name = re.compile(r'^[A-Za-z0-9_\-&.]{2,120}$')      # a few set ids contain '&' and '.'
     for table, col, vals in (('building_progression_learned_building_sets', 'learned_building_set', sets),
                               ('building_progression_new_buildable_pieces', 'new_buildable_piece', pieces)):
         if vals is None:
@@ -378,7 +393,7 @@ def set_tech_points(conn, value):
 INV_LABELS = {0: 'Backpack', 1: 'Worn gear', 15: 'Hand-held (weapons & tools)', 30: 'Quick-use gear', 29: 'Contract items',
               14: 'Owned emotes', 27: 'Emote wheel'}
 INV_ADD_TYPES = (0,)              # new items are only placed in the backpack; equipping them is left to the game
-_TEMPLATE = re.compile(r'^[A-Za-z0-9_\-]{2,120}$')
+_TEMPLATE = re.compile(r'^[A-Za-z0-9_\-&.]{2,120}$')
 _MAX_NEW_STACKS = 200
 
 

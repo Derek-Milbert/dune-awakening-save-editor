@@ -156,7 +156,11 @@ placeables, each with its slot (for example *Light armor › Feet*). Tick to unl
 category chips, skins vs swatches, and unlocked vs locked; use **Unlock all / Lock all** per group or
 **Unlock all shown** for the current filter. Press **Apply**. Hover a tile to see its internal id.
 
-Some entries are store or event cosmetics that the game normally sells or hands out as rewards.
+Some entries are store or event cosmetics that the game normally sells or hands out as rewards. Store (MTX) skins carry a red
+**Store** tag. The game re-checks those against your account when it loads the save and **removes the ones you do not own**, so ticking
+them usually does not stick (the editor warns you when you apply them). Many of them have an in-game *unlock item* instead; the
+**Get unlock item** button on the tile puts that item in your backpack (staged). Write to game, start the game and use the item there.
+That route is experimental: it relies on the game accepting its own item for a skin you did not buy.
 
 ### Inventory
 

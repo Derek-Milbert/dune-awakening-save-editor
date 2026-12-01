@@ -1,6 +1,6 @@
 """Build data/customization.json (every skin = mesh/material variant and every swatch) from the game's
 Systems/Customization data assets, extracted with retoc:
-    retoc to-legacy --no-shaders -f "Dune/Systems/Customization/" <Paks> <out>
+    retoc to-legacy --no-shaders -f "Customization/" <Paks> <out>   (also picks up the DLC packs' own Customization folders)
 usage: python tools/build_customization_data.py <out dir> [items_st.json]
 (items_st.json = ST_Localization_Items key -> text, used for display names.)
 Each CustomizationVariantData / CustomizationSwatchData asset has a name-typed m_Identifier; that identifier is what the
@@ -56,12 +56,21 @@ def main(root, st_path=None):
     content = os.path.dirname(os.path.dirname(os.path.dirname(base)))   # .../Content
     icons = gui_icons(base)
     out = []; amb = []
-    for dp, _, fs in os.walk(base):
+    roots = [base] + sorted(os.path.join(dp, d) for dp, ds, _ in os.walk(os.path.join(content, 'DLC')) for d in ds if d == 'Customization')   # DLC packs keep their own
+    walk = [(dp, fs, r) for r in roots for dp, _, fs in os.walk(r)]
+    for dp, fs, rootdir in walk:
         for f in sorted(fs):
             if not f.endswith('.uasset'): continue
-            p = os.path.join(dp, f); rel = os.path.relpath(p, base).replace(os.sep, '/')
+            p = os.path.join(dp, f); rel = os.path.relpath(p, rootdir).replace(os.sep, '/')
             names = strings(p)
             kind = 'swatch' if 'CustomizationSwatchData' in names else 'skin' if 'CustomizationVariantData' in names else None
+            mesh = re.fullmatch(r'DA_(MTX_\w+)_MeshData\.uasset', f)
+            if not kind and mesh and 'CustomizationMeshArmorData' in names and not any(
+                    os.path.exists(os.path.join(dp, 'DA_' + mesh.group(1) + sfx)) for sfx in ('_Variant.uasset', '_MeshVariant.uasset')):
+                # store armor sets without a Variant asset: the save uses the asset name itself as the id (e.g. MTX_HeavyRacer_Boots)
+                out.append({'id': mesh.group(1), 'kind': 'skin', 'domain': 'armor', 'name': humanize(mesh.group(1)[4:]), 'named': False, 'desc': '',
+                            'tags': [], 'folder': rel.rsplit('/', 1)[0] if '/' in rel else ''})
+                continue
             if not kind: continue
             cand = ident(names)
             if len(cand) != 1: amb.append((rel, cand)); continue
@@ -78,7 +87,8 @@ def main(root, st_path=None):
                       else 'placeable' if placeable else 'vehicle' if rel.startswith('Vehicles/') or any(t.startswith('Customization.Vehicle') for t in tags) else 'other')
             stem = re.sub(r'[^a-z0-9]', '', re.sub(r'(_MeshVariant|_MeshData|_Variant)$', '', cand[0]).lower())
             icon = icons.get(stem) or icons.get(stem + 'variant') if kind == 'skin' else None
-            out.append({'id': cand[0], **({'i': icon} if icon else {}), 'kind': kind, 'domain': domain, 'name': name.strip() or humanize(cand[0]), 'named': bool(name.strip()),
+            pack = re.search(r'[\\/]DLC[\\/](\w+)[\\/]', p)
+            out.append({'id': cand[0], **({'i': icon} if icon else {}), **({'pack': pack.group(1)} if pack else {}), 'kind': kind, 'domain': domain, 'name': name.strip() or humanize(cand[0]), 'named': bool(name.strip()),
                         'desc': desc.strip(), 'tags': [t for t in tags if t.startswith('Items.')], 'folder': rel.rsplit('/', 1)[0] if '/' in rel else ''})
     seen = {}
     for e in out: seen.setdefault(e['id'], e)          # the same identifier in two assets: keep the first

@@ -397,7 +397,7 @@ const newTag = (txt = 'NEW') => h('span', { class: 'newtag', title: 'Added in th
 const gMeter = (have, total) => h('span', { class: 'gm' }, h('span', { class: 'meter' }, h('i', { style: `width:${total ? Math.round(100 * have / total) : 0}%` })), h('b', {}, `${have} / ${total}`));
 const aboutBox = text => h('details', { class: 'hint hintbox' }, h('summary', {}, 'About this tab'), h('p', {}, text));
 function ctile(on, title, kids, toggle, icon, isNew) {
-  const t = h('div', { class: 'ctile' + (on ? ' on' : ''), role: 'checkbox', 'aria-checked': String(on), tabindex: '0', title, onclick: e => { if (!e.target.closest('details')) toggle(); } },
+  const t = h('div', { class: 'ctile' + (on ? ' on' : ''), role: 'checkbox', 'aria-checked': String(on), tabindex: '0', title, onclick: e => { if (!e.target.closest('details,.tbtn')) toggle(); } },
     h('span', { class: 'ck' }, on ? '\u2713' : ''), icon ? iconOr(icon, h('span'), 'cpic') : null, h('div', { class: 'ct' }, ...kids), isNew ? newTag() : null);
   t.addEventListener('keydown', e => { if (e.target === t && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); toggle(); } });
   return t;
@@ -471,6 +471,7 @@ async function renderCustom(v) {
   const orig = new Set(S.cust.owned), q = F.q.trim().toLowerCase();
   const dirty = P.size !== orig.size || [...P].some(x => !orig.has(x));
   const known = new Set(cat.map(e => e.id)), unknown = [...P].filter(x => !known.has(x));
+  const unlockOf = S.cust.unlock || {}, isStore = id => /^(MTX_|TMobile)/.test(id);
   const shown = cat.filter(e => (!F.onlyNew || e.new) && (F.kind === 'all' || e.kind === F.kind) && (F.domain === 'all' || e.domain === F.domain)
     && (F.show === 'all' || (F.show === 'have') === P.has(e.id)) && (!q || e.name.toLowerCase().includes(q) || e.id.toLowerCase().includes(q) || slotLabel(e).toLowerCase().includes(q)));
   const inDomain = d => cat.filter(e => d === 'all' || e.domain === d);
@@ -483,7 +484,11 @@ async function renderCustom(v) {
     S.cT = setTimeout(async () => { await renderCustom(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(F.q.length, F.q.length); }, 250);
   });
   const card = e => ctile(P.has(e.id), `${e.name}\n${e.id}${e.desc ? '\n' + e.desc : ''}`, [h('div', { class: 'nm' }, e.name),
-    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)))], () => toggle(e.id), e.i, e.new);
+    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)), isStore(e.id) ? h('span', { class: 'kind store', title: 'Store item: the game removes these again unless your account owns them' }, ' \u00b7 Store') : null),
+    unlockOf[e.id] ? h('button', { class: 'btn sm tbtn', title: 'Adds the in-game unlock item for this skin to your backpack (staged)', onclick: guard(async () => {
+      await api('/api/inventory', { ops: [{ op: 'add', inv: S.cust.backpack, template: unlockOf[e.id], qty: 1 }] }); S.inv = null; await refreshState();
+      toast(`Added the “${e.name}” unlock item to your backpack (staged). Write to game, then use it in the game.`); renderCustom(v);
+    }) }, 'Get unlock item') : null], () => toggle(e.id), e.i, e.new);
   const setAll = (es, on) => { es.forEach(e => (on ? P.add(e.id) : P.delete(e.id))); renderCustom(v); };
   const gname = e => hs(slotLabel(e).split(' \u203a ')[0]) || 'Other';
   const gnames = [...new Set(shown.map(gname))].sort();
@@ -492,7 +497,11 @@ async function renderCustom(v) {
     h('div', { class: 'stickybar' }, h('div', { class: 'row' },
       h('span', {}, dirty ? 'Customisation changes pending' : `${cat.filter(e => P.has(e.id)).length} of ${cat.length} skins & swatches unlocked`), h('span', { style: 'margin-left:auto' }),
       h('button', { class: 'btn', disabled: !dirty, onclick: () => { S.cust = null; renderCustom(v); } }, 'Revert'),
-      h('button', { class: 'btn primary', disabled: !dirty, onclick: guard(async () => { await api('/api/customization', { owned: [...P] }); S.cust = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.'); }) }, 'Apply')),
+      h('button', { class: 'btn primary', disabled: !dirty, onclick: guard(async () => {
+        const store = [...P].filter(x => !orig.has(x) && isStore(x));
+        if (store.length && !await ask('Store items are usually removed by the game', [h('p', {}, `${store.length} of the skins you ticked are store (MTX) items. The game checks them against your account when it loads the save and removes the ones you don't own, so they will most likely disappear again.`),
+          h('p', {}, 'Better: use “Get unlock item” on the tile (or add the item in the Inventory tab) and use that item in the game.')], 'Apply anyway')) return;
+        await api('/api/customization', { owned: [...P] }); S.cust = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.'); }) }, 'Apply')),
       h('div', { class: 'row', style: 'margin-top:12px' }, search,
         h('button', { class: 'btn sm', onclick: () => bulk(true) }, `Unlock all shown (${shown.length})`), h('button', { class: 'btn sm', onclick: () => bulk(false) }, 'Lock all shown')),
       h('div', { class: 'chips', style: 'margin-top:12px' },
@@ -502,7 +511,7 @@ async function renderCustom(v) {
         h('span', { style: 'width:14px' }),
         chip('All', F.show === 'all', () => { F.show = 'all'; renderCustom(v); }), chip('Unlocked', F.show === 'have', () => { F.show = 'have'; renderCustom(v); }), chip('Locked', F.show === 'no', () => { F.show = 'no'; renderCustom(v); }), h('span', { style: 'width:14px' }),
         chip(`New (${cat.filter(e => e.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderCustom(v); }))),
-    aboutBox('Catalogue read from the game files: every skin (mesh / material variant) and swatch (dye pack) for armor, stillsuits, weapons, vehicles and placeables. Unlocking adds the entry to your customisation library. Store & event items are normally sold or given as rewards.'),
+    aboutBox('Catalogue read from the game files: every skin (mesh / material variant) and swatch (dye pack) for armor, stillsuits, weapons, vehicles and placeables. Unlocking adds the entry to your customisation library. Store (MTX) skins are re-checked by the game against your account and are removed again when you do not own them: for those use “Get unlock item”, which puts the game’s own unlock consumable in your backpack. Store & event items are normally sold or given as rewards.'),
     ...(unknown.length ? [h('div', { class: 'note', style: 'margin-top:10px' }, `Kept as-is (not in the catalogue): ${unknown.join(', ')}`)] : []),
     h('h2', { class: 'sect' }, `Skins & swatches (${shown.length})`),
     ...(shown.length ? gnames.map(g => groupBlock(g, shown.filter(e => gname(e) === g), e => P.has(e.id), setAll, card, ['Unlock all', 'Lock all'])) : [h('div', { class: 'panel muted' }, 'Nothing matches.')]));

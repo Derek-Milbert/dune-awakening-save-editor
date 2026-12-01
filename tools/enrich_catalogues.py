@@ -1,6 +1,7 @@
 """Second pass over the catalogues after the build_*.py tools have run: adds descriptions and icons to building sets and
 skins from items.json, and flags what is new since the previous game version.
-usage: python tools/enrich_catalogues.py [--previous <dir holding the previous data/*.json>] [--build N --date YYYY-MM-DD]
+usage: python tools/enrich_catalogues.py [--previous <dir holding the previous data/*.json>] [--old-save <game.db from before the update>] [--build N --date YYYY-MM-DD]
+(--old-save: skins that save already holds are not flagged new even if the previous catalogue missed them)
 
 * building.json: each set is the item of the same name in items.json (the "patent" you learn), which carries its icon and
   description; a set missing from the previous building.json is "new": 1.
@@ -16,7 +17,19 @@ def load(path):
     return json.load(open(path, encoding='utf-8')) if os.path.exists(path) else None
 
 
-def main(prev_dir=None, build=None, date=None):
+def saved_skins(path):
+    """customisation ids an (older) save already holds: those certainly existed before the update"""
+    sys.path.insert(0, ROOT)
+    import shutil, tempfile
+    from pathlib import Path
+    from dune_editor import savefile, editors
+    t = Path(tempfile.mkdtemp()); (t / 'a').mkdir(); shutil.copy2(path, t / 'a' / 'game.db')
+    s = savefile.Save(t / 'a' / 'game.db', t / 'b')
+    try: return set(editors.get_customization(s.conn))
+    finally: s.close(); shutil.rmtree(t, ignore_errors=True)
+
+
+def main(prev_dir=None, build=None, date=None, old_save=None):
     items = load(os.path.join(D, 'items.json'))
     by_name = {}
     for it in items.values():
@@ -32,11 +45,13 @@ def main(prev_dir=None, build=None, date=None):
         if pb is not None and sid not in pb['sets']: s['new'] = 1
     json.dump(b, open(os.path.join(D, 'building.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
-    c = load(os.path.join(D, 'customization.json')); pc = {e['id'] for e in prev('customization.json') or []}
+    import re
+    latest_pack = max((m for k in items for m in re.findall(r'B1C\d+', k)), default='')
+    c = load(os.path.join(D, 'customization.json')); pc = {e['id'] for e in prev('customization.json') or []} | (saved_skins(old_save) if old_save else set())
     for e in c:
         icon = by_name.get(e['name'].lower())
         if icon: e['i'] = icon
-        if prev_dir and e['id'] not in pc: e['new'] = 1
+        if prev_dir and e['id'] not in pc and (not e.get('pack') or e['pack'] >= latest_pack): e['new'] = 1   # skins of an older DLC pack were only missing from the old catalogue
     json.dump(c, open(os.path.join(D, 'customization.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
     meta = load(os.path.join(D, 'meta.json')) or {}
@@ -53,4 +68,4 @@ def main(prev_dir=None, build=None, date=None):
 if __name__ == '__main__':
     a = sys.argv[1:]
     opt = lambda k: a[a.index(k) + 1] if k in a else None
-    main(opt('--previous'), opt('--build'), opt('--date'))
+    main(opt('--previous'), opt('--build'), opt('--date'), opt('--old-save'))

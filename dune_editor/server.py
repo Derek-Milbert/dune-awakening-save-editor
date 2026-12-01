@@ -55,7 +55,9 @@ def route_get(path, q):
     if path == '/api/building':
         return {**editors.get_building(_need_save().conn), 'catalog': load_json('building.json')}
     if path == '/api/customization':
-        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(_need_save().conn)}
+        conn = _need_save().conn
+        bp = next((g['id'] for g in editors.get_inventory(conn) if g['can_add']), None)
+        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(conn), 'unlock': editors.unlock_items(), 'backpack': bp}
     if path == '/api/inventory':
         return {'catalog': editors.load_json('items.json'), 'inventories': editors.get_inventory(_need_save().conn)}
     if path == '/api/summary':

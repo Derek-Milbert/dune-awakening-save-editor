@@ -770,6 +770,72 @@
 "folder": "Clothing/MeshVariants/Stillsuit"
 },
 {
+"id": "MTX_B1C4_WaterS_Assault_Bottoms",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Assault Bottoms",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "MTX_B1C4_WaterS_Legendary_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Legendary Boots",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Heavy",
+"new": 1
+},
+{
+"id": "MTX_B1C4_WaterS_Legendary_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Legendary Bottom",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Heavy",
+"new": 1
+},
+{
+"id": "MTX_B1C4_WaterS_Legendary_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Legendary Gloves",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Heavy",
+"new": 1
+},
+{
+"id": "MTX_B1C4_WaterS_Legendary_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Legendary Helmet",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Heavy",
+"new": 1
+},
+{
+"id": "MTX_B1C4_WaterS_Legendary_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "B1 C4 Water S Legendary Top",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Heavy",
+"new": 1
+},
+{
 "id": "Trainer_BeneGeserit_Boots_MeshVariant",
 "kind": "skin",
 "domain": "armor",
@@ -1576,6 +1642,141 @@
 "folder": "Clothing/MeshVariants/Stillsuit"
 },
 {
+"id": "DLC_B1C2_DuneManCoveralls_Footwear",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Boots",
+"named": true,
+"desc": "Sturdy work boots worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManCoveralls_Footwear",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Boots",
+"named": true,
+"desc": "Sturdy work boots worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "DLC_B1C2_DuneManCoveralls_Gloves",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Gloves",
+"named": true,
+"desc": "Sturdy work gloves worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManCoveralls_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Gloves",
+"named": true,
+"desc": "Sturdy work gloves worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "DLC_B1C2_DuneManCoveralls_Headwear",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Hood",
+"named": true,
+"desc": "Sturdy headgear worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManCoveralls_Headwear",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Hood",
+"named": true,
+"desc": "Sturdy headgear worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "DLC_B1C2_DuneManCoveralls_Top",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Jacket",
+"named": true,
+"desc": "A sturdy work jacket worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManCoveralls_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Jacket",
+"named": true,
+"desc": "A sturdy work jacket worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "DLC_B1C2_DuneManCoveralls_Bottoms",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Pants",
+"named": true,
+"desc": "Sturdy work pants worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManCoveralls_Bottoms",
+"kind": "skin",
+"domain": "armor",
+"name": "Dune Man Coverall Pants",
+"named": true,
+"desc": "Sturdy work pants worn by spice harvester crew members.",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
 "id": "Choam_Scout_Boots_MeshVariant",
 "i": "T_UI_IconClothSandfliesRusherBootsR_D",
 "kind": "skin",
@@ -1651,6 +1852,71 @@
 "Items.Clothes.HeavyArmor.Head"
 ],
 "folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManFlamethrower_Footwear",
+"kind": "skin",
+"domain": "armor",
+"name": "Flamegouger's Boots",
+"named": true,
+"desc": "Protective footwear worn by Dune Men engaged in flame cleaning.",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManFlamethrower_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Flamegouger's Gloves",
+"named": true,
+"desc": "Protective gloves worn by Dune Men engaged in flame cleaning.",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManFlamethrower_Headwear",
+"kind": "skin",
+"domain": "armor",
+"name": "Flamegouger's Hood",
+"named": true,
+"desc": "Protective headgear worn by Dune Men engaged in flame cleaning.",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManFlamethrower_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Flamegouger's Jacket",
+"named": true,
+"desc": "A Protective coat worn by Dune Men engaged in flame cleaning.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_DuneManFlamethrower_Bottoms",
+"kind": "skin",
+"domain": "armor",
+"name": "Flamegouger's Pants",
+"named": true,
+"desc": "Protective trousers worn by Dune Men engaged in flame cleaning.",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants",
 "i": "T_UI_IconTmogItemVariant_D"
 },
 {
@@ -2354,6 +2620,58 @@
 "folder": "Clothing/MeshVariants"
 },
 {
+"id": "MTX_HeavyRacer_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "Heavy Racer Boots",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_HeavyRacer_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "Heavy Racer Bottom",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants"
+},
+{
+"id": "MTX_HeavyRacer_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Heavy Racer Gloves",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_HeavyRacer_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "Heavy Racer Helmet",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants"
+},
+{
+"id": "MTX_HeavyRacer_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Heavy Racer Top",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants"
+},
+{
 "id": "Fremen_FedaykinArmor_Helmet",
 "i": "T_UI_IconClothCombatFedaykinArmorHelmetMaleR_D",
 "kind": "skin",
@@ -3035,126 +3353,6 @@
 "folder": "Clothing/MeshVariants/Stillsuit"
 },
 {
-"id": "MTX_DuneManCoveralls_Bottoms",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Coveralls Bottoms",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Legs"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManCoveralls_Footwear",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Coveralls Footwear",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Feet"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManCoveralls_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Coveralls Gloves",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Hands"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManCoveralls_Headwear",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Coveralls Headwear",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Head"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManCoveralls_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Coveralls Top",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Torso"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManFlamethrower_Bottoms",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Flamethrower Bottoms",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Legs"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManFlamethrower_Footwear",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Flamethrower Footwear",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Feet"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManFlamethrower_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Flamethrower Gloves",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Hands"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManFlamethrower_Headwear",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Flamethrower Headwear",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Head"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_DuneManFlamethrower_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "MTX Dune Man Flamethrower Top",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Torso"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
 "id": "MTX_WaterS_HeavyArmor_Top_MeshVariant",
 "kind": "skin",
 "domain": "armor",
@@ -3534,6 +3732,17 @@
 ],
 "folder": "Clothing/MeshVariants/Light",
 "i": "T_UI_IconTmogItemVariant_D",
+"new": 1
+},
+{
+"id": "MTX_Renegade_Light_Helmet_V2",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Light Helmet V2",
+"named": false,
+"desc": "",
+"tags": [],
+"folder": "Clothing/MeshVariants/Light",
 "new": 1
 },
 {
@@ -7352,11 +7561,12 @@
 "id": "MTX_Buggy_Nomad",
 "kind": "skin",
 "domain": "vehicle",
-"name": "MTX Buggy Nomad",
-"named": false,
-"desc": "",
+"name": "Raider Buggy Variant",
+"named": true,
+"desc": "A Raider-style customization that can be applied to Buggies.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Sandcrawler_Sandflies",
@@ -8590,6 +8800,33 @@
 "folder": "Weapons/MeshVariants"
 },
 {
+"id": "MTX_MakeshiftMelee",
+"kind": "skin",
+"domain": "weapon",
+"name": "Clone Cleaver",
+"named": true,
+"desc": "A makeshift melee blade visual. Crude, but effective.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MakeshiftMelee",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "weapon",
+"name": "Clone Cleaver",
+"named": true,
+"desc": "A makeshift melee blade visual. Crude, but effective.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
 "id": "Smug_Drillshot",
 "kind": "skin",
 "domain": "weapon",
@@ -8626,6 +8863,46 @@
 "Items.Holsters.RangedWeapons.Heavy.Pistol"
 ],
 "folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_Kirab_SniperRifle",
+"kind": "skin",
+"domain": "weapon",
+"name": "Desert Eye Sniper Rifle",
+"named": true,
+"desc": "A Kirab-style visual for sniper rifles.",
+"tags": [
+"Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "DragonFlamethrower",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "weapon",
+"name": "Dragon's Breath Flamethrower",
+"named": true,
+"desc": "A solido projector that adds a dragon's head visual to any flamethrower.",
+"tags": [
+"Items.Holsters.RangedWeapons.Heavy.Flamethrower"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "MTX_Dragon_Flamethrower",
+"kind": "skin",
+"domain": "weapon",
+"name": "Dragon's Breath Flamethrower",
+"named": true,
+"desc": "A solido projector that adds a dragon's head visual to any flamethrower.",
+"tags": [
+"Items.Holsters.RangedWeapons.Heavy.Flamethrower"
+],
+"folder": "Weapons/MeshVariants",
 "i": "T_UI_IconTmogItemVariant_D"
 },
 {
@@ -8891,18 +9168,6 @@
 "folder": "Weapons/MeshVariants"
 },
 {
-"id": "MTX_ArtDeco_Sword",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Art Deco Sword",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.MeleeWeapons.Sword"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
 "id": "MTX_Choam_Maula_01_G-Suit",
 "kind": "skin",
 "domain": "weapon",
@@ -8911,42 +9176,6 @@
 "desc": "",
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Pistol"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
-"id": "MTX_Dragon_Flamethrower",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Dragon Flamethrower",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.RangedWeapons.Heavy.Flamethrower"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
-"id": "MTX_Kirab_SniperRifle",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Kirab Sniper Rifle",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
-"id": "MTX_MakeshiftMelee",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Makeshift Melee",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.MeleeWeapons.Sword"
 ],
 "folder": "Weapons/MeshVariants"
 },
@@ -8987,18 +9216,6 @@
 "folder": "Weapons/MeshVariants"
 },
 {
-"id": "MTX_Prisoner_Maula_Pistol",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Prisoner Maula Pistol",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.RangedWeapons.Light.Pistol"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
 "id": "MTX_Smug_Rifle",
 "kind": "skin",
 "domain": "weapon",
@@ -9033,6 +9250,19 @@
 "Items.Holsters.MeleeWeapons.Sword"
 ],
 "folder": "Weapons/MeshVariants"
+},
+{
+"id": "MTX_Prisoner_Maula_Pistol",
+"kind": "skin",
+"domain": "weapon",
+"name": "Prisoner Maula Pistol",
+"named": true,
+"desc": "Raider customization for Maula Pistol",
+"tags": [
+"Items.Holsters.RangedWeapons.Light.Pistol"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Choam_Maula_01_Richese",
@@ -9199,6 +9429,19 @@
 "folder": "Weapons/MeshVariants"
 },
 {
+"id": "MTX_ArtDeco_Sword",
+"kind": "skin",
+"domain": "weapon",
+"name": "The Sword of Seven Sorrows",
+"named": true,
+"desc": "A serviceable blade with a unique and impressive appearance. Its fanciful name evokes great deeds and grand adventures shared among friends.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
 "id": "MTX_Thorvald_LMG",
 "i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
@@ -9238,6 +9481,20 @@
 "Items.Holsters.RangedWeapons.Light.Rifle.BattleRifle"
 ],
 "folder": "Weapons/MeshVariants"
+},
+{
+"id": "MTX_B1C2_Kirab_SniperRifle",
+"pack": "B1C2",
+"kind": "skin",
+"domain": "weapon",
+"name": "Wall Sentinel Long Rifle Variant",
+"named": true,
+"desc": "A customization for long rifles, in a style used by the watchful defenders of the Shield Wall against the incursions of raiders hailing from the Broken Lands.",
+"tags": [
+"Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_GunnerSniper_Rifle",
