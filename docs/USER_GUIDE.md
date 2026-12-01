@@ -96,6 +96,8 @@ which file is open, a warning if the game is running, and the **Discard changes 
 
 * **Hero card:** edit **Solari**, **House Script** (each 0 to 2,000,000,000) and **tech knowledge points**, then press
   **Apply wallet**. **Max** fills in the limit.
+* **New in this update:** after a game update, a panel lists what the update added (items, recipes, building sets, skins and
+  swatches, specialization traits) with a button for each that opens the matching tab already filtered to the **NEW** entries.
 * **Collection tiles:** how much of each collection you have: building sets learned, skins and swatches unlocked,
   recipes known, skill nodes ranked, specialization levels, backpack slots used. Click a tile to open that tab.
 * **Pending changes:** the list of staged edits with *Discard all* and *Write to game* buttons.
@@ -122,6 +124,8 @@ Five tracks (Crafting, Gathering, Exploration, Combat, Sabotage). For each:
 * The **slider** sets the track level (0 to 100); the XP is filled in from the game's own XP curve.
 * Click a **trait card** to own or un-own it. **All**, **Up to level** and **None** act on the whole track.
 * Press **Apply specialization changes**.
+* Each trait card shows its icon and name; hover it for the in-game description. **New traits (n)** at the top shows only the traits the
+  latest update added (they carry a NEW tag).
 
 Only the Crafting track label could be confirmed from a save; the names of the other four tracks come from the
 in-game row order (the UI marks tracks whose mapping is unverified).
@@ -137,7 +141,7 @@ The known crafting recipes for Tier 6 weapons, armor, stillsuits and augmentatio
 
 ### Building
 
-All 276 building sets ("patents") in the game with their pieces. Tick a set to **learn** it, untick to forget it.
+All 351 building sets ("patents") in the game with their pieces. Tick a set to **learn** it, untick to forget it.
 Sets are grouped (structure sets, stations and utilities, furniture and decor, lighting, store and event bundles)
 with a progress bar per group and **Learn all / Forget all** buttons. Use search, the learned / not-learned
 filters, or the group chips to narrow the list; **Pieces** expands what a set contains. Press **Apply**.
@@ -161,7 +165,7 @@ grids of slots. Everything here is staged immediately when you act on it.
 
 * **Click an item** to open its panel: change the **amount** (− / + / typed value / Min, Half, Double, Full stack;
   limited to the item's real stack size), set **durability** with the slider (or **Repair fully**), or **Remove** it.
-* **Click an empty backpack slot** (or *Add item…*) to add something: search all ~2,400 catalogued items, pick one,
+* **Click an empty backpack slot** (or *Add item…*) to add something: search all ~2,900 catalogued items (each with its picture and description), pick one,
   set the quantity and press **Add to backpack**. Amounts bigger than a stack are split over several slots.
 * New items go to the **backpack only**. Equip them in the game.
 
@@ -171,6 +175,15 @@ Lists the backups, lets you make a new one (**Back up now**), and restore an old
 [Writing your changes safely](#3-writing-your-changes-safely).
 
 ---
+
+### Pictures, descriptions and NEW tags
+
+* Item, set, skin, recipe and trait **pictures** are the game's own icons, converted to small images in `web/icons`. If one is
+  missing the editor shows a simple symbol instead.
+* **NEW** marks content that was added by the latest game update. Every catalogue tab has a **New (n)** filter; in the Inventory's
+  *Add* panel it is the **New only** box.
+* The Inventory's *Add* list hides unfinished / placeholder entries the game ships with names like "PH_..." or "XX_..."; tick
+  **Show unfinished** to include them (not recommended).
 
 ## 5. Troubleshooting
 

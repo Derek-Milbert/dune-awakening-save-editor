@@ -35,6 +35,18 @@ def humanize(n):
     return re.sub(r'(?<=[a-z])(?=[A-Z0-9])|(?<=[0-9])(?=[A-Z])', ' ', n).strip()
 
 
+def gui_icons(base):
+    """squashed GUI asset name -> icon texture name, from the DA_GUI_* assets (the garment / weapon pictures the game shows)"""
+    out = {}
+    for dp, _, fs in os.walk(base):
+        for f in fs:
+            if f.startswith('DA_GUI_') and f.endswith('.uasset'):
+                icons = [n for n in strings(os.path.join(dp, f)) if re.fullmatch(r'T_UI_[A-Za-z0-9_]+', n) and 'WIP' not in n]
+                key = re.sub(r'^DA_GUI_(Clothing_|Weapons?_)?', '', f[:-7])
+                if icons: out[re.sub(r'[^a-z0-9]', '', key.lower())] = icons[0]
+    return out
+
+
 def main(root, st_path=None):
     loc = json.load(open(st_path, encoding='utf-8')) if st_path else {}
     base = None
@@ -42,6 +54,7 @@ def main(root, st_path=None):
         if dp.replace(os.sep, '/').endswith('Dune/Systems/Customization'): base = dp; break
     if not base: raise SystemExit('Dune/Systems/Customization not found under ' + root)
     content = os.path.dirname(os.path.dirname(os.path.dirname(base)))   # .../Content
+    icons = gui_icons(base)
     out = []; amb = []
     for dp, _, fs in os.walk(base):
         for f in sorted(fs):
@@ -63,7 +76,9 @@ def main(root, st_path=None):
             placeable = any(t.startswith('Customization.Placeables') for t in tags)
             domain = ('armor' if rel.startswith('Clothing/') else 'weapon' if rel.startswith('Weapons/')
                       else 'placeable' if placeable else 'vehicle' if rel.startswith('Vehicles/') or any(t.startswith('Customization.Vehicle') for t in tags) else 'other')
-            out.append({'id': cand[0], 'kind': kind, 'domain': domain, 'name': name.strip() or humanize(cand[0]), 'named': bool(name.strip()),
+            stem = re.sub(r'[^a-z0-9]', '', re.sub(r'(_MeshVariant|_MeshData|_Variant)$', '', cand[0]).lower())
+            icon = icons.get(stem) or icons.get(stem + 'variant') if kind == 'skin' else None
+            out.append({'id': cand[0], **({'i': icon} if icon else {}), 'kind': kind, 'domain': domain, 'name': name.strip() or humanize(cand[0]), 'named': bool(name.strip()),
                         'desc': desc.strip(), 'tags': [t for t in tags if t.startswith('Items.')], 'folder': rel.rsplit('/', 1)[0] if '/' in rel else ''})
     seen = {}
     for e in out: seen.setdefault(e['id'], e)          # the same identifier in two assets: keep the first

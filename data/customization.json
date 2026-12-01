@@ -1,6 +1,7 @@
 [
 {
 "id": "AtreidesDeserter_01_Boots_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Boots",
@@ -13,6 +14,7 @@
 },
 {
 "id": "AtreidesDeserter_01_Top_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Chestpiece",
@@ -25,6 +27,7 @@
 },
 {
 "id": "AtreidesDeserter_01_Gloves_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Gauntlets",
@@ -37,6 +40,7 @@
 },
 {
 "id": "AtreidesDeserter_02_Boots_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterBootsMale02R_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Heavy Boots",
@@ -49,6 +53,7 @@
 },
 {
 "id": "AtreidesDeserter_02_Top_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterTorsoMale02R_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Heavy Chestpiece",
@@ -61,6 +66,7 @@
 },
 {
 "id": "AtreidesDeserter_02_Gloves_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterGlovesMale02R_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Heavy Gauntlets",
@@ -73,6 +79,7 @@
 },
 {
 "id": "AtreidesDeserter_02_Helmet_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterHelmetMale02R_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Heavy Helmet",
@@ -85,6 +92,7 @@
 },
 {
 "id": "AtreidesDeserter_02_Bottom_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterBottomMale02R_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Heavy Pants",
@@ -97,6 +105,7 @@
 },
 {
 "id": "AtreidesDeserter_01_Helmet_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Hood",
@@ -109,6 +118,7 @@
 },
 {
 "id": "AtreidesDeserter_01_Bottom_MeshVariant",
+"i": "T_UI_IconClothAtreDeserterPantsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Deserter Pants",
@@ -165,7 +175,8 @@
 "tags": [
 "Items.Clothes.HeavyArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Heavy"
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_HeavyArmor_Bottom",
@@ -225,7 +236,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_LightArmor_Bottom",
@@ -241,6 +253,7 @@
 },
 {
 "id": "AtreidesHeavy_Boots_MeshVariant",
+"i": "T_UI_IconClothAtreAssaultBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Heavy Boots",
@@ -253,6 +266,7 @@
 },
 {
 "id": "AtreidesHeavy_Top_MeshVariant",
+"i": "T_UI_IconClothAtreAssaultTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Heavy Chestpiece",
@@ -265,6 +279,7 @@
 },
 {
 "id": "AtreidesHeavy_Gloves_MeshVariant",
+"i": "T_UI_IconClothAtreAssaultGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Heavy Gloves",
@@ -277,6 +292,7 @@
 },
 {
 "id": "AtreidesHeavy_Helmet_MeshVariant",
+"i": "T_UI_IconClothAtreAssaultHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Heavy Helmet",
@@ -289,6 +305,7 @@
 },
 {
 "id": "AtreidesHeavy_Bottom_MeshVariant",
+"i": "T_UI_IconClothAtreAssaultPantsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Heavy Pants",
@@ -301,6 +318,7 @@
 },
 {
 "id": "Atreides_Light_Set_Boots",
+"i": "T_UI_IconClothAtre_CombaMovie1MaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Hoplite Boots",
@@ -317,6 +335,7 @@
 },
 {
 "id": "Atreides_Light_Set_Torso",
+"i": "T_UI_IconClothAtre_CombaMovie1MaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Hoplite Cuirass",
@@ -332,6 +351,7 @@
 },
 {
 "id": "Atreides_Light_Set_Gloves",
+"i": "T_UI_IconClothAtre_CombaMovie1MaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Hoplite Gloves",
@@ -348,6 +368,7 @@
 },
 {
 "id": "Atreides_Light_Set_Helmet",
+"i": "T_UI_IconClothAtre_CombaMovie1MaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Hoplite Helm",
@@ -364,6 +385,7 @@
 },
 {
 "id": "Atreides_Light_Set_Bottom",
+"i": "T_UI_IconClothAtre_CombaMovie1MaleBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Hoplite Leggings",
@@ -387,10 +409,12 @@
 "tags": [
 "Items.Clothes.Social.Feet"
 ],
-"folder": "Clothing/MeshVariants"
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Atre_Formal01_Gloves",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Officer Gloves",
@@ -403,6 +427,7 @@
 },
 {
 "id": "MTX_Atre_Formal01_Bottom",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Officer Pants",
@@ -415,6 +440,7 @@
 },
 {
 "id": "MTX_Atre_Formal01_Top",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Officer Shirt",
@@ -487,6 +513,7 @@
 },
 {
 "id": "AtreidesScout_Boots_MeshVariant",
+"i": "T_UI_IconClothAtreScout01BootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Scout Boots",
@@ -499,6 +526,7 @@
 },
 {
 "id": "AtreidesScout_Top_MeshVariant",
+"i": "T_UI_IconClothAtreScout01TopsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Scout Chestpiece",
@@ -511,6 +539,7 @@
 },
 {
 "id": "AtreidesScout_Gloves_MeshVariant",
+"i": "T_UI_IconClothAtreScout01GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Scout Gloves",
@@ -523,6 +552,7 @@
 },
 {
 "id": "AtreidesScout_Helmet_MeshVariant",
+"i": "T_UI_IconClothAtreScout01HeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Scout Helmet",
@@ -535,6 +565,7 @@
 },
 {
 "id": "AtreidesScout_Bottom_MeshVariant",
+"i": "T_UI_IconClothAtreScout01BottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Atreides Scout Pants",
@@ -544,6 +575,76 @@
 "Items.Clothes.ScoutArmor.Legs"
 ],
 "folder": "Clothing/MeshVariants/Light"
+},
+{
+"id": "Atreides_Stillsuit_Boots",
+"i": "T_UI_IconClothAtreides_Stillsuit01_MaleShoesR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Atreides Stillsuit Boots",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Feet"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Atreides_Stillsuit_Gloves",
+"i": "T_UI_IconClothAtreides_Stillsuit01_MaleGlovesR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Atreides Stillsuit Gloves",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Hands"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Atreides_Stillsuit_Helmet",
+"i": "T_UI_IconClothAtreides_Stillsuit01_MaleHelmetR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Atreides Stillsuit Helmet",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Head"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Atreides_Stillsuit_Top",
+"i": "T_UI_IconClothAtreides_Stillsuit01_MaleTopR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Atreides Stillsuit Top",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Torso"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "ConsoleJacket_01_Variant",
+"kind": "skin",
+"domain": "armor",
+"name": "Average Console Enjoyer's Jacket",
+"named": true,
+"desc": "Some people were born to push buttons on consoles. With this jacket, they do it in style.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D",
+"new": 1
 },
 {
 "id": "B1C3_Specializaton_Helmet_Combat",
@@ -730,6 +831,7 @@
 },
 {
 "id": "Fremen_FedaykinArmor_Boots",
+"i": "T_UI_IconClothCombatFedaykinArmorShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Boots of an Unwalked Path",
@@ -746,6 +848,7 @@
 },
 {
 "id": "FremenStillsuit_Movie3_Boots",
+"i": "T_UI_IconClothFremMovieStillsuit03ShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Boots of the Farthest Sands",
@@ -770,6 +873,7 @@
 },
 {
 "id": "MTX_Atre_CaladanTrenchcoat_Boots",
+"i": "T_UI_IconClothAtreSocialOutfit02FootwearMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Caladan Storm Boots",
@@ -786,6 +890,7 @@
 },
 {
 "id": "MTX_Atre_CaladanTrenchcoat_Gloves",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Caladan Storm Gloves",
@@ -802,6 +907,7 @@
 },
 {
 "id": "MTX_Atre_CaladanTrenchcoat_Bottom",
+"i": "T_UI_IconClothAtreSocialOutfit02BottomsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Caladan Storm Trousers",
@@ -817,6 +923,7 @@
 },
 {
 "id": "MTX_Atre_CaladanTrenchcoat_Top",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Caladan Stormcoat",
@@ -831,7 +938,128 @@
 "folder": "Clothing/MeshVariants/Social"
 },
 {
+"id": "B1C4_LegendaryHeavy_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Boots",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "The_Pit_Cosmetic_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Boots",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "B1C4_LegendaryHeavy_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Chestplate",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "The_Pit_Cosmetic_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Chestplate",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "B1C4_LegendaryHeavy_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Gauntlets",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "The_Pit_Cosmetic_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Gauntlets",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "B1C4_LegendaryHeavy_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Helmet",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "The_Pit_Cosmetic_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Helmet",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "B1C4_LegendaryHeavy_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Pants",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
+"id": "The_Pit_Cosmetic_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "Castra's Pants",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Heavy"
+},
+{
 "id": "Choam_Assault_Boots_MeshVariant",
+"i": "T_UI_IconClothChoamAssaultBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Assault Boots",
@@ -844,6 +1072,7 @@
 },
 {
 "id": "Choam_Assault_Top_MeshVariant",
+"i": "T_UI_IconClothChoamAssaultTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Assault Chestpiece",
@@ -856,6 +1085,7 @@
 },
 {
 "id": "Choam_Assault_Gloves_MeshVariant",
+"i": "T_UI_IconClothChoamAssaultGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Assault Gloves",
@@ -868,6 +1098,7 @@
 },
 {
 "id": "Choam_Assault_Helmet_MeshVariant",
+"i": "T_UI_IconClothChoamAssaultHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Assault Helmet",
@@ -880,6 +1111,7 @@
 },
 {
 "id": "Choam_Assault_Bottom_MeshVariant",
+"i": "T_UI_IconClothChoamAssaultBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Assault Pants",
@@ -892,6 +1124,7 @@
 },
 {
 "id": "Choam_HeavyArmor_Boots_MeshVariant",
+"i": "T_UI_IconClothChoamHeavyBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Heavy Boots",
@@ -904,6 +1137,7 @@
 },
 {
 "id": "Choam_HeavyArmor_Top_MeshVariant",
+"i": "T_UI_IconClothChoamHeavyTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Heavy Chestplate",
@@ -916,6 +1150,7 @@
 },
 {
 "id": "Choam_HeavyArmor_Gloves_MeshVariant",
+"i": "T_UI_IconClothChoamHeavyGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Heavy Gauntlets",
@@ -928,6 +1163,7 @@
 },
 {
 "id": "Choam_HeavyArmor_Bottom_MeshVariant",
+"i": "T_UI_IconClothChoamHeavyBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Heavy Greaves",
@@ -940,6 +1176,7 @@
 },
 {
 "id": "Choam_HeavyArmor_Helmet_MeshVariant",
+"i": "T_UI_IconClothChoamHeavyHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "CHOAM Heavy Helmet",
@@ -964,10 +1201,12 @@
 "Items.Clothes.Social.Head",
 "Items.Clothes.Stillsuit.Head"
 ],
-"folder": "Clothing/MeshVariants"
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "TMobile_Boots",
+"i": "T_UI_IconClothSocialSmug_EntrepreneurCasualTMobileMaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Comms Boots",
@@ -980,6 +1219,7 @@
 },
 {
 "id": "TMobile_Gloves",
+"i": "T_UI_IconClothSocialSmug_EntrepreneurCasualTMobileMaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Comms Gloves",
@@ -992,6 +1232,7 @@
 },
 {
 "id": "TMobile_Bottom",
+"i": "T_UI_IconClothSocialSmug_EntrepreneurCasualTMobileMaleBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Comms Pants",
@@ -1004,6 +1245,7 @@
 },
 {
 "id": "TMobile_Top",
+"i": "T_UI_IconClothSocialSmug_EntrepreneurCasualTMobileMaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Comms Top",
@@ -1016,6 +1258,7 @@
 },
 {
 "id": "Halloween2026_PlagueDoctorMask_Hood",
+"i": "T_UI_IconClothWaterS_HeavyAmrorDLC_MaleHeadR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Contagion Cowl",
@@ -1028,6 +1271,7 @@
 },
 {
 "id": "Halloween2026_PlagueDoctorMask_NoHood",
+"i": "T_UI_IconClothWaterS_HeavyAmrorDLC_MaleHeadR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Contagion Visor",
@@ -1084,7 +1328,8 @@
 "tags": [
 "Items.Clothes.HeavyArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Heavy"
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smug_HeavyArmor_Bottom",
@@ -1144,7 +1389,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smug_LightArmor_Bottom",
@@ -1172,6 +1418,7 @@
 },
 {
 "id": "Fremen_FedaykinArmor_Top",
+"i": "T_UI_IconClothCombatFedaykinArmorTopMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Cuirass of an Unwalked Path",
@@ -1187,6 +1434,7 @@
 },
 {
 "id": "FremenStillsuit_Movie3_Top",
+"i": "T_UI_IconClothFremMovieStillsuit03BodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Cuirass of the Farthest Sands",
@@ -1199,6 +1447,7 @@
 },
 {
 "id": "Halloween2026_Radsuit_Variant",
+"i": "T_UI_IconClothSmugRadiationSuitFullbodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Derelict Recovery Suit",
@@ -1211,6 +1460,7 @@
 },
 {
 "id": "MTX_DesertMechanic_Footwear",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Desert Mechanic Boots",
@@ -1223,6 +1473,7 @@
 },
 {
 "id": "MTX_DesertMechanic_Top",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Desert Mechanic Chestpiece",
@@ -1235,6 +1486,7 @@
 },
 {
 "id": "MTX_DesertMechanic_Gloves",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Desert Mechanic Gloves",
@@ -1247,6 +1499,7 @@
 },
 {
 "id": "MTX_DesertMechanic_Headwear",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Desert Mechanic Mask",
@@ -1259,6 +1512,7 @@
 },
 {
 "id": "MTX_DesertMechanic_Bottom",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Desert Mechanic Pants",
@@ -1271,6 +1525,7 @@
 },
 {
 "id": "MTX_Fremen_MovieSuit_Top_MeshVariant",
+"i": "T_UI_IconClothFremMovieStillsuit01BodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Dune 2021 Stillsuit Body",
@@ -1283,6 +1538,7 @@
 },
 {
 "id": "MTX_Fremen_MovieSuit_Boots_MeshVariant",
+"i": "T_UI_IconClothFremMovieStillsuit01ShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Dune 2021 Stillsuit Boots",
@@ -1295,6 +1551,7 @@
 },
 {
 "id": "MTX_Fremen_MovieSuit_Gloves_MeshVariant",
+"i": "T_UI_IconClothFremMovieStillsuit01GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Dune 2021 Stillsuit Gloves",
@@ -1307,6 +1564,7 @@
 },
 {
 "id": "MTX_Fremen_MovieSuit_Helmet_MeshVariant",
+"i": "T_UI_IconClothFremMovieStillsuit01HoodMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Dune 2021 Stillsuit Mask",
@@ -1319,6 +1577,7 @@
 },
 {
 "id": "Choam_Scout_Boots_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Duneman Scout Boots",
@@ -1331,6 +1590,7 @@
 },
 {
 "id": "Choam_Scout_Gloves_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Duneman Scout Gloves",
@@ -1343,6 +1603,7 @@
 },
 {
 "id": "Choam_Scout_Helmet_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherHeadR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Duneman Scout Helmet",
@@ -1355,6 +1616,7 @@
 },
 {
 "id": "Choam_Scout_Top_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Duneman Scout Jacket",
@@ -1367,6 +1629,7 @@
 },
 {
 "id": "Choam_Scout_Bottom_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Duneman Scout Pants",
@@ -1387,10 +1650,12 @@
 "tags": [
 "Items.Clothes.HeavyArmor.Head"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Fremen_FedaykinArmor_Gloves",
+"i": "T_UI_IconClothCombatFedaykinArmorGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Gauntlets of an Unwalked Path",
@@ -1419,6 +1684,7 @@
 },
 {
 "id": "Fremen_FedaykinArmor_Bottom",
+"i": "T_UI_IconClothCombatFedaykinArmorBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Greaves of an Unwalked Path",
@@ -1506,6 +1772,7 @@
 },
 {
 "id": "Harkonnen_Heavy_Set_Boots",
+"i": "T_UI_IconClothHark_CombaMovie2MaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Cataphract Boots",
@@ -1522,6 +1789,7 @@
 },
 {
 "id": "Harkonnen_Heavy_Set_Torso",
+"i": "T_UI_IconClothHark_CombaMovie2MaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Cataphract Cuirass",
@@ -1537,6 +1805,7 @@
 },
 {
 "id": "Harkonnen_Heavy_Set_Gloves",
+"i": "T_UI_IconClothHark_CombaMovie2MaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Cataphract Gauntlets",
@@ -1553,6 +1822,7 @@
 },
 {
 "id": "Harkonnen_Heavy_Set_Helmet",
+"i": "T_UI_IconClothHark_CombaMovie2MaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Cataphract Helm",
@@ -1569,6 +1839,7 @@
 },
 {
 "id": "Harkonnen_Heavy_Set_Bottom",
+"i": "T_UI_IconClothHark_CombaMovie2MaleBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Cataphract Leggings",
@@ -1616,7 +1887,8 @@
 "tags": [
 "Items.Clothes.HeavyArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Heavy"
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_HeavyArmor_Bottom",
@@ -1676,7 +1948,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_LightArmor_Bottom",
@@ -1692,6 +1965,7 @@
 },
 {
 "id": "HarkonnenHeavy_Boots_MeshVariant",
+"i": "T_UI_IconClothHarkHeavyBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Heavy Boots",
@@ -1704,6 +1978,7 @@
 },
 {
 "id": "HarkonnenHeavy_Top_MeshVariant",
+"i": "T_UI_IconClothHarkHeavyTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Heavy Chest",
@@ -1716,6 +1991,7 @@
 },
 {
 "id": "HarkonnenHeavy_Gloves_MeshVariant",
+"i": "T_UI_IconClothHarkHeavyGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Heavy Gloves",
@@ -1728,6 +2004,7 @@
 },
 {
 "id": "HarkonnenHeavy_Helmet_MeshVariant",
+"i": "T_UI_IconClothHarkHeavyHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Heavy Helmet",
@@ -1740,6 +2017,7 @@
 },
 {
 "id": "HarkonnenHeavy_Bottom_MeshVariant",
+"i": "T_UI_IconClothHarkHeavyBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Heavy Legs",
@@ -1751,7 +2029,22 @@
 "folder": "Clothing/MeshVariants/Heavy"
 },
 {
+"id": "Harkonnen_Pilot_Helmet",
+"i": "T_UI_Crafting_Icon_Modifier_Default_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Harkonnen Pilot Helmet",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
 "id": "Hark_Scout_Boots",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Boots",
@@ -1764,6 +2057,7 @@
 },
 {
 "id": "HarkonnenScout_Boots_MeshVariant",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyShoesFemR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Boots",
@@ -1776,6 +2070,7 @@
 },
 {
 "id": "Hark_Scout_Top",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Chestpiece",
@@ -1788,6 +2083,7 @@
 },
 {
 "id": "HarkonnenScout_Top_MeshVariant",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Chestpiece",
@@ -1800,6 +2096,7 @@
 },
 {
 "id": "Hark_Scout_Gloves",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Gauntlets",
@@ -1812,6 +2109,7 @@
 },
 {
 "id": "HarkonnenScout_Gloves_MeshVariant",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Gauntlets",
@@ -1824,6 +2122,7 @@
 },
 {
 "id": "Hark_Scout_Helmet",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Helmet",
@@ -1836,6 +2135,7 @@
 },
 {
 "id": "HarkonnenScout_Helmet_MeshVariant",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Helmet",
@@ -1848,6 +2148,7 @@
 },
 {
 "id": "Hark_Scout_Bottom",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyBottomsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Pants",
@@ -1860,6 +2161,7 @@
 },
 {
 "id": "HarkonnenScout_Bottom_MeshVariant",
+"i": "T_UI_IconClothHarkScoutArmorFullbodyBottomsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Scout Pants",
@@ -1871,7 +2173,64 @@
 "folder": "Clothing/MeshVariants/Light"
 },
 {
+"id": "Harkonnen_Stillsuit_Boots",
+"i": "T_UI_IconClothHark_Stillsuit01_MaleShoesR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Harkonnen Stillsuit Boots",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Feet"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Harkonnen_Stillsuit_Gloves",
+"i": "T_UI_IconClothHark_Stillsuit01_MaleGlovesR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Harkonnen Stillsuit Gloves",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Hands"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Harkonnen_Stillsuit_Helmet",
+"i": "T_UI_IconClothHark_Stillsuit01_MaleHelmetR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Harkonnen Stillsuit Helmet",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Head"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
+"id": "Harkonnen_Stillsuit_Top",
+"i": "T_UI_IconClothHark_Stillsuit01_MaleTopR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Harkonnen Stillsuit Top",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Clothes.Stillsuit.Torso"
+],
+"folder": "Clothing/MeshVariants/Stillsuit",
+"new": 1
+},
+{
 "id": "HarkonnenTraitor_Boots_MeshVariant",
+"i": "T_UI_IconClothHarkTraitorBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Traitor Boots",
@@ -1884,6 +2243,7 @@
 },
 {
 "id": "HarkonnenTraitor_Top_MeshVariant",
+"i": "T_UI_IconClothHarkTraitorTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Traitor Chestpiece",
@@ -1896,6 +2256,7 @@
 },
 {
 "id": "HarkonnenTraitor_Gloves_MeshVariant",
+"i": "T_UI_IconClothHarkTraitorGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Traitor Gauntlets",
@@ -1908,6 +2269,7 @@
 },
 {
 "id": "HarkonnenTraitor_Helmet_MeshVariant",
+"i": "T_UI_IconClothHarkTraitorHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Traitor Helmet",
@@ -1920,6 +2282,7 @@
 },
 {
 "id": "HarkonnenTraitor_Bottom_MeshVariant",
+"i": "T_UI_IconClothHarkTraitorBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Harkonnen Traitor Pants",
@@ -1991,67 +2354,8 @@
 "folder": "Clothing/MeshVariants"
 },
 {
-"id": "MTX_HeavyRacer_Boots",
-"kind": "skin",
-"domain": "armor",
-"name": "Heavy Racer Boots",
-"named": true,
-"desc": "A customization for boots.",
-"tags": [
-"Items.Clothes.ScoutArmor.Feet"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_HeavyRacer_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "Heavy Racer Chestpiece",
-"named": true,
-"desc": "A customization for chest pieces.",
-"tags": [
-"Items.Clothes.ScoutArmor.Torso"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_HeavyRacer_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "Heavy Racer Gloves",
-"named": true,
-"desc": "A customization for gloves.",
-"tags": [
-"Items.Clothes.ScoutArmor.Hands"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_HeavyRacer_Helmet",
-"kind": "skin",
-"domain": "armor",
-"name": "Heavy Racer Mask",
-"named": true,
-"desc": "A customization for helmets.",
-"tags": [
-"Items.Clothes.ScoutArmor.Head"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
-"id": "MTX_HeavyRacer_Bottom",
-"kind": "skin",
-"domain": "armor",
-"name": "Heavy Racer Pants",
-"named": true,
-"desc": "A customization for pants.",
-"tags": [
-"Items.Clothes.ScoutArmor.Legs"
-],
-"folder": "Clothing/MeshVariants"
-},
-{
 "id": "Fremen_FedaykinArmor_Helmet",
+"i": "T_UI_IconClothCombatFedaykinArmorHelmetMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Helm of an Unwalked Path",
@@ -2092,6 +2396,7 @@
 },
 {
 "id": "KirabHeavy_T2_Boots_MeshVariant",
+"i": "T_UI_IconClothKirabHeavyShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Heavy Boots",
@@ -2104,6 +2409,7 @@
 },
 {
 "id": "KirabHeavy_T2_Top_MeshVariant",
+"i": "T_UI_IconClothKirabHeavyBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Heavy Chestpiece",
@@ -2116,6 +2422,7 @@
 },
 {
 "id": "KirabHeavy_T2_Gloves_MeshVariant",
+"i": "T_UI_IconClothKirabHeavyGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Heavy Gauntlets",
@@ -2128,6 +2435,7 @@
 },
 {
 "id": "KirabHeavy_T2_Helmet_MeshVariant",
+"i": "T_UI_IconClothKirabHeavyHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Heavy Helmet",
@@ -2140,6 +2448,7 @@
 },
 {
 "id": "KirabHeavy_T2_Bottom_MeshVariant",
+"i": "T_UI_IconClothKirabHeavyBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Heavy Pants",
@@ -2212,6 +2521,7 @@
 },
 {
 "id": "NativeStillsuit_T2_Top_MeshVariant",
+"i": "T_UI_IconClothNatiStillsuit01BodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Stillsuit Body",
@@ -2224,6 +2534,7 @@
 },
 {
 "id": "NativeStillsuit_T2_Boots_MeshVariant",
+"i": "T_UI_IconClothNatiStillsuit01ShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Stillsuit Boots",
@@ -2236,6 +2547,7 @@
 },
 {
 "id": "NativeStillsuit_T2_Gloves_MeshVariant",
+"i": "T_UI_IconClothNatiStillsuit01GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Stillsuit Gloves",
@@ -2248,6 +2560,7 @@
 },
 {
 "id": "NativeStillsuit_T2_Helmet_MeshVariant",
+"i": "T_UI_IconClothNatiStillsuit01HoodMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Kirab Stillsuit Mask",
@@ -2272,6 +2585,7 @@
 },
 {
 "id": "Smuggler_Stillsuit_Set_Boots",
+"i": "T_UI_IconClothSmug_StillsuiGurneyHaleckShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Longhaul Boots",
@@ -2288,6 +2602,7 @@
 },
 {
 "id": "Smuggler_Stillsuit_Set_Gloves",
+"i": "T_UI_IconClothSmug_StillsuiGurneyHaleckGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Longhaul Gloves",
@@ -2304,6 +2619,7 @@
 },
 {
 "id": "Smuggler_Stillsuit_Set_Helmet",
+"i": "T_UI_IconClothSmug_StillsuiGurneyHaleckHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Longhaul Helm",
@@ -2320,6 +2636,7 @@
 },
 {
 "id": "Smuggler_Stillsuit_Set_Torso",
+"i": "T_UI_IconClothSmug_StillsuiGurneyHaleckTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Longhaul Jacket",
@@ -2336,6 +2653,7 @@
 },
 {
 "id": "Sandtrout_T0_Gloves_MeshVariant",
+"i": "T_UI_IconClothNatiSandtroutLeatherGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Makeshift Gloves Variant",
@@ -2348,6 +2666,7 @@
 },
 {
 "id": "Sandtrout_T0_Helmet_MeshVariant",
+"i": "T_UI_IconClothNatiSandtroutLeatherHatMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Makeshift Hood Variant",
@@ -2360,6 +2679,7 @@
 },
 {
 "id": "Sandtrout_T0_Top_MeshVariant",
+"i": "T_UI_IconClothNatiSandtroutLeatherTopMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Makeshift Jacket Variant",
@@ -2372,6 +2692,7 @@
 },
 {
 "id": "Sandtrout_T0_Bottom_MeshVariant",
+"i": "T_UI_IconClothNatiSandtroutLeatherPantMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Makeshift Pants Variant",
@@ -2384,6 +2705,7 @@
 },
 {
 "id": "Sandtrout_T0_Boots_MeshVariant",
+"i": "T_UI_IconClothNatiSandtroutLeatherShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Makeshift Shoes Variant",
@@ -2420,6 +2742,7 @@
 },
 {
 "id": "MTX_Smug_Formal01_Gloves",
+"i": "T_UI_IconMTXClothCombatSmugSocial01GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Master Operative of the Dunes Gloves",
@@ -2440,10 +2763,12 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Head"
 ],
-"folder": "Clothing/MeshVariants"
+"folder": "Clothing/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Smug_Formal01_Top",
+"i": "T_UI_IconMTXClothCombatSmugSocial01TopMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Master Operative of the Dunes Jacket",
@@ -2456,6 +2781,7 @@
 },
 {
 "id": "MTX_Smug_Formal01_Bottom",
+"i": "T_UI_IconMTXClothCombatSmugSocial01BottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Master Operative of the Dunes Trousers",
@@ -2528,6 +2854,7 @@
 },
 {
 "id": "MercHeavy_T5_Boots_MeshVariant",
+"i": "T_UI_IconClothMercHeavyBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Heavy Boots",
@@ -2540,6 +2867,7 @@
 },
 {
 "id": "MercHeavy_T5_Top_MeshVariant",
+"i": "T_UI_IconClothMercHeavyBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Heavy Chestplate",
@@ -2552,6 +2880,7 @@
 },
 {
 "id": "MercHeavy_T5_Gloves_MeshVariant",
+"i": "T_UI_IconClothMercHeavyGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Heavy Gloves",
@@ -2564,6 +2893,7 @@
 },
 {
 "id": "MercHeavy_T5_Helmet_MeshVariant",
+"i": "T_UI_IconClothMercHeavyHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Heavy Helmet",
@@ -2576,6 +2906,7 @@
 },
 {
 "id": "MercHeavy_T5_Bottom_MeshVariant",
+"i": "T_UI_IconClothMercHeavyBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Heavy Pants",
@@ -2588,6 +2919,7 @@
 },
 {
 "id": "MercLight_T5_Boots_MeshVariant",
+"i": "T_UI_IconClothMercLightBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Light Boots",
@@ -2600,6 +2932,7 @@
 },
 {
 "id": "MercLight_T5_Top_MeshVariant",
+"i": "T_UI_IconClothMercLightBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Light Chest Piece",
@@ -2612,6 +2945,7 @@
 },
 {
 "id": "MercLight_T5_Gloves_MeshVariant",
+"i": "T_UI_IconClothMercLightGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Light Gauntlets",
@@ -2624,6 +2958,7 @@
 },
 {
 "id": "MercLight_T5_Helmet_MeshVariant",
+"i": "T_UI_IconClothMercLightHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Light Helmet",
@@ -2636,6 +2971,7 @@
 },
 {
 "id": "MercLight_T5_Bottom_MeshVariant",
+"i": "T_UI_IconClothMercLightBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Light Pants",
@@ -2648,6 +2984,7 @@
 },
 {
 "id": "MercStillsuit_T5_Top_MeshVariant",
+"i": "T_UI_IconClothMercStillsuitBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Stillsuit Body",
@@ -2660,6 +2997,7 @@
 },
 {
 "id": "MercStillsuit_T5_Boots_MeshVariant",
+"i": "T_UI_IconClothMercStillsuitShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Stillsuit Boots",
@@ -2672,6 +3010,7 @@
 },
 {
 "id": "MercStillsuit_T5_Gloves_MeshVariant",
+"i": "T_UI_IconClothMercStillsuitGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Stillsuit Gloves",
@@ -2684,6 +3023,7 @@
 },
 {
 "id": "MercStillsuit_T5_Helmet_MeshVariant",
+"i": "T_UI_IconClothMercStillsuitHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Mercenary Stillsuit Mask",
@@ -2828,6 +3168,7 @@
 },
 {
 "id": "ArrakeenStillsuit_T4_Top_MeshVariant",
+"i": "T_UI_IconClothSmugArrakeenStillsuitBodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Native Stillsuit Body",
@@ -2840,6 +3181,7 @@
 },
 {
 "id": "ArrakeenStillsuit_T4_Boots_MeshVariant",
+"i": "T_UI_IconClothSmugArrakeenStillsuitShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Native Stillsuit Boots",
@@ -2852,6 +3194,7 @@
 },
 {
 "id": "ArrakeenStillsuit_T4_Gloves_MeshVariant",
+"i": "T_UI_IconClothSmugArrakeenStillsuitGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Native Stillsuit Gloves",
@@ -2864,6 +3207,7 @@
 },
 {
 "id": "ArrakeenStillsuit_T4_Helmet_MeshVariant",
+"i": "T_UI_IconClothSmugArrakeenStillsuitHelmetMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Native Stillsuit Mask",
@@ -2873,126 +3217,6 @@
 "Items.Clothes.Stillsuit.Head"
 ],
 "folder": "Clothing/MeshVariants/Stillsuit"
-},
-{
-"id": "The_Pit_Cosmetic_Boots",
-"kind": "skin",
-"domain": "armor",
-"name": "Paragon of the Polar Sink Light Armor Boots Variant",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Feet"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "The_Pit_Cosmetic_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "Paragon of the Polar Sink Light Armor Breastplate Variant",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Torso"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "The_Pit_Cosmetic_Bottom",
-"kind": "skin",
-"domain": "armor",
-"name": "Paragon of the Polar Sink Light Armor Chausses Variant",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Legs"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "The_Pit_Cosmetic_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "Paragon of the Polar Sink Light Armor Gloves Variant",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Hands"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "The_Pit_Cosmetic_Helmet",
-"kind": "skin",
-"domain": "armor",
-"name": "Paragon of the Polar Sink Light Armor Helm Variant",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Head"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_LegendaryHeavy_Boots",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Legendary Heavy Boots NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Feet"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_LegendaryHeavy_Bottom",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Legendary Heavy Bottom NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Legs"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_LegendaryHeavy_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Legendary Heavy Gloves NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Hands"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_LegendaryHeavy_Helmet",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Legendary Heavy Helmet NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Head"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_LegendaryHeavy_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Legendary Heavy Top NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Torso"
-],
-"folder": "Clothing/MeshVariants/Heavy"
 },
 {
 "id": "B1C4_LegendaryLight_Boots",
@@ -3047,126 +3271,6 @@
 "kind": "skin",
 "domain": "armor",
 "name": "PH_Legendary Light Top NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Torso"
-],
-"folder": "Clothing/MeshVariants/Light"
-},
-{
-"id": "B1C4_Watershipper_Heavy_Boots",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Heavy Boots NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Feet"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_Watershipper_Heavy_Bottom",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Heavy Bottom NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Legs"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_Watershipper_Heavy_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Heavy Gloves NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Hands"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_Watershipper_Heavy_Helmet",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Heavy Helmet NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Head"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_Watershipper_Heavy_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Heavy Top NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.HeavyArmor.Torso"
-],
-"folder": "Clothing/MeshVariants/Heavy"
-},
-{
-"id": "B1C4_Watershipper_Light_Boots",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Light Boots NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Feet"
-],
-"folder": "Clothing/MeshVariants/Light"
-},
-{
-"id": "B1C4_Watershipper_Light_Bottom",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Light Bottom NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Legs"
-],
-"folder": "Clothing/MeshVariants/Light"
-},
-{
-"id": "B1C4_Watershipper_Light_Gloves",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Light Gloves NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Hands"
-],
-"folder": "Clothing/MeshVariants/Light"
-},
-{
-"id": "B1C4_Watershipper_Light_Helmet",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Light Helmet NAME",
-"named": true,
-"desc": "",
-"tags": [
-"Items.Clothes.ScoutArmor.Head"
-],
-"folder": "Clothing/MeshVariants/Light"
-},
-{
-"id": "B1C4_Watershipper_Light_Top",
-"kind": "skin",
-"domain": "armor",
-"name": "PH_Watershipper Light Top NAME",
 "named": true,
 "desc": "",
 "tags": [
@@ -3232,7 +3336,78 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Legs"
 ],
-"folder": "Clothing/MeshVariants/Stillsuit"
+"folder": "Clothing/MeshVariants/Stillsuit",
+"i": "T_UI_IconClothPlanetologistBottomMaleR_D"
+},
+{
+"id": "WaterCrisis_Social_outfit_Boots",
+"i": "T_UI_IconMTXClothSmugSocialSuit03FootwearMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Polar Mantle Cuffed Boots",
+"named": true,
+"desc": "This variant light armor set is in the style of those who seek protection of their body’s heat and water, ideal for traversing the northern Polar Sink. It also cuts quite the silhouette on dark, lonesome nights in a stark landscape.",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "WaterCrisis_Social_outfit_Gloves",
+"i": "T_UI_IconMTXClothSmugSocialSuit03GlovesMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Polar Mantle Gloves",
+"named": true,
+"desc": "This variant light armor set is in the style of those who seek protection of their body’s heat and water, ideal for traversing the northern Polar Sink. It also cuts quite the silhouette on dark, lonesome nights in a stark landscape.",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "WaterCrisis_Social_outfit_Top",
+"i": "T_UI_IconMTXClothSmugSocialSuit03TopMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Polar Mantle Greatcoat",
+"named": true,
+"desc": "This variant light armor set is in the style of those who seek protection of their body’s heat and water, ideal for traversing the northern Polar Sink. It also cuts quite the silhouette on dark, lonesome nights in a stark landscape.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "WaterCrisis_Social_outfit_Helmet",
+"i": "T_UI_IconMTXClothSmugSocialSuit03HeadwearMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Polar Mantle Masked Helm",
+"named": true,
+"desc": "This variant light armor set is in the style of those who seek protection of their body’s heat and water, ideal for traversing the northern Polar Sink. It also cuts quite the silhouette on dark, lonesome nights in a stark landscape.",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "WaterCrisis_Social_outfit_Bottom",
+"i": "T_UI_IconMTXClothSmugSocialSuit03BottomMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Polar Mantle Thermal Pants",
+"named": true,
+"desc": "This variant light armor set is in the style of those who seek protection of their body’s heat and water, ideal for traversing the northern Polar Sink. It also cuts quite the silhouette on dark, lonesome nights in a stark landscape.",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
 },
 {
 "id": "WaterS_Stillsuit_Boots",
@@ -3292,7 +3467,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Feet"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_WaterS_AssaultArmor_Gloves_MeshVariant",
@@ -3304,7 +3480,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Hands"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_WaterS_AssaultArmor_Helmet_MeshVariant",
@@ -3316,7 +3493,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Head"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_WaterS_AssaultArmor_Top_MeshVariant",
@@ -3328,7 +3506,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_WaterS_AssaultArmor_Bottom_MeshVariant",
@@ -3340,7 +3519,22 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Legs"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "ConsoleJacket_02_Variant",
+"kind": "skin",
+"domain": "armor",
+"name": "Refined Console Connoisseur's Jacket",
+"named": true,
+"desc": "For those who have pushed every button on every console on Arrakis, and have opinions about all of them.",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconTmogItemVariant_D",
+"new": 1
 },
 {
 "id": "The_Quarry_Cosmetic_Boots",
@@ -3403,7 +3597,78 @@
 "folder": "Clothing/MeshVariants/Heavy"
 },
 {
+"id": "Renegade_Light_Boots",
+"i": "T_UI_IconClothSmugRenegadeFullbodyShoesMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Scout Boots",
+"named": true,
+"desc": "Patched boots worn by those who answer to no House",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "Renegade_Light_Gloves",
+"i": "T_UI_IconClothSmugRenegadeFullbodyHandsMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Scout Gloves",
+"named": true,
+"desc": "Patched gloves worn by those who answer to no House",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "Renegade_Light_Helmet",
+"i": "T_UI_CombaSmug_Renegade_Player_HeadwearR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Scout Hood",
+"named": true,
+"desc": "A patched hood worn by those who answer to no House",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "Renegade_Light_Top",
+"i": "T_UI_IconClothSmugRenegadeFullbodyTorsoMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Scout Jacket",
+"named": true,
+"desc": "A patched jacket worn by those who answer to no House",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
+"id": "Renegade_Light_Bottom",
+"i": "T_UI_IconClothSmugRenegadeFullbodyBottomMaleR_D",
+"kind": "skin",
+"domain": "armor",
+"name": "Renegade Scout Pants",
+"named": true,
+"desc": "Patched pants worn by those who answer to no House",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Light",
+"new": 1
+},
+{
 "id": "SandfliesHeavy_T4_Boots_MeshVariant",
+"i": "T_UI_IconClothSandfliesHeavyBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Heavy",
@@ -3416,6 +3681,7 @@
 },
 {
 "id": "SandfliesHeavy_T4_Bottom_MeshVariant",
+"i": "T_UI_IconClothSandfliesHeavyBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Heavy",
@@ -3428,6 +3694,7 @@
 },
 {
 "id": "SandfliesHeavy_T4_Top_MeshVariant",
+"i": "T_UI_IconClothSandfliesHeavyBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Heavy Chestpiece",
@@ -3440,6 +3707,7 @@
 },
 {
 "id": "SandfliesHeavy_T4_Gloves_MeshVariant",
+"i": "T_UI_IconClothSandfliesHeavyGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Heavy Gauntlets",
@@ -3452,6 +3720,7 @@
 },
 {
 "id": "SandfliesHeavy_T4_Helmet_MeshVariant",
+"i": "T_UI_IconClothSandfliesHeavyHeadR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Heavy Helmet",
@@ -3464,6 +3733,7 @@
 },
 {
 "id": "SandfliesLight_T4_Boots_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Light Boots",
@@ -3476,6 +3746,7 @@
 },
 {
 "id": "SandfliesLight_T4_Top_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Light Chest Piece",
@@ -3488,6 +3759,7 @@
 },
 {
 "id": "SandfliesLight_T4_Gloves_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Light Gauntlets",
@@ -3500,6 +3772,7 @@
 },
 {
 "id": "SandfliesLight_T4_Helmet_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherHeadR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Light Helmet",
@@ -3512,6 +3785,7 @@
 },
 {
 "id": "SandfliesLight_T4_Bottom_MeshVariant",
+"i": "T_UI_IconClothSandfliesRusherBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sandflies Light Pants",
@@ -3524,6 +3798,7 @@
 },
 {
 "id": "Sardaukar_Stillsuit_Set_Boots",
+"i": "T_UI_IconClothSard_StillsuitRusher_MaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Averruncus Stillsuit Boots",
@@ -3540,6 +3815,7 @@
 },
 {
 "id": "Sardaukar_Stillsuit_Set_Torso",
+"i": "T_UI_IconClothSard_StillsuitRusher_MaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Averruncus Stillsuit Carapace",
@@ -3556,6 +3832,7 @@
 },
 {
 "id": "Sardaukar_Stillsuit_Set_Helmet",
+"i": "T_UI_IconClothSard_StillsuitRusher_MaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Averruncus Stillsuit Cowl",
@@ -3572,6 +3849,7 @@
 },
 {
 "id": "Sardaukar_Stillsuit_Set_Gloves",
+"i": "T_UI_IconClothSard_StillsuitRusher_MaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Averruncus Stillsuit Gloves",
@@ -3588,6 +3866,7 @@
 },
 {
 "id": "MTX_Sard_Stillsuit_01_Top_MeshVariant",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Bator Body",
@@ -3604,6 +3883,7 @@
 },
 {
 "id": "MTX_Sard_Stillsuit_01_Boots_MeshVariant",
+"i": "T_UI_IconClothSardStillsuit01ShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Bator Boots",
@@ -3620,6 +3900,7 @@
 },
 {
 "id": "MTX_Sard_Stillsuit_01_Gloves_MeshVariant",
+"i": "T_UI_IconClothSardStillsuit01GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Bator Gloves",
@@ -3636,6 +3917,7 @@
 },
 {
 "id": "MTX_Sard_Stillsuit_01_Helmet_MeshVariant",
+"i": "T_UI_IconClothSardStillsuit01HoodMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Bator Mask",
@@ -3652,6 +3934,7 @@
 },
 {
 "id": "Sardaukar_Heavy_Set_Top",
+"i": "T_UI_IconClothSardHeavyCombaMaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Legionnaire Cuirass",
@@ -3667,6 +3950,7 @@
 },
 {
 "id": "Sardaukar_Heavy_Set_Bottom",
+"i": "T_UI_IconClothSardHeavyCombaMaleBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Legionnaire Cuisses",
@@ -3682,6 +3966,7 @@
 },
 {
 "id": "Sardaukar_Heavy_Set_Gloves",
+"i": "T_UI_IconClothSardHeavyCombaMaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Legionnaire Gauntlets",
@@ -3698,6 +3983,7 @@
 },
 {
 "id": "Sardaukar_Heavy_Set_Boots",
+"i": "T_UI_IconClothSardHeavyCombaMaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Legionnaire Greaves",
@@ -3714,6 +4000,7 @@
 },
 {
 "id": "Sardaukar_Heavy_Set_Helmet",
+"i": "T_UI_IconClothSardHeavyCombaMaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Legionnaire Helm",
@@ -3730,6 +4017,7 @@
 },
 {
 "id": "MTX_Sard_Scout_Gloves",
+"i": "T_UI_IconClothSardScoutCombaMaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Velites Bracers",
@@ -3746,6 +4034,7 @@
 },
 {
 "id": "MTX_Sard_Scout_Bottom",
+"i": "T_UI_IconClothSardScoutCombaMaleBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Velites Chausses",
@@ -3761,6 +4050,7 @@
 },
 {
 "id": "MTX_Sard_Scout_Top",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Velites Corslet",
@@ -3776,6 +4066,7 @@
 },
 {
 "id": "MTX_Sard_Scout_Helmet",
+"i": "T_UI_IconClothSardScoutCombaMaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Velites Helmet",
@@ -3792,6 +4083,7 @@
 },
 {
 "id": "MTX_Sard_Scout_Boots",
+"i": "T_UI_IconClothSardScoutCombaMaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Sardaukar Velites Sabatons",
@@ -3808,6 +4100,7 @@
 },
 {
 "id": "ScavengerRagsLight_T1_Boots_MeshVariant",
+"i": "T_UI_IconClothSmugScavengerBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Boots",
@@ -3820,6 +4113,7 @@
 },
 {
 "id": "ScavengerRagsLight_T1_Gloves_MeshVariant",
+"i": "T_UI_IconClothSmugScavengerGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Gloves",
@@ -3832,6 +4126,7 @@
 },
 {
 "id": "ScavengerRagsLight_T1_Helmet_MeshVariant",
+"i": "T_UI_IconClothSmugScavengerHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Hood",
@@ -3844,6 +4139,7 @@
 },
 {
 "id": "ScavengerRagsLight_T1_Bottom_MeshVariant",
+"i": "T_UI_IconClothSmugScavengerBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Pants",
@@ -3856,6 +4152,7 @@
 },
 {
 "id": "ScavengerRagsLight_T1_Top_MeshVariant",
+"i": "T_UI_IconClothSmugScavengerTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Rags Light T1 Top",
@@ -3868,6 +4165,7 @@
 },
 {
 "id": "LeakingStillsuit_T1_Top_MeshVariant",
+"i": "T_UI_IconClothNeutLeakingStillsuitBodyMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Stillsuit Body",
@@ -3880,6 +4178,7 @@
 },
 {
 "id": "LeakingStillsuit_T1_Boots_MeshVariant",
+"i": "T_UI_IconClothNeutLeakingStillsuitBootsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Stillsuit Boots",
@@ -3892,6 +4191,7 @@
 },
 {
 "id": "LeakingStillsuit_T1_Gloves_MeshVariant",
+"i": "T_UI_IconClothNeutLeakingStillsuitGlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Stillsuit Gloves",
@@ -3904,6 +4204,7 @@
 },
 {
 "id": "LeakingStillsuit_T1_Helmet_MeshVariant",
+"i": "T_UI_IconClothNeutLeakingStillsuitHoodMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Scavenger Stillsuit Mask",
@@ -3916,6 +4217,7 @@
 },
 {
 "id": "SlaverLight_T3_Boots_MeshVariant",
+"i": "T_UI_IconClothSlaverRusherBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver  Light Boots",
@@ -3928,6 +4230,7 @@
 },
 {
 "id": "SlaverHeavy_T3_Boots_MeshVariant",
+"i": "T_UI_IconClothSlaverHeavyBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Heavy Boots",
@@ -3940,6 +4243,7 @@
 },
 {
 "id": "SlaverHeavy_T3_Top_MeshVariant",
+"i": "T_UI_IconClothSlaverHeavyBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Heavy Chestpiece",
@@ -3952,6 +4256,7 @@
 },
 {
 "id": "SlaverHeavy_T3_Gloves_MeshVariant",
+"i": "T_UI_IconClothSlaverHeavyGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Heavy Gauntlets",
@@ -3964,6 +4269,7 @@
 },
 {
 "id": "SlaverHeavy_T3_Helmet_MeshVariant",
+"i": "T_UI_IconClothSlaverHeavyHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Heavy Helmet",
@@ -3976,6 +4282,7 @@
 },
 {
 "id": "SlaverHeavy_T3_Bottom_MeshVariant",
+"i": "T_UI_IconClothSlaverHeavyBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Heavy Pants",
@@ -3988,6 +4295,7 @@
 },
 {
 "id": "SlaverLight_T3_Top_MeshVariant",
+"i": "T_UI_IconClothSlaverRusherBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Light Chest Piece",
@@ -4000,6 +4308,7 @@
 },
 {
 "id": "SlaverLight_T3_Gloves_MeshVariant",
+"i": "T_UI_IconClothSlaverRusherGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Light Gauntlets",
@@ -4012,6 +4321,7 @@
 },
 {
 "id": "SlaverLight_T3_Helmet_MeshVariant",
+"i": "T_UI_IconClothSlaverRusherHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Light Helmet",
@@ -4024,6 +4334,7 @@
 },
 {
 "id": "SlaverLight_T3_Bottom_MeshVariant",
+"i": "T_UI_IconClothSlaverRusherBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Light Pants",
@@ -4036,6 +4347,7 @@
 },
 {
 "id": "Choam_Stillsuit_Top_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Body",
@@ -4048,6 +4360,7 @@
 },
 {
 "id": "SlaverStillsuit_T3_Top_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitBodyR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Body",
@@ -4060,6 +4373,7 @@
 },
 {
 "id": "Choam_Stillsuit_Boots_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Boots",
@@ -4072,6 +4386,7 @@
 },
 {
 "id": "SlaverStillsuit_T3_Boots_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitBootsR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Boots",
@@ -4084,6 +4399,7 @@
 },
 {
 "id": "Choam_Stillsuit_Gloves_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Gloves",
@@ -4096,6 +4412,7 @@
 },
 {
 "id": "SlaverStillsuit_T3_Gloves_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Gloves",
@@ -4108,6 +4425,7 @@
 },
 {
 "id": "Choam_Stillsuit_Helmet_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Mask",
@@ -4120,6 +4438,7 @@
 },
 {
 "id": "SlaverStillsuit_T3_Helmet_MeshVariant",
+"i": "T_UI_IconClothSlaverStillsuitHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Slaver Stillsuit Mask",
@@ -4308,7 +4627,8 @@
 "tags": [
 "Items.Clothes.Stillsuit.Hands"
 ],
-"folder": "Clothing/MeshVariants/Stillsuit"
+"folder": "Clothing/MeshVariants/Stillsuit",
+"i": "T_UI_IconClothSmug_StillsuiMaleGlovesR_D"
 },
 {
 "id": "MTX_Smug_Stillsuit_01_Boots_MeshVariant",
@@ -4320,7 +4640,8 @@
 "tags": [
 "Items.Clothes.Stillsuit.Feet"
 ],
-"folder": "Clothing/MeshVariants/Stillsuit"
+"folder": "Clothing/MeshVariants/Stillsuit",
+"i": "T_UI_IconClothSmug_StillsuiMaleShoesR_D"
 },
 {
 "id": "MTX_Smug_Stillsuit_01_Helmet_MeshVariant",
@@ -4332,7 +4653,8 @@
 "tags": [
 "Items.Clothes.Stillsuit.Head"
 ],
-"folder": "Clothing/MeshVariants/Stillsuit"
+"folder": "Clothing/MeshVariants/Stillsuit",
+"i": "T_UI_IconClothSmug_StillsuiMaleHeadR_D"
 },
 {
 "id": "MTX_Smug_Stillsuit_01_Top_MeshVariant",
@@ -4344,7 +4666,8 @@
 "tags": [
 "Items.Clothes.Stillsuit.Torso"
 ],
-"folder": "Clothing/MeshVariants/Stillsuit"
+"folder": "Clothing/MeshVariants/Stillsuit",
+"i": "T_UI_IconClothSmug_StillsuiMaleTopR_D"
 },
 {
 "id": "B1C3_Laborer_Boots",
@@ -4408,6 +4731,7 @@
 },
 {
 "id": "AgentX_Stillsuit_Torso",
+"i": "T_UI_IconClothAgentX_StillsuiMaleTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Stillsuit Body of the Awakened",
@@ -4432,6 +4756,7 @@
 },
 {
 "id": "AgentX_Stillsuit_Boots",
+"i": "T_UI_IconClothAgentX_StillsuiMaleShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Stillsuit Boots of the Awakened",
@@ -4456,6 +4781,7 @@
 },
 {
 "id": "AgentX_Stillsuit_Gloves",
+"i": "T_UI_IconClothAgentX_StillsuiMaleGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Stillsuit Gloves of the Awakened",
@@ -4480,6 +4806,7 @@
 },
 {
 "id": "AgentX_Stillsuit_Helmet",
+"i": "T_UI_IconClothAgentX_StillsuiMaleHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Stillsuit Helmet of the Awakened",
@@ -4600,6 +4927,7 @@
 },
 {
 "id": "MTX_ThopterGsuit_Boots",
+"i": "T_UI_IconClothingSmugThopterGSuitFullbodyShoesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Thopter Pilot Boots",
@@ -4612,6 +4940,7 @@
 },
 {
 "id": "MTX_ThopterGsuit_Top",
+"i": "T_UI_IconClothingSmugThopterGSuitFullbodyTorsoMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Thopter Pilot Chest",
@@ -4624,6 +4953,7 @@
 },
 {
 "id": "MTX_ThopterGsuit_Gloves",
+"i": "T_UI_IconClothingSmugThopterGSuitFullbodyHandsMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Thopter Pilot Gloves",
@@ -4636,6 +4966,7 @@
 },
 {
 "id": "MTX_ThopterGsuit_Bottom",
+"i": "T_UI_IconClothingSmugThopterGSuitFullbodyBottomMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Thopter Pilot Leggings",
@@ -4648,6 +4979,7 @@
 },
 {
 "id": "MTX_ThopterGsuit_Helmet",
+"i": "T_UI_IconClothingSmugThopterGSuitFullbodyHeadMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Thopter Pilot Mask",
@@ -4728,10 +5060,12 @@
 "tags": [
 "Items.Clothes.ScoutArmor.Torso"
 ],
-"folder": "Clothing/MeshVariants/Light"
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothSwordMasterTopMaleT3R_D"
 },
 {
 "id": "MaasKharet_Heavy_Boots",
+"i": "T_UI_IconClothCombatMerc_HeavyArmourShoesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Vermiculated Armor Boots",
@@ -4744,6 +5078,7 @@
 },
 {
 "id": "MaasKharet_Heavy_Top",
+"i": "T_UI_IconClothCombatMerc_HeavyArmourTopR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Vermiculated Armor Breastplate",
@@ -4756,6 +5091,7 @@
 },
 {
 "id": "MaasKharet_Heavy_Helmet",
+"i": "T_UI_IconClothCombatMerc_HeavyArmourHelmetR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Vermiculated Armor Casque",
@@ -4768,6 +5104,7 @@
 },
 {
 "id": "MaasKharet_Heavy_Gloves",
+"i": "T_UI_IconClothCombatMerc_HeavyArmourGlovesR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Vermiculated Armor Gauntlets",
@@ -4780,6 +5117,7 @@
 },
 {
 "id": "MaasKharet_Heavy_Bottom",
+"i": "T_UI_IconClothCombatMerc_HeavyArmourBottomR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Vermiculated Armor Leggings",
@@ -4791,7 +5129,138 @@
 "folder": "Clothing/MeshVariants/Heavy"
 },
 {
+"id": "B1C4_Watershipper_Heavy_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Heavy Boots",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconClothWaterS_HeavyAmror_MaleShoesR_D"
+},
+{
+"id": "B1C4_Watershipper_Heavy_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Heavy Chestplate",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconClothWaterS_HeavyAmror_MaleTopR_D"
+},
+{
+"id": "B1C4_Watershipper_Heavy_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Heavy Gauntlets",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconClothWaterS_HeavyAmror_MaleGlovesR_D"
+},
+{
+"id": "B1C4_Watershipper_Heavy_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Heavy Helmet",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconClothWaterS_HeavyAmror_MaleHeadR_D"
+},
+{
+"id": "B1C4_Watershipper_Heavy_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Heavy Pants",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.HeavyArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Heavy",
+"i": "T_UI_IconClothWaterS_HeavyAmror_MaleBottomR_D"
+},
+{
+"id": "B1C4_Watershipper_Light_Boots",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Scout Boots",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Feet"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothWaterS_Rusher_MaleShoesR_D"
+},
+{
+"id": "B1C4_Watershipper_Light_Gloves",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Scout Gloves",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Hands"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothWaterS_Rusher_MaleGlovesR_D"
+},
+{
+"id": "B1C4_Watershipper_Light_Helmet",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Scout Helmet",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Head"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothWaterS_Rusher_MaleHeadR_D"
+},
+{
+"id": "B1C4_Watershipper_Light_Top",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Scout Jacket",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Torso"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothWaterS_Rusher_MaleTopR_D"
+},
+{
+"id": "B1C4_Watershipper_Light_Bottom",
+"kind": "skin",
+"domain": "armor",
+"name": "Water Shipper Scout Pants",
+"named": true,
+"desc": "",
+"tags": [
+"Items.Clothes.ScoutArmor.Legs"
+],
+"folder": "Clothing/MeshVariants/Light",
+"i": "T_UI_IconClothWaterS_Rusher_MaleBottomR_D"
+},
+{
 "id": "FremenStillsuit_Movie3_Gloves",
+"i": "T_UI_IconClothFremMovieStillsuit03GlovesMaleR_D",
 "kind": "skin",
 "domain": "armor",
 "name": "Wraps of the Farthest Sands",
@@ -4803,6 +5272,21 @@
 "folder": "Clothing/MeshVariants/Stillsuit"
 },
 {
+"id": "MTX_Xbox_Swatch",
+"kind": "swatch",
+"domain": "armor",
+"name": "Black Votive Swatch",
+"named": true,
+"desc": "This specific color is theorized to be the original tint of the Black Votive artifact from Old Terra. Nobody knows why this specific color held religious significance for the people of that age.",
+"tags": [
+"Items.Clothes",
+"Items.Holsters"
+],
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D",
+"new": 1
+},
+{
 "id": "HArmCharDyepackChoam",
 "kind": "swatch",
 "domain": "armor",
@@ -4812,7 +5296,8 @@
 "tags": [
 "Items.Clothes.HeavyArmor"
 ],
-"folder": "Clothing/Swatches"
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "LArmCharDyepackChoam",
@@ -4824,7 +5309,8 @@
 "tags": [
 "Items.Clothes.ScoutArmor"
 ],
-"folder": "Clothing/Swatches"
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "StillSCharDyepackChoam",
@@ -4836,7 +5322,8 @@
 "tags": [
 "Items.Clothes.Stillsuit"
 ],
-"folder": "Clothing/Swatches"
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "HArmCharDyepackFrem",
@@ -4921,7 +5408,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": "Clothing/Swatches"
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "HArmCharDyepackAlexin",
@@ -5916,7 +6404,8 @@
 "tags": [
 "Items.Clothes"
 ],
-"folder": "Clothing/Swatches"
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "HArmCharDyepackKirab",
@@ -5953,6 +6442,21 @@
 "Items.Clothes.Stillsuit"
 ],
 "folder": "Clothing/Swatches"
+},
+{
+"id": "MTX_Community16_Swatch",
+"kind": "swatch",
+"domain": "armor",
+"name": "Loyalty and Community",
+"named": true,
+"desc": "This particular set of colors was used during a brief rebellion against the Imperium. The Emperor and his Sardaukar crushed the small planet and the minor house that initiated it - but they went down together and are remembered for their bonds to one another.",
+"tags": [
+"Items.Clothes",
+"Items.Holsters"
+],
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D",
+"new": 1
 },
 {
 "id": "HArmCharDyepackMaask",
@@ -6025,6 +6529,20 @@
 "Items.Clothes.Stillsuit"
 ],
 "folder": "Clothing/Swatches"
+},
+{
+"id": "MovieProps_Swatch",
+"kind": "swatch",
+"domain": "armor",
+"name": "Movie Props Swatch",
+"named": false,
+"desc": "A color swatch.",
+"tags": [
+"Items.Clothes",
+"Items.Holsters"
+],
+"folder": "Clothing/Swatches",
+"new": 1
 },
 {
 "id": "HArmCharDyepackSandf",
@@ -6185,6 +6703,21 @@
 "desc": "",
 "tags": [],
 "folder": "Clothing/Swatches"
+},
+{
+"id": "MTX_PS_Swatch",
+"kind": "swatch",
+"domain": "armor",
+"name": "White Shrine Swatch",
+"named": true,
+"desc": "This specific color is theorized to be the original tint of the White Shrine artifact from Old Terra. Nobody knows why this specific color held religious significance for the people of that age.",
+"tags": [
+"Items.Clothes",
+"Items.Holsters"
+],
+"folder": "Clothing/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D",
+"new": 1
 },
 {
 "id": "SocialCharDyepackGraben",
@@ -6512,7 +7045,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "Watershippers Global",
@@ -6525,7 +7059,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "Atreides_Medium_Ornithopter",
@@ -6535,7 +7070,8 @@
 "named": true,
 "desc": "An Atreides customization that can be applied to Assault Ornithopters.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "BuggyAtreides",
@@ -6545,7 +7081,8 @@
 "named": true,
 "desc": "An Atreides customization that can be applied to Buggies.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_TransportOrnithopter",
@@ -6555,7 +7092,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "B1C3_Atreides_Buggy_Variant",
@@ -6565,7 +7103,8 @@
 "named": true,
 "desc": "An Atreides Envoy variant of the Buggy.",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Ornitopther",
@@ -6575,7 +7114,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "B1C3_Atreides_Sandbike_Variant",
@@ -6585,7 +7125,8 @@
 "named": true,
 "desc": "An Atreides Envoy variant of the Sandbike.",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "SandbikeAtreides",
@@ -6595,7 +7136,8 @@
 "named": true,
 "desc": "An Atreides customization that can be applied to Sandbikes.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Sandcrawler",
@@ -6605,7 +7147,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Artreides_Light_Ornithopter",
@@ -6615,7 +7158,8 @@
 "named": true,
 "desc": "An Atreides customization that can be applied to Scout Ornithopters.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smuggler_Medium_Ornithopter",
@@ -6625,7 +7169,8 @@
 "named": true,
 "desc": "A Contraband-themed variant of the Assault Ornithopter.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "BuggySmuggler",
@@ -6635,7 +7180,8 @@
 "named": true,
 "desc": "A Contraband-themed variant of the Buggy.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Smuggler_Transport_Ornithopter",
@@ -6645,7 +7191,8 @@
 "named": true,
 "desc": "A Contraband-themed variant of the Carrier Ornithopter.",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "SandbikeSmuggler",
@@ -6655,7 +7202,8 @@
 "named": true,
 "desc": "A Contraband-themed variant of the Sandbike.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Smuggler_Sandcrawler",
@@ -6665,7 +7213,8 @@
 "named": true,
 "desc": "Contraband-themed variant of the Sandcrawler",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smuggler_Light_Ornithopter",
@@ -6675,7 +7224,8 @@
 "named": true,
 "desc": "A Contraband-themed variant of the Scout Ornithopter.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "SandbikeDuneMen",
@@ -6685,7 +7235,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MediumOrnithopterHarkonnen",
@@ -6695,7 +7246,8 @@
 "named": true,
 "desc": "A Harkonnen Assault specialization variant, used to customize 'thopters.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "BuggyHarkonnen",
@@ -6705,7 +7257,8 @@
 "named": true,
 "desc": "A Harkonnen customization that can be applied to Buggies.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_TransportOrnithopter",
@@ -6715,7 +7268,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "B1C3_Harkonnen_Buggy_Variant",
@@ -6725,7 +7279,8 @@
 "named": true,
 "desc": "A Harkonnen Enforcer variant of the Buggy.",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "B1C3_Harkonnen_Sandbike_Variant",
@@ -6735,7 +7290,8 @@
 "named": true,
 "desc": "A Harkonnen Enforcer variant of the Sandbike.",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Ornitopther",
@@ -6745,7 +7301,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "SandbikeHarkonnen",
@@ -6755,7 +7312,8 @@
 "named": true,
 "desc": "A Harkonnen customization that can be applied to Sandbikes.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Sandcrawler",
@@ -6765,7 +7323,8 @@
 "named": true,
 "desc": "",
 "tags": [],
-"folder": "Vehicles/MaterialVariants"
+"folder": "Vehicles/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "LightOrnithopterHarkonnen",
@@ -6775,7 +7334,8 @@
 "named": true,
 "desc": "A Harkonnen customization that can be applied to Scout Ornithopters.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Buggy_Kirab",
@@ -6783,9 +7343,10 @@
 "domain": "vehicle",
 "name": "Kirab Buggy Variant",
 "named": true,
-"desc": "Buggy transmog with Kirab visuals",
+"desc": "Rugged, yet beautiful, the Kirab four man groundcar, aka \"buggy\", provides a new aesthetic for those who wish to travel and mine in style.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Buggy_Nomad",
@@ -6801,11 +7362,12 @@
 "id": "MTX_Sandcrawler_Sandflies",
 "kind": "skin",
 "domain": "vehicle",
-"name": "MTX Sandcrawler Sandflies",
-"named": false,
-"desc": "",
+"name": "Sandflies Sandcrawler Variant",
+"named": true,
+"desc": "Nobody knows spice harvesting like the Sandflies, and nobody else builds a Sandcrawler quite like theirs.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_WaterS_Light_Orni",
@@ -6815,7 +7377,8 @@
 "named": true,
 "desc": "This scout ornithopter is designed for patrol, interception, and aerial response. Named for the Mistral—a cold, cutting wind—it is built to arrive without warning, act decisively, and leave little behind but silence.",
 "tags": [],
-"folder": "Vehicles/MeshVariants"
+"folder": "Vehicles/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "CargoContainerAtreidesSwatch",
@@ -6825,7 +7388,8 @@
 "named": true,
 "desc": "An Atreides-themed color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "CargoContainerUltimateOrnithopterSwatch",
@@ -6835,7 +7399,8 @@
 "named": true,
 "desc": "A color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackUltimate01",
@@ -6845,7 +7410,8 @@
 "named": true,
 "desc": "A special ornithopter swatch",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "CargoContainerChoamSwatch",
@@ -6855,7 +7421,8 @@
 "named": true,
 "desc": "A CHOAM themed color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "AllDyepackChoam",
@@ -6868,7 +7435,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackChoam01",
@@ -6878,7 +7446,8 @@
 "named": true,
 "desc": "A color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "GVehDyePackChoam01",
@@ -6888,7 +7457,8 @@
 "named": true,
 "desc": "A color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "SmugTechGlobal",
@@ -6901,7 +7471,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "SandbikeDyePackDeluxe01",
@@ -6911,7 +7482,8 @@
 "named": true,
 "desc": "A special sandbike swatch",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackFrem01",
@@ -6941,7 +7513,8 @@
 "named": true,
 "desc": "A Harkonnen-themed color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackAlexin01",
@@ -7551,7 +8124,8 @@
 "named": true,
 "desc": "A Maula-themed color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "AllDyepackMaula",
@@ -7564,7 +8138,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackMerc01",
@@ -7596,7 +8171,8 @@
 "tags": [
 "Items.Clothes"
 ],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "CargoContainerRedDSwatch",
@@ -7606,7 +8182,8 @@
 "named": true,
 "desc": "A Red Desert-themed color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackWaterFat01",
@@ -7616,7 +8193,8 @@
 "named": true,
 "desc": "A bright white color swatch for ornithopters.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "FVehDyePackSandF01",
@@ -7689,7 +8267,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "CargoContainerUniversalSwatch",
@@ -7699,7 +8278,8 @@
 "named": true,
 "desc": "A Sunset Dye color swatch.",
 "tags": [],
-"folder": "Vehicles/Swatches"
+"folder": "Vehicles/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "AllDyePackBonusUniversal01",
@@ -7712,7 +8292,8 @@
 "Items.Clothes",
 "Items.Holsters"
 ],
-"folder": ""
+"folder": "",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "RedDesertGlobal",
@@ -7747,7 +8328,8 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "WaterShipper_Rapier",
@@ -7759,7 +8341,8 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword.Rapier"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Minotaur_Memento",
@@ -7771,10 +8354,12 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Nomad_HeavyPistol",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Asteroid Harvester Heavy Pistol",
@@ -7787,6 +8372,7 @@
 },
 {
 "id": "MTX_DesertMechanic_MaulaPistol",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Asteroid Harvester Maula Pistol",
@@ -7799,6 +8385,7 @@
 },
 {
 "id": "MTX_Atreides_Battlerifle",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Atreides Battle Rifle",
@@ -7819,7 +8406,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Rifle.BattleRifle"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Shotgun",
@@ -7831,7 +8419,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Shotgun"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Lasgun",
@@ -7843,7 +8432,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Lasgun"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Maula_Pistol",
@@ -7855,7 +8445,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Pistol"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Spitdart_Rifle",
@@ -7867,7 +8458,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Atre_Sword",
@@ -7879,10 +8471,12 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword.Sword"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Beta_Sword",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "B.E.T.A. Sword",
@@ -7945,6 +8539,7 @@
 },
 {
 "id": "ChoamTechPistol",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "CHOAM Tech Pistol",
@@ -7957,6 +8552,7 @@
 },
 {
 "id": "ChoamTechRifle",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "CHOAM Tech Rifle",
@@ -7969,6 +8565,7 @@
 },
 {
 "id": "ChoamTechSMG",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "CHOAM Tech SMG",
@@ -7981,6 +8578,7 @@
 },
 {
 "id": "ChoamTechSword",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "CHOAM Tech Sword",
@@ -7988,18 +8586,6 @@
 "desc": "A lightweight blade given to those loyal to CHOAM.",
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
-"id": "MTX_Thorvald_LMG",
-"kind": "skin",
-"domain": "weapon",
-"name": "Confederate Mk1",
-"named": true,
-"desc": "Introduced during Ix’s post-war cooperation between House Vernius and the ascendant Technocrat Council, the Confederate Mk1 combines refined Vernius craftsmanship with the modular engineering philosophy that later defined the Ixian Confederacy.",
-"tags": [
-"Items.Holsters.RangedWeapons.Heavy.LMG"
 ],
 "folder": "Weapons/MeshVariants"
 },
@@ -8013,7 +8599,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Shotgun"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smug_Fireballer",
@@ -8025,7 +8612,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Fireballer"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Smug_Heavy_Pistol",
@@ -8037,10 +8625,12 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Pistol"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Taligari_Rifle",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Elacca Wood-Accented Rifle",
@@ -8053,6 +8643,7 @@
 },
 {
 "id": "MTX_Taligari_SMG",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Elacca Wood-Accented SMG",
@@ -8085,7 +8676,8 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Knife.DualDaggers"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconWpnMeleeHarkDualDaggerR_D"
 },
 {
 "id": "G_Suit_MaulaPistol",
@@ -8097,7 +8689,21 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Pistol"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
+},
+{
+"id": "Fremen_Rifle_Variant",
+"kind": "skin",
+"domain": "weapon",
+"name": "Fremen Rifle",
+"named": false,
+"desc": "",
+"tags": [
+"Items.Holsters.RangedWeapons.Light.Rifle.BattleRifle"
+],
+"folder": "Weapons/MeshVariants",
+"new": 1
 },
 {
 "id": "GluttonsMeatHook_Variant",
@@ -8114,6 +8720,20 @@
 "folder": "Weapons/MeshVariants"
 },
 {
+"id": "DLC_B3C3_PulseSword",
+"kind": "skin",
+"domain": "weapon",
+"name": "Haptic Feedback",
+"named": true,
+"desc": "Originally used to train inexperienced troops in the way of the blade, this knife hums and vibrates as it passes through a shield. Many men grew to like the feedback – so did their wives.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D",
+"new": 1
+},
+{
 "id": "Hark_Shotgun",
 "kind": "skin",
 "domain": "weapon",
@@ -8123,7 +8743,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Shotgun"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Karpov_Rifle",
@@ -8135,7 +8756,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Rifle.BattleRifle"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Lasgun",
@@ -8147,7 +8769,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Lasgun"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Maula_Pistol",
@@ -8159,7 +8782,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Pistol"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Spitdart_Rifle",
@@ -8171,7 +8795,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "Hark_Sword",
@@ -8183,10 +8808,12 @@
 "tags": [
 "Items.Holsters.MeleeWeapons.Sword.Sword"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_HeavyRacer_Shotgun",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Heavy Racer Shotgun",
@@ -8199,6 +8826,7 @@
 },
 {
 "id": "MaulaPistol_T1",
+"i": "T_UI_IconWpn2HChoamMaula01_T0R_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Improvised Maula Pistol",
@@ -8210,12 +8838,25 @@
 "folder": "Weapons/MeshVariants"
 },
 {
-"id": "MTX_Kirab_LMG",
+"id": "MTX_Choam_Maula_01_JailerGuard",
 "kind": "skin",
 "domain": "weapon",
-"name": "Kirab LMG Variant",
+"name": "Jailer’s Maula Pistol",
 "named": true,
-"desc": "LMG Customization is the style of the Kirab",
+"desc": "This style of pistol has become popular among prison guards and jailers of all types, and many a prisoner has stared down its barrel.",
+"tags": [
+"Items.Holsters.RangedWeapons.Light.Pistol"
+],
+"folder": "Weapons/MeshVariants"
+},
+{
+"id": "MTX_Kirab_LMG",
+"i": "T_UI_IconTmogItemVariant_D",
+"kind": "skin",
+"domain": "weapon",
+"name": "Kirab Vulcan GAU-92 Variant",
+"named": true,
+"desc": "A Vulcan GAU-92 in the style of the Kirab. Those who survive meeting one rarely forget the sound.",
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.LMG"
 ],
@@ -8227,16 +8868,18 @@
 "domain": "weapon",
 "name": "Makeshift Plaz Knife",
 "named": true,
-"desc": "A glass shard visual for short blades.",
+"desc": "A short blade fashioned from a shard of plaz. Its crude appearance offers little reassurance to anyone facing the point. Necessity seldom waits for proper tools.",
 "tags": [
 "Items.Holsters.MeleeWeapons.Knife.Dirk",
 "Items.Holsters.MeleeWeapons.Knife.Kindjal",
 "Items.Holsters.MeleeWeapons.Knife.ScrapKnife"
 ],
-"folder": "Weapons/MaterialVariants"
+"folder": "Weapons/MaterialVariants",
+"i": "T_UI_IconMTXWpnMeleeScrapKnifeGlassR_D"
 },
 {
 "id": "MinotaurSword_Variant",
+"i": "T_UI_IconWpnMeleeSmugMinoSwordR_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Minotaur Sword",
@@ -8264,18 +8907,6 @@
 "kind": "skin",
 "domain": "weapon",
 "name": "MTX Choam Maula 01 G-Suit",
-"named": false,
-"desc": "",
-"tags": [
-"Items.Holsters.RangedWeapons.Light.Pistol"
-],
-"folder": "Weapons/MeshVariants"
-},
-{
-"id": "MTX_Choam_Maula_01_JailerGuard",
-"kind": "skin",
-"domain": "weapon",
-"name": "MTX Choam Maula 01 Jailer Guard",
 "named": false,
 "desc": "",
 "tags": [
@@ -8413,15 +9044,17 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Pistol"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_SandFlies_Flamethrower",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Sandflies Flamethrower Variant",
 "named": true,
-"desc": "Flamethrower Customization is the style of the Sandflies",
+"desc": "A flamethrower in the style of the Sandflies. In the tunnels beneath the Sentinel, fire reaches around corners that darts cannot.",
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Flamethrower"
 ],
@@ -8429,11 +9062,12 @@
 },
 {
 "id": "MTX_SandFlies_Kindjal",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Sandflies Kindjal Variant",
 "named": true,
-"desc": "Knife Customization is the style of the Sandflies",
+"desc": "A kindjal in the style of the Sandflies, made for the narrow tunnels where they do most of their killing.",
 "tags": [
 "Items.Holsters.MeleeWeapons.Knife.Dirk",
 "Items.Holsters.MeleeWeapons.Knife.Kindjal",
@@ -8443,6 +9077,7 @@
 },
 {
 "id": "Sardaukar_Disruptor",
+"i": "T_UI_IconWpn2HSardDisruptor_01_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Sardaukar Benediction",
@@ -8455,6 +9090,7 @@
 },
 {
 "id": "SardaukarCaptain_Sword",
+"i": "T_UI_IconWpnMeleeSardBladeReward_01R_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Sardaukar Captain Sword",
@@ -8467,6 +9103,7 @@
 },
 {
 "id": "Sardaukar_Broadsword",
+"i": "T_UI_IconMTXWpnMeleeSardBroadSword01R_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Sardaukar Oathblade",
@@ -8478,7 +9115,22 @@
 "folder": "Weapons/MaterialVariants"
 },
 {
+"id": "MTX_Smuggler_Sword",
+"i": "T_UI_IconTmogItemVariant_D",
+"kind": "skin",
+"domain": "weapon",
+"name": "Scoundrel’s Blade",
+"named": true,
+"desc": "A sword for smugglers, scoundrels, and ne’er-do-wells who operate on the fringes and the razor’s edge of dangerous freedom.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword.Sword"
+],
+"folder": "Weapons/MeshVariants",
+"new": 1
+},
+{
 "id": "MTX_Smuggler_Kindjal",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Smuggler Kindjal Variant",
@@ -8492,16 +9144,31 @@
 "folder": "Weapons/MeshVariants"
 },
 {
+"id": "MTX_Smuggler_Kindjal2",
+"kind": "skin",
+"domain": "weapon",
+"name": "Smuggler's Rapier",
+"named": true,
+"desc": "The life of a smuggler is precarious. It is wise to always have a nimble blade in easy reach.",
+"tags": [
+"Items.Holsters.MeleeWeapons.Sword.Rapier"
+],
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D",
+"new": 1
+},
+{
 "id": "Taligari_Pistol",
 "kind": "skin",
 "domain": "weapon",
-"name": "Taligari Viper",
+"name": "Taligari Denuder",
 "named": true,
 "desc": "",
 "tags": [
 "Items.Holsters.RangedWeapons.Heavy.Pistol"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconMTXWpnTaligariServiceSubnosePistolR_D"
 },
 {
 "id": "Fremen_Spitdart_Variant",
@@ -8513,10 +9180,12 @@
 "tags": [
 "Items.Holsters.RangedWeapons.Light.Rifle.SpitDart"
 ],
-"folder": "Weapons/MeshVariants"
+"folder": "Weapons/MeshVariants",
+"i": "T_UI_IconTmogItemVariant_D"
 },
 {
 "id": "MTX_Frameblade_Knife",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "The Frameblade",
@@ -8530,7 +9199,21 @@
 "folder": "Weapons/MeshVariants"
 },
 {
+"id": "MTX_Thorvald_LMG",
+"i": "T_UI_IconTmogItemVariant_D",
+"kind": "skin",
+"domain": "weapon",
+"name": "Thorvald Vulcan GAU-92",
+"named": true,
+"desc": "A Vulcan GAU-92 finished in the colors of House Thorvald. The House tests every batch on its own firing ranges, and the weapons that fail are sold at a discount to Houses the Thorvalds dislike.",
+"tags": [
+"Items.Holsters.RangedWeapons.Heavy.LMG"
+],
+"folder": "Weapons/MeshVariants"
+},
+{
 "id": "MTX_DesertMechanic_Dirk",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Vivisectionist’s Bone Saw",
@@ -8545,6 +9228,7 @@
 },
 {
 "id": "MTX_Gunner_Battlerifle",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Wall Sentinel Battle Rifle Variant",
@@ -8557,6 +9241,7 @@
 },
 {
 "id": "MTX_GunnerSniper_Rifle",
+"i": "T_UI_IconTmogItemVariant_D",
 "kind": "skin",
 "domain": "weapon",
 "name": "Wall Sentinel Long Rifle Variant",
@@ -8589,7 +9274,8 @@
 "tags": [
 "Items.Holsters.MeleeWeapons"
 ],
-"folder": "Weapons/Swatches"
+"folder": "Weapons/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "RWpnDyepackChoam",
@@ -8601,7 +9287,8 @@
 "tags": [
 "Items.Holsters.RangedWeapons"
 ],
-"folder": "Weapons/Swatches"
+"folder": "Weapons/Swatches",
+"i": "T_UI_IconTmogItemSwatches_D"
 },
 {
 "id": "MWpnDyepackFrem",

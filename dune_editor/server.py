@@ -47,7 +47,8 @@ def route_get(path, q):
         s = _need_save()
         return {'catalog': load_json('skills.json'), 'state': editors.get_skills(s.conn)}
     if path == '/api/spec':
-        return editors.get_spec(_need_save().conn)
+        meta = load_json('meta.json')
+        return {**editors.get_spec(_need_save().conn), 'catalog': load_json('keystones.json'), 'new': meta.get('new_traits', [])}
     if path == '/api/recipes':
         s = _need_save()
         return {'catalog': load_json('recipes.json'), 'known': editors.get_recipes(s.conn)}
@@ -173,9 +174,10 @@ class Handler(BaseHTTPRequestHandler):
             return
         data = f.read_bytes()
         self.send_response(200)
-        self.send_header('Content-Type', (mimetypes.guess_type(f.name)[0] or 'application/octet-stream') + '; charset=utf-8')
+        ctype = 'image/webp' if f.suffix == '.webp' else (mimetypes.guess_type(f.name)[0] or 'application/octet-stream')
+        self.send_header('Content-Type', ctype if ctype.startswith('image/') else ctype + '; charset=utf-8')
         self.send_header('Content-Length', str(len(data)))
-        self.send_header('Cache-Control', 'no-store')
+        self.send_header('Cache-Control', 'max-age=3600' if f.suffix == '.webp' else 'no-store')
         self.end_headers()
         self.wfile.write(data)
 

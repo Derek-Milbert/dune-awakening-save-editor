@@ -1,8 +1,9 @@
 """Build data/items.json (every inventory item template in the game) from the game's DT_BaseItems_* data tables and
 ST_Localization_Items, extracted with retoc:
     retoc to-legacy --no-shaders -f Systems/Items/BaseItems <Paks> <out dir>
-usage: python tools/build_item_data.py <dir containing DT_BaseItems_*.uasset> [items_st.json]
-items_st.json is a {key: text} dump of ST_Localization_Items (see build_customization_data.py for the reader).
+usage: python tools/build_item_data.py <dir containing DT_BaseItems_*.uasset> [ST_Localization_Items.json] [--previous old_items.json]
+ST_Localization_Items.json is a {key: text} dump made by tools/dump_localization.py. With --previous (the catalogue of the
+game version before an update) every item that did not exist there is flagged "new": 1.
 
 Each table is a UE DataTable with tagged properties, so rows are walked with the property sizes: row FName, then
 (name FName, type FName, size, array index, type-specific tag, guid flag, value) until the FName 'None'."""
@@ -89,13 +90,23 @@ def text_key(x, o):
     return None
 
 
+def soft_path(x, n, prop):
+    """package path of a SoftObjectProperty (FSoftObjectPath = package FName + asset FName + sub-path FString)"""
+    try: return fname(x, prop[2], n)
+    except Bad: return None
+
+
 def row_info(x, n, props):
     r = {}
+    for k in ('RenderedIcon', 'Icon', 'SimpleIcon'):                      # RenderedIcon is the 3D render shown in the inventory
+        if k in props and props[k][0] == 'SoftObjectProperty':
+            pth = soft_path(x, n, props[k])
+            if pth and pth != 'None': r.setdefault('icons', []).append(pth.rsplit('/', 1)[-1].rsplit('.', 1)[0])
     sd = props.get('StaticData')
     if sd:
         sp, _ = read_props(x, sd[2], n, sd[2] + sd[1])
         for k, (t, s, o, e) in sp.items():
-            if t == 'TextProperty' and k in ('Name', 'ShortDesc'): r[k] = text_key(x, o)
+            if t == 'TextProperty' and k in ('Name', 'ShortDesc', 'LongDesc'): r[k] = text_key(x, o)
             elif t == 'IntProperty': r[k] = struct.unpack_from('<i', x, o)[0]
             elif t == 'FloatProperty': r[k] = struct.unpack_from('<f', x, o)[0]
             elif t == 'BoolProperty': r[k] = e
@@ -123,8 +134,16 @@ CATS = {'Weapons': 'weapon', 'Clothing': 'armor', 'Resources': 'resource', 'Cons
         'BuildingSets': 'building', 'BuildingBlueprints': 'building'}
 
 
-def main(src, loc_path=None):
+PLACEHOLDER = re.compile(r'^(PH_|XX_?|NA_|ZZ_)|NOTUSED|\bNAME$|^\s*$', re.I)
+
+
+def clean(t):
+    return re.sub(r'^[^\w(\[<{"\']+', '', (t or '').strip())            # some strings carry a stray leading length character
+
+
+def main(src, loc_path=None, previous=None):
     loc = json.load(open(loc_path, encoding='utf-8')) if loc_path else {}
+    prev = json.load(open(previous, encoding='utf-8')) if previous else None
     items = {}
     for f in sorted(os.listdir(src)):
         m = re.match(r'DT_BaseItems_(\w+)\.uasset$', f)
@@ -143,7 +162,14 @@ def main(src, loc_path=None):
                  'g': grp}
             if m.group(1) == 'Weapons':                       # this table also holds ammo and hand tools
                 e['c'] = 'ammo' if grp.startswith('Ammo') else 'weapon' if re.match(r'Holsters\.(Ranged|Melee)Weapons', grp) else 'tool'
+            short, long_ = clean(loc.get(r.get('ShortDesc') or '')), clean(loc.get(r.get('LongDesc') or ''))
+            if short and not PLACEHOLDER.search(short): e['s'] = short
+            if long_ and long_ != short and not PLACEHOLDER.search(long_): e['l'] = long_
+            if r.get('icons'): e['i'] = r['icons'][0]
+            if re.match(r'(Halloween)?Currenc|Solaris$', grp) or re.search(r'Currenc', ' '.join(tags)): e['c'] = 'currency'   # coins and event tokens
             if not name: e['u'] = 1                           # no in-game name found: shown as a tidied-up id
+            if not name or PLACEHOLDER.search(e['n']): e['ph'] = 1   # unfinished / unused entry: hidden from the add list by default
+            if prev is not None and rid not in prev and not e.get('ph') and e['c'] != 'contract': e['new'] = 1   # unfinished entries and quest items are not "content"
             if tier is not None: e['t'] = tier
             if rar: e['r'] = rar
             if r.get('MaxDurability', 0) > 0: e['d'] = 1
@@ -153,9 +179,14 @@ def main(src, loc_path=None):
     out = os.path.join(ROOT, 'data', 'items.json')
     json.dump(items, open(out, 'w', encoding='utf-8'), separators=(',', ':'), sort_keys=True)
     from collections import Counter
-    print(len(items), 'items', dict(Counter(v['c'] for v in items.values())), 'unnamed', sum('u' in v for v in items.values()))
+    print(len(items), 'items', dict(Counter(v['c'] for v in items.values())), 'unnamed', sum('u' in v for v in items.values()),
+          'placeholder', sum('ph' in v for v in items.values()), 'with icon', sum('i' in v for v in items.values()), 'new', sum('new' in v for v in items.values()))
 
 
 if __name__ == '__main__':
     if len(sys.argv) < 2: raise SystemExit(__doc__)
-    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    args = sys.argv[1:]
+    prev = None
+    if '--previous' in args:
+        i = args.index('--previous'); prev = args[i + 1]; del args[i:i + 2]
+    main(args[0], args[1] if len(args) > 1 else None, prev)

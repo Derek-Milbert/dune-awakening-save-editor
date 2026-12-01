@@ -166,10 +166,13 @@ game install with scripts in `tools/`:
 | File | Content | Built by |
 |---|---|---|
 | `data/skills.json` | class skill nodes and shared abilities / perks | `tools/build_skills_data.py` (needs a save + `_work/loc_skills.json`) |
-| `data/recipes.json` | Tier 6 recipes with names and where they drop | built from the crafting-recipe table, loot tables and item text |
-| `data/building.json` | 276 building sets and their 1,034 pieces | `tools/build_building_data.py` |
-| `data/customization.json` | 804 skins and swatches | `tools/build_customization_data.py` |
-| `data/items.json` | ~2,400 items (name, category, stack size, tier...) | `tools/build_item_data.py` |
+| `data/recipes.json` | 339 Tier 6 / unique recipes with names, descriptions and icons | `tools/build_recipe_data.py` (crafting-recipe table + `items.json`) |
+| `data/building.json` | 351 building sets and their 1,106 pieces (+ icon, description) | `tools/build_building_data.py`, `tools/enrich_catalogues.py` |
+| `data/customization.json` | 828 skins and swatches | `tools/build_customization_data.py`, `tools/enrich_catalogues.py` |
+| `data/items.json` | ~2,900 items: name `n`, category `c`, stack size `m`, tier `t`, description `s`/`l`, icon `i`, `new`, `ph` (placeholder) | `tools/build_item_data.py` |
+| `data/keystones.json` | name, description and icon of every specialization trait | `tools/build_keystone_data.py` |
+| `data/meta.json` | game build / date of the data, counts of new entries, the new trait ids | `tools/enrich_catalogues.py`, `tools/update_game_data.py` |
+| `web/icons/*.webp` | the game's icon textures as small images | `tools/build_icons.py` |
 | `data/xp_curve.json` | specialization XP per level | measured from the game |
 
 The game ships its assets as Unreal Engine IoStore containers (`*.utoc` / `*.ucas`). They were converted to
@@ -177,8 +180,33 @@ ordinary `.uasset` files with the open-source tool [retoc](https://github.com/tr
 (`retoc to-legacy -f <filter> <Paks folder> <out>`), and the `tools/build_*.py` scripts read the resulting data
 tables directly (their docstrings say exactly which files and filters to use).
 
-**You do not need any of this to use the editor**; the generated JSON is included. You only need it to refresh the
-catalogues after a game patch. The text in these files belongs to the game's publisher.
+**You do not need any of this to use the editor**; the generated JSON and icons are included. You only need it to refresh the
+catalogues after a game patch. The text and pictures in these files belong to the game's publisher.
+
+### Re-indexing after a game update
+
+One command extracts the data tables and icon textures, rebuilds every catalogue and the icon images, and flags what is new:
+
+```
+python tools/update_game_data.py --retoc <retoc.exe> --paks "<...>\DuneSandbox\Content\Paks" --work <scratch folder> ^
+    --previous <folder with a copy of the OLD data/*.json> --build <steam build id> --date YYYY-MM-DD ^
+    [--old-save <game.db from before the update> --new-save <game.db after>]
+```
+
+* `--previous` is what makes entries "new": anything that is not in the old catalogues gets `"new": 1` (unfinished placeholder entries and
+  quest items are never flagged). With git, `git show HEAD:data/items.json` etc. into a folder gives you the old copies.
+* `--old-save` / `--new-save` flag new specialization traits: the game adds them to the save's trait table when it first loads the
+  save, so the ids that only the newer save has are the new ones.
+* Needs Pillow (`pip install pillow`) to decode the icons, and the `retoc` executable. `data/skills.json` is not rebuilt (it is derived
+  from a save, see `tools/build_skills_data.py`).
+
+### How the icons are extracted
+
+An icon is a Texture2D asset. After `retoc to-legacy` its `.uexp` ends with the platform data: width, height, the pixel format
+(`PF_BC7` for almost all of them) and the mips, stored inline. `tools/build_icons.py` reads mip 0, decodes the BC7 / BC4 / DXT
+block data with Pillow, crops the transparent margin, shrinks it to at most 128 px and saves a WebP. Items point to their picture
+through the `RenderedIcon` / `Icon` property of their data-table row; skins use the matching `DA_GUI_*` asset, or the picture of an
+item with the same name; traits use their `..._GUIData` asset.
 
 ---
 
@@ -198,7 +226,8 @@ web/
   index.html, app.css   page shell and the neumorphic (soft UI) CHOAM theme
   app.js                the UI: one render function per tab, no framework, no build step
 data/                   catalogues (see section 6)
-tools/                  catalogue builders, selftest.py, roundtrip_fmt.py, inspect_save.py
+tools/                  catalogue builders, update_game_data.py (re-index after an update), build_icons.py,
+                        selftest.py, roundtrip_fmt.py, inspect_save.py
 _work/                  small inputs used by tools/build_skills_data.py
 docs/                   this documentation
 ```

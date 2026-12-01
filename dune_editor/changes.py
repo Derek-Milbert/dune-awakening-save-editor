@@ -44,6 +44,7 @@ def summary(conn):
         'spec': [sum(snap['spec_levels'].values()), 100 * len(snap['spec_levels'])],
         'backpack': [len([i for i in bp['items'] if i['slot'] < (bp['max_items'] or 10 ** 9)]), bp['max_items']] if bp else [0, 0],
         'items': len(snap['items']),
+        'meta': load_json('meta.json'),
     }
 
 

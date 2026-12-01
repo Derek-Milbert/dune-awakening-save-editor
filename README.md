@@ -23,6 +23,17 @@ level and skill points, skills, specializations, recipes, building sets, skins a
 
 The editor runs on your PC only and listens on `127.0.0.1`; nothing is uploaded anywhere.
 
+## What's new in the latest game update
+
+The catalogues were re-indexed from the updated game files (build 26983797, 2026-12-01). Everything that was added is tagged
+**NEW** in its tab, with a *New* filter, and the Overview has a **New in this update** panel with one-click shortcuts:
+**338 items** (new unique weapons and armor, Polar Cap / Choam gear, augments, cosmetics, event items), **127 recipes**,
+**75 building sets** (storage containers, Rapid Refinery, Kaitain gardens and other store packs), **29 skins and swatches** and
+**30 specialization traits** (slow resistance, cold protection, ice refining and mining, vendor sell price, vehicle augment slots...).
+Items, building sets, skins, recipes and traits now show their **in-game icons and descriptions**. Skill nodes and the two wallet
+currencies (Solari, House Script) are unchanged by this update. To index a later update yourself see
+[How it works](docs/HOW_IT_WORKS.md#6-the-data-catalogues).
+
 ## Documentation
 
 * **[User guide](docs/USER_GUIDE.md)**: step-by-step instructions for every tab, how writing and undoing works,
@@ -37,10 +48,10 @@ The editor runs on your PC only and listens on `127.0.0.1`; nothing is uploaded 
 | Overview | Dashboard: Solari, House Script, tech knowledge points, total / unspent skill points (**level = total skill points + 1**), total XP; clickable progress tiles for every collection; and a **Pending changes** list comparing your staged edits with the save as it was opened |
 | Skills | Class skills for Trooper, Mentat, Planetologist, Bene Gesserit, Swordmaster: tier unlocks, capstones, tree nodes, and the shared abilities / perks / spice techniques (rank per node) |
 | Specializations | Crafting / Gathering / Exploration / Combat / Sabotage: track level (0-100, XP set from the game's own curve) and which traits (keystones) you own |
-| Recipes | Known crafting recipes (Tier 6 weapons, armor, stillsuits and augmentations): **grade** (1-5) and **how many times you can craft** each |
-| Building | Full catalogue of all 276 building sets ("patents") with their pieces, searchable and filterable; tick to learn / untick to forget |
-| Skins & Swatches | All 804 skins (mesh / material variants) and swatches (dye packs) for armor, stillsuits, weapons, vehicles and placeables; unlock or lock each, searchable and filterable |
-| Inventory | Slot grid of your backpack, worn gear, hand-held tools and other containers (select an item to edit it; click an empty backpack slot to add): change quantities (capped at the game's stack size), set durability, remove items, and add any of ~2,400 catalogued items to the backpack (big amounts are split into stacks) |
+| Recipes | Known crafting recipes (Tier 6 / unique weapons, armor, stillsuits, tools, vehicle parts and augmentations; 339 in the catalogue): **grade** (1-5) and **how many times you can craft** each |
+| Building | Full catalogue of all 351 building sets ("patents") with their pieces, searchable and filterable; tick to learn / untick to forget |
+| Skins & Swatches | All 828 skins (mesh / material variants) and swatches (dye packs) for armor, stillsuits, weapons, vehicles and placeables; unlock or lock each, searchable and filterable |
+| Inventory | Slot grid of your backpack, worn gear, hand-held tools and other containers (select an item to edit it; click an empty backpack slot to add): change quantities (capped at the game's stack size), set durability, remove items, and add any of ~2,900 catalogued items (with their in-game pictures and descriptions) to the backpack (big amounts are split into stacks) |
 | Backups | List, create and restore backups |
 
 ## Safety

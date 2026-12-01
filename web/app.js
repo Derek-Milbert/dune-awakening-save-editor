@@ -136,6 +136,19 @@ async function renderOverview(v) {
       await refreshState(); render(); toast('Staged. Use “Write to game” to save.');
     }) }, 'Apply wallet'));
 
+  const nw = (sum.meta && sum.meta.new) || {}, build = sum.meta && sum.meta.game_build;
+  const openNew = tab => {
+    if (tab === 'building') S.bFilter = { q: '', show: 'all', group: 'all', onlyNew: true };
+    else if (tab === 'custom') S.cFilter = { q: '', kind: 'all', domain: 'all', show: 'all', onlyNew: true };
+    else if (tab === 'recipes') S.rf = { q: '', kind: 'all', cat: 'all', onlyNew: true };
+    else if (tab === 'spec') S.specNew = true;
+    else if (tab === 'inventory') S.iFilter = Object.assign(S.iFilter || { inv: null, sel: null, qty: 1, pick: null, slot: null, ph: false }, { q: '', cat: 'all', onlyNew: true, mode: 'add', pick: null });
+    go(tab);
+  };
+  const newBtns = [['inventory', 'Items', nw.items], ['recipes', 'Recipes', nw.recipes], ['building', 'Building sets', nw.building], ['custom', 'Skins & swatches', nw.skins], ['spec', 'Specialization traits', nw.traits]]
+    .filter(x => x[2]).map(([tab, label, n]) => h('button', { class: 'btn newbtn', onclick: () => openNew(tab) }, label, h('span', { class: 'newtag' }, `+${fmt(n)}`)));
+  const whatsNew = newBtns.length ? h('div', { class: 'panel' }, h('div', { class: 'row' }, h('div', { style: 'flex:1;min-width:240px' }, h('b', {}, 'Added by the latest game update'),
+    h('div', { class: 'note' }, `Everything below is tagged NEW in its tab so it is easy to spot${build ? ` (game build ${build}${sum.meta.updated ? ', ' + sum.meta.updated : ''})` : ''}.`)), ...newBtns)) : null;
   const tiles = [['building', 'Building sets', sum.building, 'learned'], ['custom', 'Skins & swatches', sum.skins, 'unlocked'], ['recipes', 'Recipes', sum.recipes, 'known'],
     ['skills', 'Skill nodes', sum.skills, 'ranked'], ['spec', 'Specializations', sum.spec, 'of max track levels'], ['inventory', 'Backpack', sum.backpack, 'slots in use']];
   const grid = h('div', { class: 'tiles' }, tiles.map(([tab, name, val, unit]) => h('button', { class: 'tile', onclick: () => go(tab), 'aria-label': `Open ${name}` },
@@ -162,7 +175,7 @@ async function renderOverview(v) {
   const save = h('details', { class: 'panel savebox' }, h('summary', {}, 'Save file'), h('dl', { class: 'kv', style: 'margin-top:12px' },
     h('dt', {}, 'File'), h('dd', {}, S.st.open), h('dt', {}, 'Character'), h('dd', {}, `${ov.name} (${ov.funcom_id})`), h('dt', {}, 'Steam ID'), h('dd', {}, ov.platform_id)));
 
-  v.replaceChildren(hero, h('h2', { class: 'sect' }, 'Your collection'), grid, h('h2', { class: 'sect' }, 'Pending changes'),
+  v.replaceChildren(hero, ...(whatsNew ? [h('h2', { class: 'sect' }, 'New in this update'), whatsNew] : []), h('h2', { class: 'sect' }, 'Your collection'), grid, h('h2', { class: 'sect' }, 'Pending changes'),
     h('div', { class: 'dash' }, changes, h('div', { class: 'stack' }, level, save)));
 }
 
@@ -271,18 +284,19 @@ function skillCard(n, v) {
 const TRACK_ORDER = ['Crafting', 'Gathering', 'Exploration', 'Combat', 'Sabotage'];
 async function renderSpec(v) {
   if (!S.spec) { S.spec = await api('/api/spec'); S.pendingKs = null; S.pendingLevels = {}; }
-  const sp = S.spec;
+  const sp = S.spec, ci = k => (sp.catalog || {})[k.base], isNewK = k => (sp.new || []).includes(k.name);
   if (!S.pendingKs) S.pendingKs = new Set(sp.keystones.filter(k => k.owned).map(k => k.name));
   const lvOf = t => (t.track in S.pendingLevels ? S.pendingLevels[t.track] : t.level);
   const dirty = Object.keys(S.pendingLevels).length || sp.keystones.some(k => k.owned !== S.pendingKs.has(k.name));
   const bar = h('div', { class: 'stickybar row' },
     h('span', {}, dirty ? 'Specialization changes pending' : 'Set a track level and click traits to own them.'), h('span', { style: 'margin-left:auto' }),
+    h('button', { class: 'chip', 'aria-pressed': String(!!S.specNew), onclick: () => { S.specNew = !S.specNew; renderSpec(v); } }, `New traits (${(sp.new || []).length})`),
     h('button', { class: 'btn', disabled: !dirty, onclick: () => { S.spec = null; renderSpec(v); } }, 'Revert'),
     h('button', { class: 'btn primary', disabled: !dirty, onclick: guard(async () => {
       await api('/api/spec', { levels: S.pendingLevels, keystones: [...S.pendingKs] }); S.spec = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.');
     }) }, 'Apply specialization changes'));
   const rows = [...sp.tracks].sort((a, b) => TRACK_ORDER.indexOf(a.name) - TRACK_ORDER.indexOf(b.name)).map(t => {
-    const L = lvOf(t), ks = sp.keystones.filter(k => k.track === t.name).sort((a, b) => a.level - b.level);
+    const L = lvOf(t), ks = sp.keystones.filter(k => k.track === t.name && (!S.specNew || isNewK(k))).sort((a, b) => a.level - b.level);
     const head = h('div', { class: 'track-head' }, h('div', { class: 'tn' }, t.name),
       h('div', { class: 'tl' }, h('small', {}, 'LVL '), String(Math.floor(L))),
       h('input', { type: 'range', min: 0, max: sp.max_level, value: Math.floor(L), 'aria-label': t.name + ' level',
@@ -293,9 +307,9 @@ async function renderSpec(v) {
         h('button', { class: 'btn sm', onclick: () => { ks.filter(k => k.level <= L).forEach(k => S.pendingKs.add(k.name)); renderSpec(v); } }, 'Up to level'),
         h('button', { class: 'btn sm', onclick: () => { ks.forEach(k => S.pendingKs.delete(k.name)); renderSpec(v); } }, 'None')),
       t.confirmed ? null : h('div', { class: 'unconf', title: 'Track 1 is confirmed as Crafting. Tracks 2-5 follow the in-game row order, which I could not verify from the save.' }, `track #${t.track} · mapping unverified`));
-    const strip = h('div', { class: 'ks-strip' }, ...ks.map(k => h('div', { class: 'ks' + (S.pendingKs.has(k.name) ? ' owned' : '') + (k.level > L ? ' locked' : ''), title: k.name,
+    const strip = h('div', { class: 'ks-strip' }, ...ks.map(k => h('div', { class: 'ks' + (S.pendingKs.has(k.name) ? ' owned' : '') + (k.level > L ? ' locked' : ''), title: ci(k) && ci(k).d ? `${ci(k).n || k.base}: ${ci(k).d}` : k.name,
       onclick: () => { S.pendingKs.has(k.name) ? S.pendingKs.delete(k.name) : S.pendingKs.add(k.name); renderSpec(v); } },
-      h('span', { class: 'lv' }, h('b', {}, k.level ? String(k.level) : '·')), k.base.replace(/([a-z])([A-Z])/g, '$1 $2'))));
+      h('span', { class: 'lv' }, h('b', {}, k.level ? String(k.level) : '·')), iconOr(ci(k) && ci(k).i, h('span'), 'kspic'), h('span', { class: 'kn' }, (ci(k) && ci(k).n) || k.base.replace(/([a-z])([A-Z])/g, '$1 $2')), isNewK(k) ? newTag() : null)));
     return h('div', { class: 'track' }, head, strip);
   });
   const sx = v.scrollTop; const y = window.scrollY;
@@ -311,7 +325,7 @@ async function renderRecipes(v) {
   const have = {};
   R.known.forEach(k => { (have[k.id.toLowerCase()] ||= {})[k.grade] = k.count; });
   const q = f.q.trim().toLowerCase();
-  const vis = R.catalog.filter(r => (f.kind === 'all' || r.kind === f.kind) && (f.cat === 'all' || r.cat === f.cat) &&
+  const vis = R.catalog.filter(r => (!f.onlyNew || r.new) && (f.kind === 'all' || r.kind === f.kind) && (f.cat === 'all' || r.cat === f.cat) &&
     (!q || (r.name + ' ' + r.short + ' ' + r.id).toLowerCase().includes(q)));
   const cats = ['all', ...new Set(R.catalog.filter(r => f.kind === 'all' || r.kind === f.kind).map(r => r.cat))].sort();
   const n = Object.keys(S.sel).length;
@@ -322,7 +336,8 @@ async function renderRecipes(v) {
       h('input', { type: 'search', placeholder: 'Search name, description or ID…', value: f.q, style: 'flex:1;min-width:200px',
         oninput: e => { f.q = e.target.value; clearTimeout(S._rt); S._rt = setTimeout(() => { renderRecipes(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(f.q.length, f.q.length); }, 250); } }),
       chips(['all', 'unique', 'augment'], 'kind', x => ({ all: 'All', unique: 'Weapons & armor', augment: 'Augmentations' }[x])),
-      chips(cats, 'cat', x => x === 'all' ? 'All types' : x)),
+      chips(cats, 'cat', x => x === 'all' ? 'All types' : x),
+      h('button', { class: 'chip', 'aria-pressed': String(!!f.onlyNew), onclick: () => { f.onlyNew = !f.onlyNew; renderRecipes(v); } }, `New (${R.catalog.filter(r => r.new).length})`)),
     h('div', { class: 'row', style: 'margin-top:8px' },
       h('span', { class: 'muted' }, `${n} selected · ${vis.length} shown of ${R.catalog.length}`),
       h('span', { style: 'margin-left:auto' }),
@@ -341,7 +356,7 @@ async function renderRecipes(v) {
     const hvText = hv ? 'You know: ' + Object.entries(hv).sort((a, b) => b[0] - a[0]).map(([g, c]) => `${+g ? 'Grade ' + g : 'Ungraded'} ×${c}`).join(', ') : '';
     const el = h('div', { class: 'rc' + (s ? ' sel' : ''), onclick: e => { if (e.target.closest('details,code,summary,select,input,.opts')) return; setSel(r, !S.sel[r.id]); renderRecipes(v); } },
       h('input', { type: 'checkbox', checked: !!s, 'aria-label': 'Select ' + r.name, onclick: e => { e.stopPropagation(); setSel(r, e.target.checked); renderRecipes(v); } }),
-      h('div', {}, h('div', { class: 'row', style: 'gap:8px' }, h('span', { class: 'nm', title: r.id }, r.name),
+      h('div', {}, h('div', { class: 'row', style: 'gap:8px' }, iconOr(r.i, h('span'), 'rowpic'), h('span', { class: 'nm', title: r.id }, r.name), r.new ? newTag() : null,
           s ? h('span', { class: 'badge', style: `background:${gradeCol(s.grade)}` }, `Grade ${s.grade} ×${s.count}`) : null,
           h('span', { class: 'meta' }, r.cat + (r.kind === 'unique' && r.pool ? ` · drops in Grade ${r.pool} pool` : '')),
           hvText ? h('span', { class: 'have' }, hvText) : null),
@@ -364,12 +379,26 @@ async function renderRecipes(v) {
   window.scrollTo(0, y);
 }
 
+/* ------------------------------------------------------------------ icons & "new" tags */
+/* an icon image from web/icons (made by tools/build_icons.py); the glyph underneath stays visible when there is none */
+const iconOr = (name, fallback, cls = 'pic') => {
+  const w = h('span', { class: 'iw ' + cls }, fallback);
+  if (name) {
+    const im = h('img', { src: 'icons/' + name + '.webp', alt: '', loading: 'lazy', decoding: 'async' });
+    im.addEventListener('load', () => { fallback.style.visibility = 'hidden'; });
+    im.addEventListener('error', () => im.remove());
+    w.append(im);
+  }
+  return w;
+};
+const newTag = (txt = 'NEW') => h('span', { class: 'newtag', title: 'Added in the latest game update' }, txt);
+
 /* ------------------------------------------------------------------ catalogue tiles (building, skins) */
 const gMeter = (have, total) => h('span', { class: 'gm' }, h('span', { class: 'meter' }, h('i', { style: `width:${total ? Math.round(100 * have / total) : 0}%` })), h('b', {}, `${have} / ${total}`));
 const aboutBox = text => h('details', { class: 'hint hintbox' }, h('summary', {}, 'About this tab'), h('p', {}, text));
-function ctile(on, title, kids, toggle) {
+function ctile(on, title, kids, toggle, icon, isNew) {
   const t = h('div', { class: 'ctile' + (on ? ' on' : ''), role: 'checkbox', 'aria-checked': String(on), tabindex: '0', title, onclick: e => { if (!e.target.closest('details')) toggle(); } },
-    h('span', { class: 'ck' }, on ? '\u2713' : ''), h('div', { class: 'ct' }, ...kids));
+    h('span', { class: 'ck' }, on ? '\u2713' : ''), icon ? iconOr(icon, h('span'), 'cpic') : null, h('div', { class: 'ct' }, ...kids), isNew ? newTag() : null);
   t.addEventListener('keydown', e => { if (e.target === t && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); toggle(); } });
   return t;
 }
@@ -391,7 +420,7 @@ async function renderBuilding(v) {
   const dirty = JSON.stringify([...P.sets].sort()) !== JSON.stringify([...S.building.sets].sort()) || JSON.stringify(P.pieces) !== JSON.stringify(S.building.pieces);
   const have = new Set(P.sets), q = F.q.trim().toLowerCase();
   const all = Object.entries(cat.sets).map(([id, s]) => ({ id, ...s, group: bGroup(id) }));
-  const shown = all.filter(s => (F.show === 'all' || (F.show === 'have') === have.has(s.id)) && (F.group === 'all' || s.group === F.group)
+  const shown = all.filter(s => (!F.onlyNew || s.new) && (F.show === 'all' || (F.show === 'have') === have.has(s.id)) && (F.group === 'all' || s.group === F.group)
     && (!q || s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q) || s.pieces.some(p => (cat.pieces[p] || p).toLowerCase().includes(q))));
   const unknown = P.sets.filter(x => !cat.sets[x]);
   const toggle = id => { if (have.has(id)) P.sets = P.sets.filter(x => x !== id); else P.sets.push(id); renderBuilding(v); };
@@ -402,8 +431,8 @@ async function renderBuilding(v) {
     F.q = search.value; clearTimeout(S.bT);
     S.bT = setTimeout(async () => { await renderBuilding(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(F.q.length, F.q.length); }, 250);
   });
-  const card = s => ctile(have.has(s.id), `${s.name}\n${s.id}`, [h('div', { class: 'nm' }, s.name), h('div', { class: 'meta' }, `${s.pieces.length} pieces` + (s.desc ? ' \u00b7 ' + s.desc : '')),
-    s.pieces.length ? h('details', {}, h('summary', { class: 'meta' }, 'Pieces'), h('div', { class: 'meta' }, s.pieces.map(p => cat.pieces[p] || p).join(' \u00b7 '))) : null], () => toggle(s.id));
+  const card = s => ctile(have.has(s.id), `${s.name}\n${s.id}`, [h('div', { class: 'nm' }, s.name), h('div', { class: 'meta' }, `${s.pieces.length} piece${s.pieces.length === 1 ? '' : 's'}` + (s.desc ? ' \u00b7 ' + s.desc : '')),
+    s.pieces.length ? h('details', {}, h('summary', { class: 'meta' }, 'Pieces'), h('div', { class: 'meta' }, s.pieces.map(p => cat.pieces[p] || p).join(' \u00b7 '))) : null], () => toggle(s.id), s.i, s.new);
   const setAll = (es, on) => { const ids = new Set(es.map(x => x.id)); P.sets = on ? [...new Set([...P.sets, ...ids])] : P.sets.filter(x => !ids.has(x)); renderBuilding(v); };
   const newPieces = h('details', { class: 'panel', style: 'margin-top:22px' }, h('summary', {}, `“New piece” markers in your save (${P.pieces.length}) — advanced`),
     h('p', { class: 'note' }, 'Pieces the game still flags as newly unlocked. Learning a set already gives you its pieces; you normally never need to touch this.'),
@@ -419,7 +448,8 @@ async function renderBuilding(v) {
         h('button', { class: 'btn sm', onclick: () => bulk(false) }, 'Forget all shown')),
       h('div', { class: 'chips', style: 'margin-top:12px' },
         chip('All', F.show === 'all', () => { F.show = 'all'; renderBuilding(v); }), chip('Learned', F.show === 'have', () => { F.show = 'have'; renderBuilding(v); }),
-        chip('Not learned', F.show === 'no', () => { F.show = 'no'; renderBuilding(v); }), h('span', { style: 'width:14px' }),
+        chip('Not learned', F.show === 'no', () => { F.show = 'no'; renderBuilding(v); }),
+        chip(`New (${all.filter(s => s.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderBuilding(v); }), h('span', { style: 'width:14px' }),
         chip('Any type', F.group === 'all', () => { F.group = 'all'; renderBuilding(v); }),
         ...B_GROUPS.map(g => chip(g, F.group === g, () => { F.group = g; renderBuilding(v); })))),
     aboutBox('Catalogue read from the game files: every building set (“patent”) with its pieces. Learning a set unlocks all its pieces in-game. Store & event bundles are cosmetic items normally sold or given as rewards.'),
@@ -441,7 +471,7 @@ async function renderCustom(v) {
   const orig = new Set(S.cust.owned), q = F.q.trim().toLowerCase();
   const dirty = P.size !== orig.size || [...P].some(x => !orig.has(x));
   const known = new Set(cat.map(e => e.id)), unknown = [...P].filter(x => !known.has(x));
-  const shown = cat.filter(e => (F.kind === 'all' || e.kind === F.kind) && (F.domain === 'all' || e.domain === F.domain)
+  const shown = cat.filter(e => (!F.onlyNew || e.new) && (F.kind === 'all' || e.kind === F.kind) && (F.domain === 'all' || e.domain === F.domain)
     && (F.show === 'all' || (F.show === 'have') === P.has(e.id)) && (!q || e.name.toLowerCase().includes(q) || e.id.toLowerCase().includes(q) || slotLabel(e).toLowerCase().includes(q)));
   const inDomain = d => cat.filter(e => d === 'all' || e.domain === d);
   const toggle = id => { if (P.has(id)) P.delete(id); else P.add(id); renderCustom(v); };
@@ -453,7 +483,7 @@ async function renderCustom(v) {
     S.cT = setTimeout(async () => { await renderCustom(v); const i = v.querySelector('input[type=search]'); i.focus(); i.setSelectionRange(F.q.length, F.q.length); }, 250);
   });
   const card = e => ctile(P.has(e.id), `${e.name}\n${e.id}${e.desc ? '\n' + e.desc : ''}`, [h('div', { class: 'nm' }, e.name),
-    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)))], () => toggle(e.id));
+    h('div', { class: 'meta' }, h('span', { class: 'kind ' + e.kind }, e.kind === 'skin' ? 'Skin' : 'Swatch'), ' \u00b7 ' + hs(slotLabel(e)))], () => toggle(e.id), e.i, e.new);
   const setAll = (es, on) => { es.forEach(e => (on ? P.add(e.id) : P.delete(e.id))); renderCustom(v); };
   const gname = e => hs(slotLabel(e).split(' \u203a ')[0]) || 'Other';
   const gnames = [...new Set(shown.map(gname))].sort();
@@ -470,7 +500,8 @@ async function renderCustom(v) {
       h('div', { class: 'chips', style: 'margin-top:10px' },
         chip('Skins & swatches', F.kind === 'all', () => { F.kind = 'all'; renderCustom(v); }), chip('Skins only', F.kind === 'skin', () => { F.kind = 'skin'; renderCustom(v); }), chip('Swatches only', F.kind === 'swatch', () => { F.kind = 'swatch'; renderCustom(v); }),
         h('span', { style: 'width:14px' }),
-        chip('All', F.show === 'all', () => { F.show = 'all'; renderCustom(v); }), chip('Unlocked', F.show === 'have', () => { F.show = 'have'; renderCustom(v); }), chip('Locked', F.show === 'no', () => { F.show = 'no'; renderCustom(v); }))),
+        chip('All', F.show === 'all', () => { F.show = 'all'; renderCustom(v); }), chip('Unlocked', F.show === 'have', () => { F.show = 'have'; renderCustom(v); }), chip('Locked', F.show === 'no', () => { F.show = 'no'; renderCustom(v); }), h('span', { style: 'width:14px' }),
+        chip(`New (${cat.filter(e => e.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderCustom(v); }))),
     aboutBox('Catalogue read from the game files: every skin (mesh / material variant) and swatch (dye pack) for armor, stillsuits, weapons, vehicles and placeables. Unlocking adds the entry to your customisation library. Store & event items are normally sold or given as rewards.'),
     ...(unknown.length ? [h('div', { class: 'note', style: 'margin-top:10px' }, `Kept as-is (not in the catalogue): ${unknown.join(', ')}`)] : []),
     h('h2', { class: 'sect' }, `Skins & swatches (${shown.length})`),
@@ -480,14 +511,14 @@ async function renderCustom(v) {
 /* ------------------------------------------------------------------ inventory */
 const I_CATS = [['all', 'Everything'], ['resource', 'Resources'], ['ammo', 'Ammo'], ['weapon', 'Weapons'], ['tool', 'Tools'], ['armor', 'Armor & clothing'],
   ['equipment', 'Equipment'], ['consumable', 'Consumables'], ['augment', 'Augments'], ['schematic', 'Schematics'], ['cosmetic', 'Cosmetics'],
-  ['vehicle', 'Vehicle parts'], ['placeable', 'Placeables'], ['building', 'Building'], ['emote', 'Emotes'], ['misc', 'Other']];
+  ['currency', 'Currencies'], ['vehicle', 'Vehicle parts'], ['placeable', 'Placeables'], ['building', 'Building'], ['emote', 'Emotes'], ['misc', 'Other']];
 const I_ICON = {
   weapon: 'M5 19 19 5M14 5h5v5M7 17l-3 3', armor: 'M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z', ammo: 'M9 21V9a3 3 0 0 1 6 0v12zM9 15h6',
   resource: 'M12 3l7.5 4.5v9L12 21l-7.5-4.5v-9zM12 3v18M4.5 7.5 19.5 16.5', consumable: 'M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z',
   tool: 'M14 6a4 4 0 1 0 4 4l-9 9-3-3 9-9', equipment: 'M4 9h16v10H4zM9 9V5h6v4M4 14h16', schematic: 'M6 3h9l3 3v15H6zM9 11h6M9 15h6',
   augment: 'M12 3v5M12 16v5M3 12h5M16 12h5M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0', cosmetic: 'M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.2 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z',
   vehicle: 'M3 15h18l-2-6H5zM3 15v3h18v-3M7 18v2M17 18v2', placeable: 'M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6', building: 'M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6',
-  emote: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8.5 14.5c2 2.5 5 2.5 7 0M9 10h.01M15 10h.01', contract: 'M6 3h9l3 3v15H6zM9 11h6M9 15h4', misc: 'M12 3l9 9-9 9-9-9z',
+  emote: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8.5 14.5c2 2.5 5 2.5 7 0M9 10h.01M15 10h.01', contract: 'M6 3h9l3 3v15H6zM9 11h6M9 15h4', currency: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM9 12h6M12 9v6', misc: 'M12 3l9 9-9 9-9-9z',
 };
 const iGlyph = c => { const s = h('span', { class: 'gl' }); s.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${I_ICON[c] || I_ICON.misc}"/></svg>`; return s; };
 const tierCol = t => (t >= 5 ? 'var(--g5)' : t >= 4 ? 'var(--g4)' : t >= 3 ? 'var(--g3)' : t >= 2 ? 'var(--g2)' : t >= 1 ? 'var(--g1)' : '#9a8d78');
@@ -498,7 +529,7 @@ const iSub = e => [I_CATS.find(c => c[0] === e.c)?.[1] || 'Other', e.t ? 'Tier '
 
 async function renderInventory(v) {
   if (!S.inv) S.inv = await api('/api/inventory');
-  const cat = S.inv.catalog, invs = S.inv.inventories, F = S.iFilter = S.iFilter || { inv: null, q: '', cat: 'all', sel: null, qty: 1, pick: null, mode: 'view', slot: null };
+  const cat = S.inv.catalog, invs = S.inv.inventories, F = S.iFilter = S.iFilter || { inv: null, q: '', cat: 'all', sel: null, qty: 1, pick: null, mode: 'view', slot: null, onlyNew: false, ph: false };
   if (!invs.some(i => i.id === F.inv)) F.inv = (invs.find(i => i.can_add) || invs[0]).id;
   const cur = invs.find(i => i.id === F.inv), backpack = invs.find(i => i.can_add);
   const picked = cur.items.find(i => i.id === F.pick) || null;
@@ -512,7 +543,7 @@ async function renderInventory(v) {
   const tile = it => {
     const e = iInfo(cat, it.template);
     return h('button', { class: 'slot' + (it.id === F.pick ? ' sel' : ''), title: `${e.n}${it.qty > 1 ? ' × ' + fmt(it.qty) : ''}`, onclick: () => { F.pick = it.id; F.mode = 'view'; again(); } },
-      h('span', { class: 'tdot', style: `background:${tierCol(e.t)}` }), it.qty > 1 ? h('span', { class: 'q' }, shortN(it.qty)) : null, iGlyph(e.c), h('span', { class: 'sn' }, e.n),
+      h('span', { class: 'tdot', style: `background:${tierCol(e.t)}` }), it.qty > 1 ? h('span', { class: 'q' }, shortN(it.qty)) : null, iconOr(e.i, iGlyph(e.c), 'tilepic'), h('span', { class: 'sn' }, e.n), e.new ? newTag() : null,
       it.durability != null && it.durability < 100 ? h('i', { class: 'dbar' }, h('b', { style: `width:${Math.max(3, it.durability)}%` })) : null);
   };
   const emptySlot = s => (cur.can_add ? h('button', { class: 'slot empty' + (F.mode === 'add' && F.slot === s ? ' sel' : ''), title: `Empty slot ${s + 1} — add an item`, 'aria-label': `Add item to slot ${s + 1}`,
@@ -532,7 +563,8 @@ async function renderInventory(v) {
     const dur = hasDur ? h('input', { type: 'range', min: 0, max: 100, step: 1, value: it.durability == null ? 100 : Math.round(it.durability) }) : null;
     if (dur) { dur.addEventListener('input', () => { durNum.textContent = dur.value + '%'; }); dur.addEventListener('change', () => change([{ op: 'durability', id: it.id, pct: Number(dur.value) }], `${e.n}: durability ${dur.value}%`)); }
     return h('div', { class: 'panel side' },
-      h('div', { class: 'dhead' }, h('div', { class: 'dg' }, iGlyph(e.c)), h('div', {}, h('div', { class: 'dn' }, e.n), h('div', { class: 'note' }, `${iSub(e)} · slot ${it.slot + 1} of ${cur.label.toLowerCase()}`))),
+      h('div', { class: 'dhead' }, h('div', { class: 'dg' }, iconOr(e.i, iGlyph(e.c), 'bigpic')), h('div', {}, h('div', { class: 'dn' }, e.n, e.new ? newTag() : null), h('div', { class: 'note' }, `${iSub(e)} · slot ${it.slot + 1} of ${cur.label.toLowerCase()}`))),
+      e.s ? h('p', { class: 'dtxt' }, e.s) : null, e.l ? h('details', { class: 'dmore' }, h('summary', {}, 'More'), h('p', { class: 'dtxt' }, e.l)) : null,
       e.unknown ? h('div', { class: 'note warnbox' }, 'Not in the game-data catalogue, so its maximum stack is unknown.') : null,
       h('div', { class: 'dsec' }, h('div', { class: 'lab' }, 'Amount', top > 1 ? h('span', { class: 'muted' }, ` · stacks to ${fmt(top)}`) : h('span', { class: 'muted' }, ' · does not stack')),
         h('div', { class: 'stepper' }, h('button', { class: 'btn round', disabled: top === 1, 'aria-label': 'Decrease', onclick: () => setQ(it.qty - 1) }, '−'), qty,
@@ -549,7 +581,7 @@ async function renderInventory(v) {
 
   /* ---- side panel: add ---- */
   const q = F.q.trim().toLowerCase();
-  const pool = Object.entries(cat).filter(([id, e]) => e.c !== 'contract' && (F.cat === 'all' || e.c === F.cat)
+  const pool = Object.entries(cat).filter(([id, e]) => e.c !== 'contract' && (F.ph || !e.ph) && (!F.onlyNew || e.new) && (F.cat === 'all' || e.c === F.cat)
     && (!q || e.n.toLowerCase().includes(q) || id.toLowerCase().includes(q))).sort((a, b) => a[1].n.localeCompare(b[1].n));
   const adder = () => {
     const search = h('input', { type: 'search', placeholder: 'Search all items by name or id…', value: F.q, style: 'width:100%' });
@@ -557,17 +589,18 @@ async function renderInventory(v) {
     const sel = h('select', { style: 'width:100%' }, I_CATS.map(([k, l]) => h('option', { value: k, selected: F.cat === k }, l)));
     sel.addEventListener('change', () => { F.cat = sel.value; again(); });
     const chosen = F.sel && cat[F.sel] ? F.sel : null, ce = chosen && cat[chosen];
+    const tog = (label, key) => h('label', { class: 'chk' }, h('input', { type: 'checkbox', checked: !!F[key], onchange: e => { F[key] = e.target.checked; again(); } }), label);
     const qtyIn = h('input', { type: 'number', min: 1, value: F.qty, style: 'width:110px' });
     qtyIn.addEventListener('input', () => { F.qty = Math.max(1, Math.round(Number(qtyIn.value)) || 1); });
     const free = backpack.max_items > 0 ? backpack.max_items - backpack.items.filter(i => i.slot < backpack.max_items).length : null;
     return h('div', { class: 'panel side' },
       h('div', { class: 'row' }, h('h3', { class: 'ph', style: 'margin:0' }, 'Add to backpack'), h('span', { style: 'margin-left:auto' }), h('button', { class: 'btn sm', onclick: () => { F.mode = 'view'; again(); } }, 'Close')),
       h('div', { class: 'note', style: 'margin:8px 0 12px' }, F.slot != null ? `Target: slot ${F.slot + 1}` : 'Target: first free slot', free != null ? ` · ${free} of ${backpack.max_items} slots free` : ''),
-      search, h('div', { style: 'height:10px' }), sel,
+      search, h('div', { style: 'height:10px' }), sel, h('div', { class: 'row', style: 'margin-top:10px;gap:18px' }, tog(`New only (${Object.values(cat).filter(e => e.new && !e.ph && e.c !== 'contract').length})`, 'onlyNew'), tog('Show unfinished', 'ph')),
       h('div', { class: 'pick' }, pool.length ? pool.slice(0, 80).map(([id, e]) => h('button', { class: 'pickrow' + (id === chosen ? ' sel' : ''), onclick: () => { F.sel = id; again(); } },
-        h('span', { class: 'pn' }, iGlyph(e.c), h('span', {}, e.n)), h('span', { class: 'meta' }, (e.t ? 'T' + e.t : '') + (e.m > 1 ? ` ×${fmt(e.m)}` : '')))) : [h('div', { class: 'muted', style: 'padding:14px' }, 'No items match.')]),
+        h('span', { class: 'pn' }, iconOr(e.i, iGlyph(e.c), 'rowpic'), h('span', {}, e.n, e.new ? newTag() : null)), h('span', { class: 'meta' }, (e.g ? e.g.split('.').pop() + ' ' : '') + (e.t ? 'T' + e.t : '') + (e.m > 1 ? ` ×${fmt(e.m)}` : '')))) : [h('div', { class: 'muted', style: 'padding:14px' }, 'No items match.')]),
       pool.length > 80 ? h('div', { class: 'note' }, `First 80 of ${fmt(pool.length)} matches — refine the search.`) : null,
-      h('div', { class: 'dsec' }, ce ? h('div', {}, h('b', {}, ce.n), h('div', { class: 'note' }, iSub(ce) + (ce.m > 1 ? ` · stacks to ${fmt(ce.m)}, larger amounts use several slots` : ' · does not stack'))) : h('span', { class: 'muted' }, 'Pick an item from the list')),
+      h('div', { class: 'dsec' }, ce ? h('div', {}, h('b', {}, ce.n), ce.new ? newTag() : null, ce.s ? h('div', { class: 'note' }, ce.s) : null, h('div', { class: 'note' }, iSub(ce) + (ce.m > 1 ? ` · stacks to ${fmt(ce.m)}, larger amounts use several slots` : ' · does not stack'))) : h('span', { class: 'muted' }, 'Pick an item from the list')),
       h('div', { class: 'row' }, h('label', { class: 'f' }, 'Quantity', qtyIn),
         h('button', { class: 'btn primary', style: 'align-self:flex-end', disabled: !ce, onclick: () => {
           const n = Math.max(1, Math.round(Number(qtyIn.value)) || 1); const slot = F.slot; F.mode = 'view'; F.slot = null;

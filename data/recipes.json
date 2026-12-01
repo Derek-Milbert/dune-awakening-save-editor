@@ -2,26 +2,63 @@
  {
   "id": "Assassin_Light06_Unique_Helmet_Recipe",
   "name": "Assassin Light06 Unique Helmet",
-  "short": "",
-  "long": "",
+  "short": "A <Unique>Unique</> headpiece that grants detection speed reduction.",
+  "long": "In addition to its base stats, this <Unique>Unique</> headpiece grants a 5% detection speed reduction.\n\nA protracted, never-ending War of Assassins makes a fertile ground for those who slay by stealth. The Phantom Whisper Tech employed in armor and garments, to dampen sound while moving, is the brainchild of Ixian inventors who saw a tremendous uptick in their wealth with the conflict on Arrakis.",
   "kind": "unique",
   "pool": null,
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothChoamScoutArmourHelmetMale02R_D"
  },
  {
   "id": "Assassin_Light06_Unique_Top_Recipe",
   "name": "Assassin Light06 Unique Top",
-  "short": "",
-  "long": "",
+  "short": "A <Unique>Unique</> chestpiece that grants detection speed reduction.",
+  "long": "In addition to its base stats, this <Unique>Unique</> chestpiece grants a 5% detection speed reduction.\n\nA protracted, never-ending War of Assassins makes a fertile ground for those who slay by stealth. The Phantom Whisper Tech employed in armor and garments, to dampen sound while moving, is the brainchild of Ixian inventors who saw a tremendous uptick in their wealth with the conflict on Arrakis.",
   "kind": "unique",
   "pool": null,
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothChoamScoutArmourTopMale02R_D"
+ },
+ {
+  "id": "B1C4_Unique_Consumable_Recipe",
+  "name": "Thermo-cap",
+  "short": "Schematic for a thermogenic capsule that reduces cold buildup",
+  "long": "A capsule of thermogenic compounds that triggers a burst of heat within the body, reducing cold buildup. The body quickly builds a tolerance, so taking another Thermo-cap too soon has a weaker effect. It buys time in the cold, but it is no substitute for a fire.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconConsumPotentThermoCapR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_Consumable_T2_Recipe",
+  "name": "Potent Thermo-cap",
+  "short": "A potent thermogenic capsule that greatly reduces cold buildup",
+  "long": "A stronger dose of the thermogenic compounds found in a standard Thermo-cap, greatly reducing cold buildup. The body still builds a tolerance, and repeated doses grow weaker until it has time to recover.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconConsumPotentThermoCapR_D"
+ },
+ {
+  "id": "B1C4_Unique_Dirk1_Recipe",
+  "name": "The Beast's Tithe",
+  "short": "A dirk that leaves targets brittle and restores a large amount of health on a kill",
+  "long": "Glossu Rabban once came north to collect the Harkonnen share of the ice trade in person. The Water Shippers paid in Solari. The Blackfingers who could no longer work paid to this <Unique>Unique</> dirk, whose edge leaves targets brittle and whose every kill restores its wielder. Rabban never found the tithe too high.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeHarkDagger01R5_DyePack_Tseida_01R_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_Dirk2_Recipe",
@@ -33,7 +70,8 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueDirk_05R_D"
  },
  {
   "id": "B1C4_Unique_DualBlades1_Recipe",
@@ -45,7 +83,32 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeHarkDualDagger01_Maros01R_D"
+ },
+ {
+  "id": "B1C4_Unique_DualBlades2_Recipe",
+  "name": "Idaho's Lesson",
+  "short": "A pair of blades that leave targets bleeding and brittle with every hit",
+  "long": "Duncan Idaho doubted that a true swordmaster would teach on the ice, so he went north to Quietus Manor to see Antarez for himself. Their duel lasted from dawn until dusk before Idaho won it. Few men had ever held him off for so long, and he left these <Unique>Unique</> blades with Antarez as a mark of respect. Every hit leaves the target bleeding and brittle.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueDualDaggerMikarrolR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_HarkAr1_Recipe",
+  "name": "Bewt’s Retinue",
+  "short": "A rapid-fire battle rifle with double dart capacity that fires freezing darts",
+  "long": "Lingar Bewt trusts nobody, least of all the men he pays to guard him. His personal retinue at Bewt Mansion carry this <Unique>Unique</> battle rifle, which fires faster and holds twice the darts of a standard model. Every dart is chilled with deuterium coolant, dealing cryo damage that leaves targets brittle. Bewt likes to say that loyalty is cheaper when your guards can see what happens to those who lack it.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueArMoritaniR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_HarkAr2_Recipe",
@@ -57,7 +120,20 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueAr5R_D"
+ },
+ {
+  "id": "B1C4_Unique_HeavyPistol1_Recipe",
+  "name": "Orlek’s Tab",
+  "short": "A heavy pistol that fires two freezing darts at once",
+  "long": "Orlek was sent to watch the traffic at Breakers Yard and ended up drinking there instead. His <Unique>Unique</> heavy pistol has a larger magazine and a faster reload, and fires two darts at a time that deal cryo damage and leave targets brittle – one for the smugglers, Orlek used to joke, and one for the house. When Lingar Bewt had him executed for fraternization, the pistol was found behind the bar at Breakers Yard, left with Tekna as security against his tab.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnHeavyPistol_Unique_WydrasR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_HeavyPistol2_Recipe",
@@ -69,7 +145,20 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnHeavyPistol_Unique_Headsho07R_D"
+ },
+ {
+  "id": "B1C4_Unique_Kindjal1_Recipe",
+  "name": "The Na-Baron's Choice",
+  "short": "A kindjal that leaves targets brittle and restores a little health with every wound",
+  "long": "Before his arena games on Giedi Prime, Feyd-Rautha Harkonnen toured the quarries of the Polar Cap to choose his opponents from among the Blackfingers. The Water Shippers presented him with this <Unique>Unique</> kindjal for the visit. Every wound it deals leaves the target brittle and gives a little strength back to the hand that holds it.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeKindjal_Unique_TalgariR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_Kindjal2_Recipe",
@@ -81,7 +170,20 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeKindjal_Unique_Blood_07R_D"
+ },
+ {
+  "id": "B1C4_Unique_LMG1_Recipe",
+  "name": "Borderspitter",
+  "short": "A compact light machine gun that fires freezing, shield-breaking darts",
+  "long": "Ice Miners on their way to the Polar Cap stop over at Borderspit Barracks, and the escorts they pick up there carry this <Unique>Unique</> light machine gun. It folds down small enough to stow in a crowded hauler and fires darts tuned to break the shields of raiders, at the cost of some damage against flesh. Each dart deals cryo damage and leaves targets brittle.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLMG_Unique_EcazR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_LMG2_Recipe",
@@ -93,7 +195,20 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLMG_Unique_RapidFire_07R_D"
+ },
+ {
+  "id": "B1C4_Unique_Rapier1_Recipe",
+  "name": "Hawat's Counter",
+  "short": "A rapier that leaves targets brittle and weakens attackers when you parry",
+  "long": "Thufir Hawat's leg still aches from a blade he took in the service of the Old Duke, and he has parried every one since. He carried this <Unique>Unique</> rapier when Duke Leto sent him north to measure the loyalty of the Water Shippers. Each hit leaves the target brittle, and a successful parry weakens the attacker's melee damage for a short time.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueRapier_KenolaR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_Rapier2_Recipe",
@@ -105,7 +220,32 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueRapier_Power_07R_D"
+ },
+ {
+  "id": "B1C4_Unique_RepairTool1_Recipe",
+  "name": "The Last Joint",
+  "short": "A welding torch capable of outputting far more power than a regular torch.",
+  "long": "A <Unique>Unique</> welding torch capable of outputting far more power than a regular torch. Developed for the bitter conditions of the polar cap, the Chief Imperial Engineer, Trux Ordos, was often found dangling one-handed from a pylon on the polar ice while welding up “one last joint”. The name of his modified torch stuck, and has been used in fabricated versions for centuries.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconTool1HChoamVehicleWeldingToolR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_SMG1_Recipe",
+  "name": "Calibrant",
+  "short": "A disruptor that builds up a ranged damage bonus with each hit and fires freezing darts",
+  "long": "Few who enter The Facility on the Ice Cap come out again, and fewer still come out armed. This <Unique>Unique</> disruptor was taken from there. It draws on power instead of ammunition and fires darts that deal cryo damage and leave targets brittle. Each hit builds up charge, and at full charge the wielder deals increased ranged damage for a short time. The gun tunes itself to its target – the longer the fight goes on, the better it gets.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueSmgThorvaldR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_SMG2_Recipe",
@@ -117,7 +257,44 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnSMG_Unique_LargeMag_07R_D"
+ },
+ {
+  "id": "B1C4_Unique_Scattergun1_Recipe",
+  "name": "Nunatak Doorwarden",
+  "short": "A tight-spread scattergun that uses power to fire freezing darts",
+  "long": "Behind the pentashield door of the Nunatak Gate, the corridors are narrow and crowded with guards. A scattergun that spreads too wide is as dangerous to your friends as to your enemies. This <Unique>Unique</> scattergun keeps its darts in a tight cluster, deals cryo damage and leaves targets brittle. It draws a heavy charge of power with every shot.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueScattergun_KirabR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_Sda1_Recipe",
+  "name": "Breath of the Gloom",
+  "short": "A fast-firing maula pistol that uses power to fire freezing darts",
+  "long": "The Gloom is perpetually covered in mist and filled with the noise of machinery. This <Unique>Unique</> maula pistol carries no darts. It draws on power to freeze moisture from the air into needles of ice, so it fires faster and hits harder, and every dart deals cryo damage that leaves targets brittle. The Water Shippers rotate men out of The Gloom before the mist gets into their heads. The pistols stay.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnIconUniqueImotaR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_Shotgun1_Recipe",
+  "name": "Ordos's Auger",
+  "short": "A drillshot that draws on power to fire freezing darts",
+  "long": "Trux Ordos, Chief Imperial Engineer, adapted this <Unique>Unique</> drillshot from the ice-coring drills used in the Ice Processing Quarries of the Ice Cap. It needs no ammunition. Instead it draws heavily on the user’s power pack to flash-freeze its darts, dealing high cryo damage that leaves targets brittle. Ordos said the design was “temporary”. The quarry crews have been using it for decades.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnShotgun_Unique_WallachR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_SmugDmr1_Recipe",
@@ -129,7 +306,32 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLongRifle_Unique_Poison_07R_D"
+ },
+ {
+  "id": "B1C4_Unique_StaticCompactor1_Recipe",
+  "name": "Wormbait",
+  "short": "A static compactor that summons the worm quickly, but impacts a larger spice area.",
+  "long": "Mulor, also known as “that fremen bastard” was a famous spice prospector in the last years of the Harkonnen occupation of Arrakis. He boasted that half his bloodline was Fremen, which is why he knew where and how to find the biggest spice blows. But he also claimed his other bloodline was Harkonnen, so he knew how to extract every bit of wealth from the sands.\nHe died testing this <Unique>Unique</> experimental static compactor which was sent to him by Abulurd Harkonnen as a “gift for a long lost family member”.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolStaticCompactor_Unique_CompacMoritaniR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C4_Unique_Sword1_Recipe",
+  "name": "Quietus",
+  "short": "A sword that leaves targets doubly brittle on a hit, and brittle when you block or parry",
+  "long": "Swordmaster Antarez teaches the blade at Quietus Manor, and he takes the theft of his steel personally. When the Water Shippers sold a crate of his swords to smugglers, he hunted down every one who carried them. This <Unique>Unique</> sword leaves targets doubly brittle on a hit, and its cold edge bites even when it is only blocking or parrying.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueSword_VerniusR_D",
+  "new": 1
  },
  {
   "id": "B1C4_Unique_Sword2_Recipe",
@@ -141,7 +343,221 @@
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueSword_06R_D"
+ },
+ {
+  "id": "B1C6_Unique_HarkAr1_Recipe",
+  "name": "Consequence",
+  "short": "A slow-firing battle rifle that deals increased critical damage",
+  "long": "Each of the Icewall Towers carries a name that Lingar Bewt chose himself: Allegiance, Loyalty, Legacy, Profit – and Consequence. The sentries of Consequence are issued this <Unique>Unique</> battle rifle, which fires at a slower rate but deals greatly increased damage with every well-placed shot. They are not expected to fire often. They are expected to make it count.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueArSpinetteR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_HarkAr2_Recipe",
+  "name": "Melena’s Chorus",
+  "short": "A battle rifle that fires three darts at once",
+  "long": "Melena Bewt hosts escaped slave hunting parties on the tundra around Bewt Mansion for wealthy offworld guests, and her guests are rarely good shots. This <Unique>Unique</> battle rifle fires three darts with every pull of the trigger and holds a larger magazine to match, though each dart hits with less force. Nobody has ever told Melena’s guests that the rifle does most of the work.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueArThorvaldR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_HeavyPistol1_Recipe",
+  "name": "Firedamp",
+  "short": "A heavy pistol that fires large explosive darts",
+  "long": "The miners who worked The Goaf knew the smell of firedamp, the explosive gas that gathers in deep tunnels. They didn’t smell it in time. After the blast, the mine was sealed with everyone still inside. This <Unique>Unique</> heavy pistol is named in their memory, and fires oversized darts packed with explosive powder that detonate on impact – slow, but devastating.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnHeavyPistol_Unique_NovebrunsR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_LMG2_Recipe",
+  "name": "Avalanche",
+  "short": "A light machine gun that fires explosive darts",
+  "long": "The Blackfingers who gathered in the Devil’s Deeps had no hope of matching the Polar Guard dart for dart. Instead they learned to bring down the ice above them. This <Unique>Unique</> light machine gun fires a steady stream of explosive darts. It was built to bring down the ice and has brought down far more dangerous quarry as well.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLMG_Unique_VarotaR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_SMG1_Recipe",
+  "name": "Rondo’s Partner",
+  "short": "A durable, high-capacity disruptor",
+  "long": "Rondo Tuek, older brother of the smuggler Esmar Tuek, was one of the original Water Shippers – until his major domo, Lingar Bewt, bought him out. This <Unique>Unique</> disruptor holds a large magazine and is built to survive the cold. Rondo left it behind when he retreated to his quarry in the neutral zone. He called it the only partner who never sold him out.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueSmgMoritaniR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_SMG2_Recipe",
+  "name": "Whiteout",
+  "short": "A fast-firing disruptor with a wide, inaccurate spread",
+  "long": "When a polar storm rolls across the tundra, you cannot see your own hand, let alone your target. This <Unique>Unique</> disruptor was designed for those conditions. It fires faster than standard models and sprays its darts wide and with little accuracy. If you can’t see what you’re shooting at, you might as well shoot everything.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueSmgSpinetteR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_Scattergun1_Recipe",
+  "name": "Paid in Full",
+  "short": "A scattergun that fires its entire magazine in a single blast",
+  "long": "The Water Shippers never collect a debt in instalments. The collectors stationed at the Icewall Tower named Profit carry this <Unique>Unique</> scattergun, which empties its whole magazine in a single devastating blast, then takes a long time to reload. Most debtors pay. The rest are sent to The Pit, where their water settles the account.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueScattergun_VerniusR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_Scattergun2_Recipe",
+  "name": "Bjondax Hunter",
+  "short": "A scattergun that fires a three-shot burst",
+  "long": "The whalers of Lankiveil hunt the great Bjondax whales from open boats, and a whale rarely gives a hunter a second chance. This <Unique>Unique</> scattergun fires three spreads of darts in rapid succession, putting as much into the target as possible before it dives. When Lingar Bewt began importing whale fur, a few of these came with it. Lankiveil is a Harkonnen holding, so nobody asks how the shipments arrive.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueScattergun_TseidaR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_Sda1_Recipe",
+  "name": "Broken Chain",
+  "short": "A slow-firing maula pistol that fires serrated darts that cause bleeding",
+  "long": "When the Blackfingers rioted, rumor spread of a cavern where an escaped slave could have their chains broken. The darts for this <Unique>Unique</> maula pistol were filed by hand from those broken links. The jagged darts make it fire much slower and hold fewer darts, but every hit bleeds. The Polar Guard have sealed Broken Chain Cavern. They did not find all the chains.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnIconUniqueMarosR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_Shotgun1_Recipe",
+  "name": "Cairn's Due",
+  "short": "A single-shot drillshot that deals massive damage, but reloads slowly",
+  "long": "When the minor Water Shipper houses of the tundra fall into a feud, the forms of kanly are observed even on the ice. Formal vendetta permits a single shot from each party, and the masters of Cairn Manor had this <Unique>Unique</> drillshot built to make it count. It holds one round and is slow to reload, but it hits hard. Cairn Manor has never had to offer a second shot.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnShotgun_Unique_NovebrunsR_D",
+  "new": 1
+ },
+ {
+  "id": "B1C6_Unique_SmugDmr1_Recipe",
+  "name": "Clean Harvest",
+  "short": "A semi-automatic spitdart rifle that fires freezing darts instead of poison",
+  "long": "The Water Shippers despise poison. It doesn’t offend their morals, but it contaminates the water in a corpse and makes it worthless at The Pit. This <Unique>Unique</> spitdart rifle replaces the poison with cryo damage that leaves targets brittle and keeps the body fresh for processing. It is semi-automatic and holds more darts, at the cost of heavier recoil. On the Polar Cap, even murder must turn a profit.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLongRifle_Unique_VarotaR_D",
+  "new": 1
+ },
+ {
+  "id": "Bloodsack_Unique_Durable_06_recipe",
+  "name": "The Baron's Bloodbag",
+  "short": "A bloodbag with an extra high capacity for blood.",
+  "long": "This <Unique>Unique</> bloodbag is named for the Baron Harkonnen. During one of his infrequent visits to Arrakis, he had a group of Fremen sacrificed in Carthag, and then hung bags full of their blood in public places throughout the city - daring others to come and try to reclaim their water.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconConsumPlastaniumBloodsackR_D"
+ },
+ {
+  "id": "BodyFluidExtractor_Unique_Poison_06_recipe",
+  "name": "Impure Extractor Mk6",
+  "short": "Exsanguination tool that grants poison damage for the user after fluid extraction.",
+  "long": "This <Unique>Unique</> exsanguination tool liquefies internals of the target, allowing the wielder to extract even more fluids. In addition, any excess fluid is converted to a poison which is applied to the user's weaponry.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolBodyFluidExtractor_Unique_Poison_06R_D"
+ },
+ {
+  "id": "BodyFluidExtractor_Unique_Water_06_recipe",
+  "name": "Filter Extractor Mk6",
+  "short": "A fluid extractor that filters some blood to water.",
+  "long": "This <Unique>Unique</> fluid extractor has been modified with a small filter that, upon use, can separate some pure water out of blood and divert it to the appropriate containers. Developed by slavers who did not wish to risk disease but considered their cargo a portable source of water.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolBodyFluidExtractor_Unique_Water_06R_D"
+ },
+ {
+  "id": "BuggyEngine_Unique_Topspeed_6_Recipe",
+  "name": "Breakrunner Buggy Engine Mk6 Schematic",
+  "short": "Schematic for a modified buggy engine with a higher top speed",
+  "long": "Smugglers working out of Breakers Yard have to outrun Water Shipper patrols across the open tundra. This <Unique>Unique</> buggy engine is tuned for top speed above all else. If they can’t catch you, they can’t break your kneecaps.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCCBEngineR_D",
+  "new": 1
+ },
+ {
+  "id": "BuggyLocomotion_Unique_ArmoredFastBreaks_6_Recipe",
+  "name": "Ice-Bite Buggy Tread Mk6 Schematic",
+  "short": "Schematic for a modified buggy tread that accelerates, brakes and turns more sharply",
+  "long": "Ice and loose scree punish a buggy that cannot stop or turn on command. This <Unique>Unique</> tread bites harder into frozen ground, accelerating, braking and turning faster than a standard tread.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCCBTreadsR_D",
+  "new": 1
+ },
+ {
+  "id": "BuggyMining_Unique_Polarcap_6_Recipe",
+  "name": "Cargomaster Buggy Ice Cutteray Mk6 Schematic",
+  "short": "Schematic for a modified ice cutteray that greatly increases ice yield and draws less power",
+  "long": "The ice quarries of the Water Shippers run day and night. This <Unique>Unique</> cutteray was built for the quarry crews – it shatters glacial ice more efficiently than a standard turret, yielding far more ice for less power.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCCBMiningLaserR_D",
+  "new": 1
+ },
+ {
+  "id": "BuggyWaterStorage_Unique_1_Recipe",
+  "name": "Deepwell Buggy Water Storage Schematic",
+  "short": "Schematic for an expanded water storage module for the Buggy",
+  "long": "Built to the specifications of the Water Shippers, who measure everything in literjons, this <Unique>Unique</> reservoir holds more water than a standard module. Use a Welding Torch to attach it to the hull.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconCCBWaterSUR_D",
+  "new": 1
  },
  {
   "id": "Combat_Hark_MedUnique02_Boots_recipe",
@@ -153,7 +569,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHarkMedUnique02BootsR_D"
  },
  {
   "id": "Combat_Hark_MedUnique02_Bottom_recipe",
@@ -165,7 +582,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHarkMedUnique02BottomR_D"
  },
  {
   "id": "Combat_Hark_MedUnique02_Gloves_recipe",
@@ -177,7 +595,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHarkMedUnique02GlovesR_D"
  },
  {
   "id": "Combat_Hark_MedUnique02_Helmet_recipe",
@@ -189,7 +608,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHarkMedUnique02HelmetR_D"
  },
  {
   "id": "Combat_Hark_MedUnique02_Top_recipe",
@@ -201,7 +621,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHarkMedUnique02TopR_D"
  },
  {
   "id": "Combat_Heavy_Unique_PowerEfficient_Gloves_06_recipe",
@@ -213,7 +634,8 @@
   "pools": [
    "Special: Electric"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniquePowerEfficientGloves06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_PowerIncrease_Top_06_recipe",
@@ -225,7 +647,8 @@
   "pools": [
    "Special: Electric"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniquePowerIncreaseTop06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_Reinforced_Boots_06_recipe",
@@ -237,7 +660,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniqueReinforcedBoots06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_Reinforced_Bottom_06_recipe",
@@ -249,7 +673,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniqueReinforcedBottom06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_Reinforced_Gloves_06_recipe",
@@ -261,7 +686,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniqueReinforcedGloves06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_Reinforced_Helmet_06_recipe",
@@ -273,7 +699,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniqueReinforcedHelmet06R_D"
  },
  {
   "id": "Combat_Heavy_Unique_Reinforced_Top_06_recipe",
@@ -285,7 +712,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothHeavyUniqueReinforcedTop06R_D"
  },
  {
   "id": "Combat_Light_Unique_BiomeHeat_Top_06_Recipe",
@@ -297,7 +725,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueBiomHeatTop06R_D"
  },
  {
   "id": "Combat_Light_Unique_Climbing_Gloves_06_recipe",
@@ -309,7 +738,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueClimbingGloves06R_D"
  },
  {
   "id": "Combat_Light_Unique_DewReap_Gloves_06_recipe",
@@ -321,7 +751,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueDewReapGloves06R_D"
  },
  {
   "id": "Combat_Light_Unique_ReduceSuspensor_Top_06_recipe",
@@ -333,7 +764,8 @@
   "pools": [
    "Special: Electric"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueReduceSuspensorTop06R_D"
  },
  {
   "id": "Combat_Light_Unique_Scanning_Helmet_06_recipe",
@@ -345,7 +777,8 @@
   "pools": [
    "Special: Darkness"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueScanningHelmet06R_D"
  },
  {
   "id": "Combat_Light_Unique_Stamina_Bottom_06_recipe",
@@ -357,7 +790,8 @@
   "pools": [
    "Special: Poison"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueStaminaBottom06R_D"
  },
  {
   "id": "Combat_Light_Unique_WormThreat_Boots_06_recipe",
@@ -369,7 +803,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothLightUniqueWormThreatBoots06R_D"
  },
  {
   "id": "Combat_Neut_AtreidesDeserterUnique05_Boots_recipe",
@@ -381,7 +816,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutAtreDeserterUnique05BootsR_D"
  },
  {
   "id": "Combat_Neut_AtreidesDeserterUnique05_Bottom_recipe",
@@ -393,7 +829,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutAtreDeserterUnique05BottomR_D"
  },
  {
   "id": "Combat_Neut_AtreidesDeserterUnique05_Gloves_recipe",
@@ -405,7 +842,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutAtreDeserterUnique05GlovesR_D"
  },
  {
   "id": "Combat_Neut_AtreidesDeserterUnique05_Helmet_recipe",
@@ -417,7 +855,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutAtreDeserterUnique05HelmetR_D"
  },
  {
   "id": "Combat_Neut_AtreidesDeserterUnique05_Top_recipe",
@@ -429,7 +868,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutAtreDeserterUnique05TopR_D"
  },
  {
   "id": "Combat_Neut_SmugglerDeserterUnique06_Boots_recipe",
@@ -441,7 +881,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutSmugDeserterUnique06BootsR_D"
  },
  {
   "id": "Combat_Neut_SmugglerDeserterUnique06_Bottom_recipe",
@@ -453,7 +894,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutSmugDeserterUnique06BottomR_D"
  },
  {
   "id": "Combat_Neut_SmugglerDeserterUnique06_Gloves_recipe",
@@ -465,7 +907,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutSmugDeserterUnique06GlovesR_D"
  },
  {
   "id": "Combat_Neut_SmugglerDeserterUnique06_Helmet_recipe",
@@ -477,7 +920,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutSmugDeserterUnique06HelmetR_D"
  },
  {
   "id": "Combat_Neut_SmugglerDeserterUnique06_Top_recipe",
@@ -489,19 +933,114 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothNeutSmugDeserterUnique06TopR_D"
+ },
+ {
+  "id": "D_HoltzmanShield_Unique_Dashcost_Recipe",
+  "name": "Flickering Aegis",
+  "short": "A Holtzman shield that reduces the stamina cost of dodging, at the cost of higher power drain.",
+  "long": "This <Unique>Unique</> Holtzman shield gives up some of its original purpose, protection, in order to provide a more agile movement set. Its field sits looser around the body than a standard shield, hampering the wearer's movement less, so dodging costs less stamina. In exchange, every hit drains more of its power.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamShield01R_D",
+  "new": 1
+ },
+ {
+  "id": "DewReaper_1h_Unique_Compact_06_recipe",
+  "name": "Collapsible Dew Reaper Mk6",
+  "short": "Dew Reaper that takes minimal space.",
+  "long": "This <Unique>Unique</> dew reaper can collapse down into an extremely small size, reducing the amount of space it occupies in inventories.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolDewReaper_1h_Unique_Compact_06R_D"
+ },
+ {
+  "id": "DewReaper_2h_Unique_YieldIncrease_06_recipe",
+  "name": "Omni Focused Dew Scythe",
+  "short": "Dew scythe that gathers more moisture.",
+  "long": "An alteration to the mechanisms in this <Unique>Unique</> dew scythe allow it to gather more moisture from plants at the cost of a reduced gathering area.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolDewReaper_2h_Unique_YieldIncrease_06R_D"
+ },
+ {
+  "id": "DewReaper_Unique_05_recipe",
+  "name": "Buoyant Reaper Mk6",
+  "short": "A modified dew reaper that is lighter and easier to swing.",
+  "long": "Crafted to the same general standards of other Dew Reapers, this particular design was modified by Thufir Hawat to ease the lives of the Atreides pyons. This <Unique>Unique</> Dew Reaper siphons a portion of the Holtzman field that powers the collection of dew to lighten the Dew Reaper itself, allowing an easier swing, lighter load and more efficiency in the long run.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolDewReaper_Unique_05R_D"
  },
  {
   "id": "Exoskeleton_Heavy06_Unique_Top_Recipe",
   "name": "Exoskeleton Heavy06 Unique Top",
-  "short": "",
-  "long": "",
+  "short": "A <Unique>Unique</> heavy armor chestpiece that grants bonus melee damage to the wearer.",
+  "long": "In addition to its base stats, this <Unique>Unique</> heavy armor grants +10% melee damage to the wearer.\n\nThis advanced armor comes with a muscle memory tech system. It learns the motions of the wearer and exaggerates them, for more powerful attacks.",
   "kind": "unique",
   "pool": null,
   "pools": [
    "Special: TheQuarry"
   ],
-  "cat": "Armor"
+  "cat": "Armor",
+  "i": "T_UI_IconClothChoamHeavyTorsoMale02R_D"
+ },
+ {
+  "id": "ExplorationSuit_Choam_06_Unique_Boots_Recipe",
+  "name": "Hannivar’s Insulated Stillsuit Boots",
+  "short": "Insulated stillsuit boots made for Ilyitch Hannivar that reduce climbing stamina cost",
+  "long": "Ilyitch Hannivar came to Arrakis from a world of ice floes and spent his holidays at a mansion on the polar tundra. As the spice took his mind, his rambles across the ice grew longer, until his family found him at the bottom of a cave trying to spear a furwhale he had spotted, half-formed, in the ice. This <Unique>Unique</> insulated stillsuit was tailored for those rambles and offers the best cold protection money can buy. It did nothing to protect his mind. These boots have spiked soles that reduce the stamina cost of climbing.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "ExplorationSuit_Choam_06_Unique_Gloves_Recipe",
+  "name": "Hannivar’s Insulated Stillsuit Gloves",
+  "short": "Insulated stillsuit gloves made for Ilyitch Hannivar that increase ice harvesting yield",
+  "long": "Ilyitch Hannivar came to Arrakis from a world of ice floes and spent his holidays at a mansion on the polar tundra. As the spice took his mind, his rambles across the ice grew longer, until his family found him at the bottom of a cave trying to spear a furwhale he had spotted, half-formed, in the ice. This <Unique>Unique</> insulated stillsuit was tailored for those rambles and offers the best cold protection money can buy. It did nothing to protect his mind. These gloves increase the amount of ice harvested when operating a vehicle turret.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "ExplorationSuit_Choam_06_Unique_Mask_Recipe",
+  "name": "Hannivar’s Insulated Stillsuit Mask",
+  "short": "An insulated stillsuit mask made for Ilyitch Hannivar that reduces survey time",
+  "long": "Ilyitch Hannivar came to Arrakis from a world of ice floes and spent his holidays at a mansion on the polar tundra. As the spice took his mind, his rambles across the ice grew longer, until his family found him at the bottom of a cave trying to spear a furwhale he had spotted, half-formed, in the ice. This <Unique>Unique</> insulated stillsuit was tailored for those rambles and offers the best cold protection money can buy. It did nothing to protect his mind. This mask reduces the time it takes to survey.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "ExplorationSuit_Choam_06_Unique_Top_Recipe",
+  "name": "Hannivar’s Insulated Stillsuit Garment",
+  "short": "A full-body insulated stillsuit garment made for Ilyitch Hannivar that greatly increases maximum stamina",
+  "long": "Ilyitch Hannivar came to Arrakis from a world of ice floes and spent his holidays at a mansion on the polar tundra. As the spice took his mind, his rambles across the ice grew longer, until his family found him at the bottom of a cave trying to spear a furwhale he had spotted, half-formed, in the ice. This <Unique>Unique</> insulated stillsuit was tailored for those rambles and offers the best cold protection money can buy. It did nothing to protect his mind. This garment covers both torso and legs and greatly increases maximum stamina.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleTopR_D",
+  "new": 1
  },
  {
   "id": "Fireballer_3_Recipe",
@@ -513,7 +1052,19 @@
   "pools": [
    "Special: Fire"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnChoamFireballer01_T5R_D"
+ },
+ {
+  "id": "FullStabilizationBelt_Unique_DmgReduction_Recipe",
+  "name": "Sentinel Belt",
+  "short": "This {Unique} stabilization suspensor belt enables the wearer to rapidly adjust movements to avoid incoming hits while suspended.",
+  "long": "",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamSuspensorFullStabilizationR_D"
  },
  {
   "id": "HeavyPistol_Unique_Bleed_06_recipe",
@@ -525,7 +1076,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnHeavyPistol_Unique_Bleed_06R_D"
  },
  {
   "id": "HeavyPistol_Unique_Headshot_06_recipe",
@@ -537,7 +1089,259 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnHeavyPistol_Unique_Headshot_06R_D"
+ },
+ {
+  "id": "HoltzmanShieldActiveDrain_Unique_01_Recipe",
+  "name": "Adaptive Holtzman Shield",
+  "short": "Energy shield utilizing the Holtzman effect.",
+  "long": "A <Unique>Unique</> personal shielding device that can be manually toggled on and off to deflect incoming darts and blades at the cost of power from a Power Pack. However, the slow blade penetrates the shield and melee combatants will take advantage of this.\n\nThe shield also prevents objects from exiting, thus it will automatically deactivate when firing darts or throwing objects. It will then automatically reactivate according to its refresh time. While active, the shield generates sounds and vibrations that drive sandworms mad. Usage on open sands is not recommended.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamShield01R_D"
+ },
+ {
+  "id": "InsulatedCryo_Combat_Heavy06_Unique_Boots_Recipe",
+  "name": "Larik’s Boots",
+  "short": "Heavy boots worn by Larik of the Polar Guard that increase burning tolerance",
+  "long": "Larik, a sub-commander of the Polar Guard, built an outpost around a cave entrance on the tundra, certain he could funnel the escaped Blackfingers through it. The cave system was far larger than he expected, and his men still mutter about being stuck on cave duty. Larik had this <Unique>Unique</> heavy armor fitted for every weapon in the Polar Guard armory, on the theory that if he couldn’t find the Blackfingers, he could at least be ready when they found him. Fire is the Polar Guard’s preferred way of clearing a cave, and the men who walk in after it need boots that won’t catch. These boots increase burning tolerance.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Heavy06_Unique_Bottom_Recipe",
+  "name": "Larik’s Pants",
+  "short": "Heavy pants worn by Larik of the Polar Guard that increase poison tolerance",
+  "long": "Larik, a sub-commander of the Polar Guard, built an outpost around a cave entrance on the tundra, certain he could funnel the escaped Blackfingers through it. The cave system was far larger than he expected, and his men still mutter about being stuck on cave duty. Larik had this <Unique>Unique</> heavy armor fitted for every weapon in the Polar Guard armory, on the theory that if he couldn’t find the Blackfingers, he could at least be ready when they found him. The Blackfingers poison what they cannot fight. These pants increase poison tolerance.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleBottomR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Heavy06_Unique_Gloves_Recipe",
+  "name": "Larik’s Gauntlets",
+  "short": "Heavy gauntlets worn by Larik of the Polar Guard that increase rifle damage",
+  "long": "Larik, a sub-commander of the Polar Guard, built an outpost around a cave entrance on the tundra, certain he could funnel the escaped Blackfingers through it. The cave system was far larger than he expected, and his men still mutter about being stuck on cave duty. Larik had this <Unique>Unique</> heavy armor fitted for every weapon in the Polar Guard armory, on the theory that if he couldn’t find the Blackfingers, he could at least be ready when they found him. These gauntlets increase damage dealt with rifles.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Heavy06_Unique_Helmet_Recipe",
+  "name": "Larik’s Helmet",
+  "short": "A heavy helmet worn by Larik of the Polar Guard that increases pistol damage",
+  "long": "Larik, a sub-commander of the Polar Guard, built an outpost around a cave entrance on the tundra, certain he could funnel the escaped Blackfingers through it. The cave system was far larger than he expected, and his men still mutter about being stuck on cave duty. Larik had this <Unique>Unique</> heavy armor fitted for every weapon in the Polar Guard armory, on the theory that if he couldn’t find the Blackfingers, he could at least be ready when they found him. This helmet increases damage dealt with pistols.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Heavy06_Unique_Top_Recipe",
+  "name": "Larik’s Chestplate",
+  "short": "A heavy chestplate worn by Larik of the Polar Guard that increases heavy weapon damage",
+  "long": "Larik, a sub-commander of the Polar Guard, built an outpost around a cave entrance on the tundra, certain he could funnel the escaped Blackfingers through it. The cave system was far larger than he expected, and his men still mutter about being stuck on cave duty. Larik had this <Unique>Unique</> heavy armor fitted for every weapon in the Polar Guard armory, on the theory that if he couldn’t find the Blackfingers, he could at least be ready when they found him. This chestplate increases damage dealt with heavy weapons.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleTopR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Light06_Unique_Boots_Recipe",
+  "name": "Bracer’s Boots",
+  "short": "Light boots worn by the Blackfinger, Bracer, that increase blood gathered from corpses",
+  "long": "Bracer was a Blackfinger, one of the slaves who escaped the Water Shippers onto the tundra. When the Polar Guard hunted his band into a cave, Bracer turned and held the entrance alone so the others could escape through the tunnels behind him. None of the Polar Guard who went in after him came out the way they went in. The cave still bears his name. This <Unique>Unique</> light armor is stitched together from looted Polar Guard gear in the style the Blackfingers wear – light enough to run, warm enough to survive the run, and nothing wasted. An escaped slave on the ice cannot afford to waste water. These boots increase the amount of blood gathered from corpses.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Light06_Unique_Bottom_Recipe",
+  "name": "Bracer’s Pants",
+  "short": "Light pants worn by the Blackfinger, Bracer, that increase disruptor damage",
+  "long": "Bracer was a Blackfinger, one of the slaves who escaped the Water Shippers onto the tundra. When the Polar Guard hunted his band into a cave, Bracer turned and held the entrance alone so the others could escape through the tunnels behind him. None of the Polar Guard who went in after him came out the way they went in. The cave still bears his name. This <Unique>Unique</> light armor is stitched together from looted Polar Guard gear in the style the Blackfingers wear – light enough to run, warm enough to survive the run, and nothing wasted. These pants increase damage dealt with disruptors.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleBottomR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Light06_Unique_Gloves_Recipe",
+  "name": "Bracer’s Gloves",
+  "short": "Light gloves worn by the Blackfinger, Bracer, that increase maximum power",
+  "long": "Bracer was a Blackfinger, one of the slaves who escaped the Water Shippers onto the tundra. When the Polar Guard hunted his band into a cave, Bracer turned and held the entrance alone so the others could escape through the tunnels behind him. None of the Polar Guard who went in after him came out the way they went in. The cave still bears his name. This <Unique>Unique</> light armor is stitched together from looted Polar Guard gear in the style the Blackfingers wear – light enough to run, warm enough to survive the run, and nothing wasted. These gloves are wired with stolen capacitors that increase maximum power.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Light06_Unique_Helmet_Recipe",
+  "name": "Bracer’s Helmet",
+  "short": "A light helmet worn by the Blackfinger, Bracer, that increases headshot damage",
+  "long": "Bracer was a Blackfinger, one of the slaves who escaped the Water Shippers onto the tundra. When the Polar Guard hunted his band into a cave, Bracer turned and held the entrance alone so the others could escape through the tunnels behind him. None of the Polar Guard who went in after him came out the way they went in. The cave still bears his name. This <Unique>Unique</> light armor is stitched together from looted Polar Guard gear in the style the Blackfingers wear – light enough to run, warm enough to survive the run, and nothing wasted. This helmet increases headshot damage.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "InsulatedCryo_Combat_Light06_Unique_Top_Recipe",
+  "name": "Bracer’s Jacket",
+  "short": "A light jacket worn by the Blackfinger, Bracer, that increases melee damage",
+  "long": "Bracer was a Blackfinger, one of the slaves who escaped the Water Shippers onto the tundra. When the Polar Guard hunted his band into a cave, Bracer turned and held the entrance alone so the others could escape through the tunnels behind him. None of the Polar Guard who went in after him came out the way they went in. The cave still bears his name. This <Unique>Unique</> light armor is stitched together from looted Polar Guard gear in the style the Blackfingers wear – light enough to run, warm enough to survive the run, and nothing wasted. This jacket increases melee damage – when the darts run out, the Blackfingers fight with whatever is left.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleTopR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Heavy06_Unique_Boots_Recipe",
+  "name": "Auditor Boots",
+  "short": "Heavy CHOAM boots that improve stagger tolerance",
+  "long": "CHOAM holds a share in every literjon of water shipped from the Polar Cap, and trusts the Water Shippers to report their figures about as far as it could throw an Icewall Tower. Its auditors walk the quarries and depots in person. This <Unique>Unique</> heavy armor is insulated against the tundra and built to keep an auditor on their feet through long days on the ice – and through the occasional disagreement over the figures. These boots are weighted to keep the wearer standing, increasing stagger tolerance.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Heavy06_Unique_Bottom_Recipe",
+  "name": "Auditor Pants",
+  "short": "Heavy CHOAM pants that reduce the stamina cost of dashing",
+  "long": "CHOAM holds a share in every literjon of water shipped from the Polar Cap, and trusts the Water Shippers to report their figures about as far as it could throw an Icewall Tower. Its auditors walk the quarries and depots in person. This <Unique>Unique</> heavy armor is insulated against the tundra and built to keep an auditor on their feet through long days on the ice – and through the occasional disagreement over the figures. These pants reduce the stamina cost of dashing.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleBottomR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Heavy06_Unique_Gloves_Recipe",
+  "name": "Auditor Gauntlets",
+  "short": "Heavy CHOAM gauntlets that improve stamina regeneration",
+  "long": "CHOAM holds a share in every literjon of water shipped from the Polar Cap, and trusts the Water Shippers to report their figures about as far as it could throw an Icewall Tower. Its auditors walk the quarries and depots in person. This <Unique>Unique</> heavy armor is insulated against the tundra and built to keep an auditor on their feet through long days on the ice – and through the occasional disagreement over the figures. These gauntlets improve stamina regeneration speed.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Heavy06_Unique_Helmet_Recipe",
+  "name": "Auditor Helmet",
+  "short": "A heavy CHOAM helmet that increases damage while using a suspensor",
+  "long": "CHOAM holds a share in every literjon of water shipped from the Polar Cap, and trusts the Water Shippers to report their figures about as far as it could throw an Icewall Tower. Its auditors walk the quarries and depots in person. This <Unique>Unique</> heavy armor is insulated against the tundra and built to keep an auditor on their feet through long days on the ice – and through the occasional disagreement over the figures. An auditor who arrives by suspensor makes an impression. This helmet increases damage dealt while using a suspensor.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Heavy06_Unique_Top_Recipe",
+  "name": "Auditor Chestplate",
+  "short": "A heavy CHOAM chestplate that increases maximum stamina",
+  "long": "CHOAM holds a share in every literjon of water shipped from the Polar Cap, and trusts the Water Shippers to report their figures about as far as it could throw an Icewall Tower. Its auditors walk the quarries and depots in person. This <Unique>Unique</> heavy armor is insulated against the tundra and built to keep an auditor on their feet through long days on the ice – and through the occasional disagreement over the figures. This chestplate increases maximum stamina.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleTopR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Light06_Unique_Boots_Recipe",
+  "name": "Liquidator Boots",
+  "short": "Light CHOAM boots that improve stagger tolerance",
+  "long": "When an audit on the Polar Cap goes badly, CHOAM sends liquidators. Their job is to close accounts – sometimes the ledger, sometimes the accountant. This <Unique>Unique</> light armor is insulated against the cold but cut close and quiet, built for quick work with a short blade in the narrow halls of the tundra manors. These boots have a wide, gripping sole that increases stagger tolerance.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Light06_Unique_Bottom_Recipe",
+  "name": "Liquidator Pants",
+  "short": "Light CHOAM pants that improve stamina regeneration",
+  "long": "When an audit on the Polar Cap goes badly, CHOAM sends liquidators. Their job is to close accounts – sometimes the ledger, sometimes the accountant. This <Unique>Unique</> light armor is insulated against the cold but cut close and quiet, built for quick work with a short blade in the narrow halls of the tundra manors. These pants improve stamina regeneration speed.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleBottomR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Light06_Unique_Gloves_Recipe",
+  "name": "Liquidator Gloves",
+  "short": "Light CHOAM gloves that increase short blade damage",
+  "long": "When an audit on the Polar Cap goes badly, CHOAM sends liquidators. Their job is to close accounts – sometimes the ledger, sometimes the accountant. This <Unique>Unique</> light armor is insulated against the cold but cut close and quiet, built for quick work with a short blade in the narrow halls of the tundra manors. These gloves increase damage dealt with short blades.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Light06_Unique_Helmet_Recipe",
+  "name": "Liquidator Helmet",
+  "short": "A light CHOAM helmet that increases movement speed with a weapon drawn",
+  "long": "When an audit on the Polar Cap goes badly, CHOAM sends liquidators. Their job is to close accounts – sometimes the ledger, sometimes the accountant. This <Unique>Unique</> light armor is insulated against the cold but cut close and quiet, built for quick work with a short blade in the narrow halls of the tundra manors. This helmet increases movement speed with a weapon drawn.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "Insulated_Combat_Choam_Light06_Unique_Top_Recipe",
+  "name": "Liquidator Jacket",
+  "short": "A light CHOAM jacket that increases the stamina bonus from high hydration",
+  "long": "When an audit on the Polar Cap goes badly, CHOAM sends liquidators. Their job is to close accounts – sometimes the ledger, sometimes the accountant. This <Unique>Unique</> light armor is insulated against the cold but cut close and quiet, built for quick work with a short blade in the narrow halls of the tundra manors. A liquidator never drinks what they are offered on the Polar Cap. This jacket increases the stamina bonus gained from being well hydrated.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleTopR_D",
+  "new": 1
  },
  {
   "id": "Kindjal_Unique_Blood_06_recipe",
@@ -549,7 +1353,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeKindjal_Unique_Blood_06R_D"
  },
  {
   "id": "Kindjal_Unique_Stamina_06_recipe",
@@ -562,7 +1367,8 @@
    "Grade 5",
    "Special: Radiation"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeKindjal_Unique_Stamina_06R_D"
  },
  {
   "id": "LMG_Unique_Power_06_recipe",
@@ -574,7 +1380,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLMG_Unique_Power_06R_D"
  },
  {
   "id": "LMG_Unique_RapidFire_06_recipe",
@@ -586,7 +1393,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLMG_Unique_RapidFire_06R_D"
  },
  {
   "id": "LongRifle_Unique_LargeMag_06_recipe",
@@ -598,7 +1406,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLongRifle_Unique_LargeMag_06R2_D"
  },
  {
   "id": "LongRifle_Unique_Poison_06_recipe",
@@ -610,7 +1419,192 @@
   "pools": [
    "Special: Poison"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnLongRifle_Unique_Poison_06R_D"
+ },
+ {
+  "id": "MiningTool_2h_Unique_04_recipe",
+  "name": "Kynes's Cutteray",
+  "short": "An industrial cutteray tuned for better yields.",
+  "long": "Pardot Kynes was a driven man and single-minded in his quest to teach the Fremen the language of ecological transformation. He gave them access to the technology of the Imperium — allowing them to greatly expand their catchbasins and windtraps. Pardot was also a very hands-on type and this <Unique>Unique</> cutteray was crafted and tuned to his exacting specifications.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolMiningTool_2h_Unique_04R_D"
+ },
+ {
+  "id": "MiningTool_2h_Unique_Polarcap_recipe",
+  "name": "The Specialist",
+  "short": "A modified cutteray that increases specific yields",
+  "long": "It’s unknown who modified this <Unique>Unique</> cutteray, or really even, why? While it has the advantage of being a low volume object and using slightly less power, it also decreases yields on most common resources on Arrakis. However, where it really shines is in the mining of Jasmium. Someone specialized this item so much that it works well on some very specific rocks. Odd.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolMiningTool_2h_UniqueKenolaR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterLightLocomotion_Unique_DragonflySpeedBoost_6_Recipe",
+  "name": "Kestrel Scout Ornithopter Wing Mk6 Schematic",
+  "short": "Schematic for a modified scout ornithopter wing that boosts faster in dragonfly mode",
+  "long": "Named for the small falcons of Old Terra that hunted low over open ground, this <Unique>Unique</> wing is tuned for dragonfly mode, boosting faster than a standard wing.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCOLWingsR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterLightLocomotion_Unique_Speed_6_Recipe",
+  "name": "Albatross Wing Module Mk6",
+  "short": "A schematic for a 'thopter wing designed for faster flight speeds.",
+  "long": "Named for the birds from old terra who could cross an ocean with a single wingbeat, these <Unique>Unique</> 'thopter wings are designed for speed, but they limit maneuverability.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCOLWingsR_D"
+ },
+ {
+  "id": "OrnithopterLightWaterStorage_Unique_1_Recipe",
+  "name": "Deepwell Scout Ornithopter Water Storage Schematic",
+  "short": "Schematic for an expanded water storage module for the Scout Ornithopter",
+  "long": "Built to the specifications of the Water Shippers, who measure everything in literjons, this <Unique>Unique</> reservoir holds more water than a standard module. Use a Welding Torch to attach it to the hull.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconCOLWaterSUR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterMediumBoost_Unique_LessHeat_6_Recipe",
+  "name": "Steady Assault Boost Module Mk6",
+  "short": "Schematic for a modified boost that builds speed slowly but runs cooler.",
+  "long": "This <Unique>Unique</> boost builds to full speed more slowly than a standard boost but runs cooler, proving the adage \"slow and steady wins the race.\" On Arrakis, natives tend to modify it slightly, saying \"only if you have enough fuel and the worm is very far away.\"",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCMOBoostR_D"
+ },
+ {
+  "id": "OrnithopterMediumBoost_Unique_VTOLBoost_6_Recipe",
+  "name": "Gyrfalcon Assault Ornithopter Thruster Mk6 Schematic",
+  "short": "Schematic for a modified assault ornithopter thruster that runs cooler",
+  "long": "Named for the white falcons of Old Terra's frozen north, this <Unique>Unique</> thruster was built for Polar Guard patrols. It runs cooler than a standard thruster.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCMOBoostR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterMediumLocomotion_Unique_Strafe_6_Recipe",
+  "name": "Hummingbird Wing Module Mk6",
+  "short": "Schematic for a assault ornithopter wing that sacrifices speed for agility.",
+  "long": "This <Unique>Unique</> wing was developed during the Harkonnen stewardship of Arrakis, before the current War of Assassins. The Fremen were fond of raiding Harkonnen bases and stealing these Ornithopters, then using them in kamikaze attacks on harvesting operations.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCMOWingsR_D"
+ },
+ {
+  "id": "OrnithopterMediumWaterStorage_Unique_1_Recipe",
+  "name": "Deepwell Assault Ornithopter Water Storage Schematic",
+  "short": "Schematic for an expanded water storage module for the Assault Ornithopter",
+  "long": "Built to the specifications of the Water Shippers, who measure everything in literjons, this <Unique>Unique</> reservoir holds more water than a standard module. Use a Welding Torch to attach it to the hull.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconCMOWaterSUR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterTransportHull_Unique_Armored_6_Recipe",
+  "name": "Convoy Carrier Ornithopter Main Hull Mk6 Schematic",
+  "short": "Schematic for an armored and insulated carrier ornithopter hull",
+  "long": "The Water Shippers move their cargo by air, and every shipment is a target. This <Unique>Unique</> carrier hull is armored against attack and insulated against the polar cold – built to bring the water home, whatever comes for it.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCTOCockpitR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterTransportLocomotion_Unique_HighGlideSpeed_6_Recipe",
+  "name": "Condor Carrier Ornithopter Wing Mk6 Schematic",
+  "short": "Schematic for a modified carrier ornithopter wing that boosts faster in dragonfly mode",
+  "long": "Named for the great gliding birds of Old Terra, this <Unique>Unique</> wing is built for long hauls, boosting faster than a standard carrier wing in dragonfly mode.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCTOLocomotionR_D",
+  "new": 1
+ },
+ {
+  "id": "OrnithopterTransportLocomotion_Unique_Speed_6_Recipe",
+  "name": "Roc Carrier Wing",
+  "short": "A schematic for a 'thopter wing designed for faster flight speeds.",
+  "long": "Named for the birds from old terra who could cross an ocean with a single wingbeat, these <Unique>Unique</> 'thopter wings are designed for speed, but they limit maneuverability.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCTOLocomotionR_D"
+ },
+ {
+  "id": "PowerPack_Unique_Capacity_06_Recipe",
+  "name": "Accelerator Power Pack",
+  "short": "Radioactive power pack with high durability.",
+  "long": "An Imperial Testing Station full of radiation and corpses sits in the Deep Desert. It is said the parts of lost House atomics were used to create other devices. This <Unique>Unique</> power pack is charged by a nuclear accelerator, offering a higher than normal durability for those brave enough to use it.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamPowerpack01R_D"
+ },
+ {
+  "id": "PowerPack_Unique_CompactorYield_06_Recipe",
+  "name": "Prospectors Power Pack",
+  "short": "A power pack for sand prospectors who need maximum yield at lowest power",
+  "long": "This power pack is a modification of the standard CHOAM power packs with a single purpose – increase the yield of static compactors. A <Unique>Unique</> pack, it can still be fitted with other equipment, but it is optimized to give a burst to static compactors and to be more power efficient with tools overall.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamPowerpack01R_D",
+  "new": 1
+ },
+ {
+  "id": "PowerPack_Unique_Regen_06_recipe",
+  "name": "Young Sparky Mk6",
+  "short": "Power pack with a faster recharge.",
+  "long": "Sim found that if he crossed the wires in his power pack just so, he could create a <Unique>Unique</> power pack that recharged quickly - but with a slightly reduced power pool. Sim's power pack became known as 'old sparky' for its constant discharge of electrical sparks - but his technique was copied widely by those who value speed over duration.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamPowerpack01R_D"
+ },
+ {
+  "id": "Radiation_Suit_T6_Unique_Armored_Recipe",
+  "name": "Tactical Radiation Suit",
+  "short": "A <Unique>unique</> radiation suit reinforced with armor and higher radiation mitigation for those unfortunate souls who find themselves fighting in an irradiated hellscape.",
+  "long": "It is difficult enough to keep out leaks and maintain the integrity of a radiation suit under normal circumstances, let alone in the chaos of combat. This <Unique>unique</> suit is reinforced with armor and higher radiation mitigation for those unfortunate souls who find themselves fighting in an irradiated hellscape.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Armor",
+  "i": "T_UI_IconCharClothingSmugRadiationSuitT6UniqueArmoredR_D"
  },
  {
   "id": "RocketLauncher_Unique_Homing_06_recipe",
@@ -622,7 +1616,8 @@
   "pools": [
    "Special: Rare"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnRocketLauncher_Unique_Homing_06R_D"
  },
  {
   "id": "SMG_Unique_LargeMag_06_recipe",
@@ -634,7 +1629,54 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnSMG_Unique_LargeMag_06R_D"
+ },
+ {
+  "id": "SandbikeEngine_Unique_Speed_6_recipe",
+  "name": "Mohandis Sandbike Engine Mk6",
+  "short": "Schematic for an engine that runs hot, but fast.",
+  "long": "The Mohandis family claim their ancestry as merchant-engineers and even claim that this model of engine was crafted by an ancestor known only as Slide Rule. A <Unique>Unique</> modification allows it be fitted into sandbikes — giving increased speed at the cost of additional heat.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCH1MGCEngineR_D"
+ },
+ {
+  "id": "SandcrawlerHull_Unique_Armored_6_Recipe",
+  "name": "Ironhide Sandcrawler Cabin Mk6 Schematic",
+  "short": "Schematic for a heavily armored sandcrawler cabin",
+  "long": "Spice crews have more to fear than the worm. This <Unique>Unique</> sandcrawler cabin is clad in extra armor plating, built to keep the crew alive when raiders come for the harvest.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCIGCCockpitR_D",
+  "new": 1
+ },
+ {
+  "id": "SandcrawlerLocomotion_Unique_HeavydutyTracks_6_Recipe",
+  "name": "Bulldog Sandcrawler Tread Mk6 Schematic",
+  "short": "Schematic for a reinforced sandcrawler tread that turns more tightly",
+  "long": "A sandcrawler that cannot turn is a sandcrawler the worm will catch. This <Unique>Unique</> tread is reinforced to take more punishment and turns more tightly than a standard tread.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehCIGCTreadsR_D",
+  "new": 1
+ },
+ {
+  "id": "SandcrawlerSpiceContainer_Unique_Capacity_6_Recipe",
+  "name": "Upgraded Regis Spice Container",
+  "short": "Schematic for a <Unique>Unique</> spice harvesting container to the Sandcrawler.",
+  "long": "Adds a <Unique>Unique</> container for collecting Spice Sand to the Sandcrawler. Use a Welding Torch to attach it to a Sandcrawler Chassis.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_Module_Icon_HarvestingBody_D"
  },
  {
   "id": "Shotgun_Unique_Blood_06_recipe",
@@ -646,7 +1688,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnShotgun_Unique_Blood_06R_D"
  },
  {
   "id": "Shotgun_Unique_Explosive_06_recipe",
@@ -658,7 +1701,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnShotgun_Unique_Explosive_06R_D"
  },
  {
   "id": "Shotgun_Unique_LargeMag_06_Recipe",
@@ -670,7 +1714,19 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpn2HSmugShotgun01_T6R_D"
+ },
+ {
+  "id": "StaticCompactor_Unique_Compact_06_recipe",
+  "name": "Compact Compactor Mk6",
+  "short": "Static compactor that draws less power and reduces worm attention.",
+  "long": "The makers of this <Unique>Unique</> static compactor prioritized reducing size, power draw, and most importantly worm attention.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconToolStaticCompactor_Unique_Compact_06R_D"
  },
  {
   "id": "Stillsuit_Choam_Unique_Dashed06_Top_Recipe",
@@ -682,7 +1738,8 @@
   "pools": [
    "Special: Radiation"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueArmored06TopR_D"
  },
  {
   "id": "Stillsuit_Unique_Armored_06_Boots_recipe",
@@ -694,7 +1751,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueArmored06BootsR_D"
  },
  {
   "id": "Stillsuit_Unique_Armored_06_Gloves_recipe",
@@ -706,7 +1764,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueArmored06GlovesR_D"
  },
  {
   "id": "Stillsuit_Unique_Armored_06_Mask_recipe",
@@ -718,7 +1777,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueArmored06MaskR_D"
  },
  {
   "id": "Stillsuit_Unique_Armored_06_Top_recipe",
@@ -730,7 +1790,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueArmored06TopR_D"
  },
  {
   "id": "Stillsuit_Unique_Efficient_06_Boots_recipe",
@@ -742,7 +1803,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueEfficient06BootsR_D"
  },
  {
   "id": "Stillsuit_Unique_Efficient_06_Gloves_recipe",
@@ -754,7 +1816,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueEfficient06GlovesR_D"
  },
  {
   "id": "Stillsuit_Unique_Efficient_06_Mask_recipe",
@@ -766,7 +1829,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueEfficient06MaskR_D"
  },
  {
   "id": "Stillsuit_Unique_Efficient_06_Top_recipe",
@@ -778,7 +1842,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueEfficient06TopR_D"
  },
  {
   "id": "Stillsuit_Unique_HeatMitigation_06_Mask_recipe",
@@ -790,7 +1855,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueHighMitigation06MaskR_D"
  },
  {
   "id": "Stillsuit_Unique_HighCapacity_06_Top_recipe",
@@ -802,127 +1868,2165 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Stillsuit"
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothStillsuitUniqueHighCapacity06TopR_D"
+ },
+ {
+  "id": "Stillsuit_Unique_ThermalSuit_06_Boots_Recipe",
+  "name": "Clairby’s Insulated Stillsuit Boots",
+  "short": "Insulated stillsuit boots modified by the smuggler pilot Clairby that reduce vehicle boost heat",
+  "long": "Clairby was a pilot who flew regular routes to the Polar Sink on behalf of the Smugglers, running cargo into Breakers Yard under the noses of the Water Shippers. He modified his ’thopter suit to make him more comfortable on the long polar runs – insulating the stillsuit against the cold and wiring it into his controls so he could nurse his craft through the worst the Polar Cap had to offer. Whenever a ’thopter makes it into Breakers Yard through a polar storm, the smugglers still raise a glass to Clairby. This <Unique>Unique</> insulated stillsuit is based on his design – the only part of him that still flies the polar runs. These boots reduce the heat generated by vehicle boost.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleShoesR_D",
+  "new": 1
+ },
+ {
+  "id": "Stillsuit_Unique_ThermalSuit_06_Gloves_Recipe",
+  "name": "Clairby’s Insulated Stillsuit Gloves",
+  "short": "Insulated stillsuit gloves modified by the smuggler pilot Clairby that improve vehicle fuel efficiency",
+  "long": "Clairby was a pilot who flew regular routes to the Polar Sink on behalf of the Smugglers, running cargo into Breakers Yard under the noses of the Water Shippers. He modified his ’thopter suit to make him more comfortable on the long polar runs – insulating the stillsuit against the cold and wiring it into his controls so he could nurse his craft through the worst the Polar Cap had to offer. Whenever a ’thopter makes it into Breakers Yard through a polar storm, the smugglers still raise a glass to Clairby. This <Unique>Unique</> insulated stillsuit is based on his design – the only part of him that still flies the polar runs. These gloves improve vehicle fuel efficiency.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleGlovesR_D",
+  "new": 1
+ },
+ {
+  "id": "Stillsuit_Unique_ThermalSuit_06_Mask_Recipe",
+  "name": "Clairby’s Insulated Stillsuit Mask",
+  "short": "An insulated stillsuit mask modified by the smuggler pilot Clairby that reduces vehicle damage and wear",
+  "long": "Clairby was a pilot who flew regular routes to the Polar Sink on behalf of the Smugglers, running cargo into Breakers Yard under the noses of the Water Shippers. He modified his ’thopter suit to make him more comfortable on the long polar runs – insulating the stillsuit against the cold and wiring it into his controls so he could nurse his craft through the worst the Polar Cap had to offer. Whenever a ’thopter makes it into Breakers Yard through a polar storm, the smugglers still raise a glass to Clairby. This <Unique>Unique</> insulated stillsuit is based on his design – the only part of him that still flies the polar runs. This mask reduces damage and wear to vehicles.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleHeadR_D",
+  "new": 1
+ },
+ {
+  "id": "Stillsuit_Unique_ThermalSuit_06_Top_Recipe",
+  "name": "Clairby’s Insulated Stillsuit Garment",
+  "short": "An insulated stillsuit garment modified by the smuggler pilot Clairby that reduces sandstorm damage to vehicles",
+  "long": "Clairby was a pilot who flew regular routes to the Polar Sink on behalf of the Smugglers, running cargo into Breakers Yard under the noses of the Water Shippers. He modified his ’thopter suit to make him more comfortable on the long polar runs – insulating the stillsuit against the cold and wiring it into his controls so he could nurse his craft through the worst the Polar Cap had to offer. Whenever a ’thopter makes it into Breakers Yard through a polar storm, the smugglers still raise a glass to Clairby. This <Unique>Unique</> insulated stillsuit is based on his design – the only part of him that still flies the polar runs. This garment reduces sandstorm damage to piloted vehicles.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Stillsuit",
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleTopR_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Acuracy1_Recipe",
+  "name": "Precision Barrel Adjuster",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the accuracy of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
  },
  {
   "id": "T6_Augment_Armor10_Recipe",
   "name": "Energy Resistant Weave",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces energy damage taken, but increases poison damage taken.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Electric"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModEnergyMit_D"
  },
  {
   "id": "T6_Augment_Armor11_Recipe",
   "name": "Detoxifying Fabrics",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces poison damage taken, but increases energy damage taken.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Poison"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPoisonMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor12_Recipe",
+  "name": "Dart-proof Latticing",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces dart damage taken, but increases overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModDartMit_D"
  },
  {
   "id": "T6_Augment_Armor13_Recipe",
   "name": "Flame-resistant Fabrics",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces fire damage taken, but increases poison damage taken.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Fire"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModFireMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor14_Recipe",
+  "name": "Blade-warding Weave",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces blade damage taken, but increases dart damage taken.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModMeleeMit_D"
  },
  {
   "id": "T6_Augment_Armor16_Recipe",
   "name": "Radiation Absorbing Fabrics",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces radiation build up and fire damage taken, but increases blade and dart damage taken. This augmentation cannot be applied to Radiation Suits.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Radiation"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModRadiationMit_D"
  },
  {
   "id": "T6_Augment_Armor17_Recipe",
   "name": "Radiation Shielded Latticing",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces radiation build up, but increases overall volume.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Radiation"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModRadiationMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor1_Recipe",
+  "name": "Concussive Dampening",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces concussive damage taken, but increases energy damage taken.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPhysMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor2_Recipe",
+  "name": "Concussive Redirection",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces concussive damage taken, but increases dart damage taken.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPhysMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor3_Recipe",
+  "name": "Woven Reinforcement",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces blade damage taken, but increases poison and fire damage taken.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModMeleeMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor4_Recipe",
+  "name": "Penetrative Reinforcement",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which reduces dart damage taken, but increases blade damage taken.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModDartMit_D"
  },
  {
   "id": "T6_Augment_Armor5_Recipe",
   "name": "Energy Dispersing Padding",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces energy damage taken, but increases concussive damage taken.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Electric"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModEnergyMit_D"
+ },
+ {
+  "id": "T6_Augment_Armor6_Recipe",
+  "name": "Garment Reinforcement",
+  "short": "A schematic for a garment augmentation",
+  "long": "A schematic for an augmentation for garments which increases armor value.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModBaseArmor_D"
  },
  {
   "id": "T6_Augment_Armor8_Recipe",
   "name": "Desert-tested Weave",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which increases heat protection, but increases overall volume.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Darkness"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModHeatProtection_D"
  },
  {
   "id": "T6_Augment_Armor9_Recipe",
   "name": "Curative-infused Padding",
   "short": "A schematic for a garment augmentation",
   "long": "A schematic for an augmentation for garments which reduces poison damage taken, but increases fire damage taken.",
-  "kind": "unique",
+  "kind": "augment",
   "pool": null,
   "pools": [
-   "Special: Poison"
+   "Augment"
   ],
-  "cat": "Augment (armor)"
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPoisonMit_D"
+ },
+ {
+  "id": "T6_Augment_BR1_Recipe",
+  "name": "Karpov 38 Pressurizer",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation that delays the release of fired darts in order to build up additional force, thus reducing the fire rate while increasing the damage output and accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_BR2_Recipe",
+  "name": "Karpov 38 Dart Sprayer",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation that opts for less power behind each dart in order to fire more darts. This reduces the overall damage of each dart fired but increases the fire rate.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_BR3_Recipe",
+  "name": "Karpov 38 Heavy Kit",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation that alters the magazine to hold more powerful darts but fewer of them, thus reducing the weapon's overall volume and magazine capacity while improving damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_BR4_Recipe",
+  "name": "Karpov 38 Focuser",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation which improves accuracy and reload times and reduces recoil, but the overall damage output is reduced.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_BR8_Recipe",
+  "name": "Karpov 38 Precision Kit",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation which focuses more on dealing critical damage to weak spots en-masse, thus increasing magazine capacity, headshot damage, and overall volume while reducing accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor1_Recipe",
+  "name": "Fur-Filled Layer",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which increases their cold protection, but also their volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModColdProtection_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor2_Recipe",
+  "name": "Conductive Thermal Plates",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which increases cryo mitigation, but reduces the mitigation of energy damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModCryoDamageMitigation_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor3_Recipe",
+  "name": "Slitted Fabrics",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which allows more freedom of movement, reducing the stamina cost of dashing. However, the slits also reduce base armor.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModDashCostLessStamina_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor4_Recipe",
+  "name": "Flammable Thermal Plates",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which increases cryo mitigation, but reduces the mitigation of fire damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModCryoDamageMitigation_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor5_Recipe",
+  "name": "Quilted Lining",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which increases their cold protection. However, the padding replaces armored layers, reducing base armor.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModColdProtection_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Armor6_Recipe",
+  "name": "Open-Weave Joints",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which allows more freedom of movement, reducing the stamina cost of dashing. However, the open weave leaves gaps, reducing cryo and blade mitigation.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModDashCostLessStamina_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_BR1_Recipe",
+  "name": "Karpov 38 Sniper Barrel",
+  "short": "A schematic for a Karpov 38 augmentation",
+  "long": "A schematic for a Karpov 38-specific augmentation which increases range and accuracy but reduces reload speed.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_BR2_Recipe",
+  "name": "Karpov 38 Fragmenting Darts",
+  "short": "A Karpov 38 augmentation",
+  "long": "An augmentation for the Karpov 38 which loads darts that shatter on impact, increasing critical damage but reducing damage against shields.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_ColdProtection1_Recipe",
+  "name": "Thermal Layer",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which increases their cold protection.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModColdProtection_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Fireballer1_Recipe",
+  "name": "Pyrocket Decimator",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Pyrocket-specific augmentation which offers a massive bonus to shield damage but reduces magazine size and accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Flamethrower1_Recipe",
+  "name": "Flamethrower Decimator",
+  "short": "A schematic for a Flamethrower augmentation",
+  "long": "A schematic for a Flamethrower-specific augmentation which offers a massive bonus to shield damage but reduces the rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Heavypistol1_Recipe",
+  "name": "Rafiq Snubnose Marksman",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for a Rafiq Snubnose-specific augmentation which grants a significant bonus to range and some added recoil control — but reduces magazine size.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Heavypistol2_Recipe",
+  "name": "Rafiq Snubnose Extended Magazine",
+  "short": "A Rafiq Snubnose augmentation",
+  "long": "An augmentation for the Rafiq Snubnose which increases magazine size and reload speed, at the cost of a slight reduction in damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_LMG1_Recipe",
+  "name": "VULCAN GAU-92 Accelerator",
+  "short": "A schematic for a VULCAN GAU-92 augmentation",
+  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases accuracy, recoil control, and reload speed at the cost of its shield damaging capabilities.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_LMG2_Recipe",
+  "name": "Vulcan GAU-92 Overclocked Feed",
+  "short": "A Vulcan GAU-92 augmentation",
+  "long": "An augmentation for the Vulcan GAU-92 which increases rate of fire and shield damage, but reduces damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Lasgun1_Recipe",
+  "name": "Lasgun Concentrator",
+  "short": "A schematic for a Lasgun augmentation",
+  "long": "A schematic for a Lasgun-specific augmentation which increases the beam’s damaging power and accuracy but reduces the rate of fire and magazine size.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Lasgun2_Recipe",
+  "name": "Lasgun Low-Draw Emitter",
+  "short": "A Lasgun augmentation",
+  "long": "An augmentation for the Lasgun which greatly reduces power consumption, but also reduces damage and range.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Maulapistol1_Recipe",
+  "name": "Maula Pistol Antipersonnel Rounds",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for a Maula Pistol-specific augmentation which increases damage and critical damage at the cost of shield damage, range, and recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Maulapistol2_Recipe",
+  "name": "Maula Pistol Close-Quarters Spring",
+  "short": "A Maula Pistol augmentation",
+  "long": "An augmentation for the Maula Pistol which improves accuracy, recoil and shield damage, but greatly reduces range.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Maulapistol3_Recipe",
+  "name": "Maula Pistol Weighted Spring Housing",
+  "short": "A Maula Pistol augmentation",
+  "long": "An augmentation for the Maula Pistol which increases shield damage, but greatly increases volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee1_Recipe",
+  "name": "Heavy Metal Blade Coating",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for an augmentation which increases the damage output of any melee weapon while greatly increasing its weight.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee2_Recipe",
+  "name": "Skeletonized Hilt",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which strips away material, greatly reducing volume but also greatly reducing damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaBlk_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee3_Recipe",
+  "name": "Blade Blood Grooves",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for an augmentation, for any melee weapon, which reduces weight and stamina cost but reduces damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee4_Recipe",
+  "name": "Heavy Crossguard",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which greatly reduces the stamina cost of blocking. The added weight increases volume and reduces damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaBlk_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee5_Recipe",
+  "name": "Forward-Weighted Balance",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which shifts the balance toward the tip, greatly reducing the stamina cost of attacks but greatly increasing the stamina cost of blocking.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee6_Recipe",
+  "name": "Hilt-Weighted Balance",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which shifts the balance toward the hilt, greatly reducing the stamina cost of blocking but greatly increasing the stamina cost of attacks.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaBlk_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee7_Recipe",
+  "name": "Overlong Edge",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which extends the cutting edge, increasing damage but increasing the stamina cost of both attacking and blocking.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Melee8_Recipe",
+  "name": "Weighted Core",
+  "short": "A melee weapon augmentation",
+  "long": "An augmentation for melee weapons which adds a dense core to the blade, increasing damage but also increasing volume and the stamina cost of attacks.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_RocketLauncher1_Recipe",
+  "name": "Missile Launcher Obliterator",
+  "short": "A schematic for a Missile Launcher augmentation",
+  "long": "A schematic for an augmentation for Missile Launchers which increases shield damage and recoil control, but reduces accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_SMG1_Recipe",
+  "name": "Disruptor M11 Personnel-Buster",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for a Disruptor M11-specific augmentation which increases critical damage and rate of fire, at the cost of shield damage, range, and recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_SMG2_Recipe",
+  "name": "Disruptor M11 Dense-Tip Magazine",
+  "short": "A Disruptor M11 augmentation",
+  "long": "An augmentation for the Disruptor M11 which loads heavier darts that increase shield damage but are slower to reload.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Scattergun1_Recipe",
+  "name": "Scattergun Rampage-Enhancement",
+  "short": "A schematic for a Scattergun augmentation",
+  "long": "A schematic for a Scattergun-specific augmentation which increases damage and magazine size, at the cost of critical hit damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Scattergun2_Recipe",
+  "name": "GRDA 44 Heavy Pellet Load",
+  "short": "A GRDA 44 augmentation",
+  "long": "An augmentation for the GRDA 44 which greatly increases headshot damage, but the heavier pellets reduce accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Shotgun1_Recipe",
+  "name": "Drillshot FK7 Spray-and-Pray",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for a  Drillshot FK7-specific augmentation which increases reload speed and rate of fire, at the cost of range, recoil, and magazine size.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Shotgun2_Recipe",
+  "name": "Drillshot FK7 Rapid Auger Feed",
+  "short": "A Drillshot FK7 augmentation",
+  "long": "An augmentation for the Drillshot FK7 which increases rate of fire but reduces magazine size.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Spitdart1_Recipe",
+  "name": "JABAL Spitdart Focuser",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for a JABAL Spitdart-specific augmentation which increases reload speed and reduces recoil, at a cost to the rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_Ch5_Spitdart2_Recipe",
+  "name": "JABAL Spitdart Gravity-Fed Breech",
+  "short": "A JABAL Spitdart augmentation",
+  "long": "An augmentation for the JABAL Spitdart which improves reload speed and recoil, but reduces rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Ch5_Volume1_Recipe",
+  "name": "Compression Weave",
+  "short": "A garment augmentation",
+  "long": "An augmentation for garments which compresses the material tightly, greatly reducing volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModVolume_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Damage1_Recipe",
+  "name": "Heavy Caliber Upgrade",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the damage output of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Damage2_Recipe",
+  "name": "House Heavy Caliber Upgrade",
+  "short": "A schematic for a ranged weapon augmentation.",
+  "long": "A schematic for an experimental augmentation provided by your Great House which increases the damage output of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_DeathDurabilityOff_Recipe",
+  "name": "Protective Coating",
+  "short": "A schematic for a generic augmentation",
+  "long": "A schematic for an augmentation which removes the durability loss incurred when suffering defeat.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModNoDeathDurabilityDmg_D"
+ },
+ {
+  "id": "T6_Augment_Fireballer1_Recipe",
+  "name": "Pyrocket Supercharger",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Pyrocket-specific augmentation that increases damage output and fire rate, but at the cost of reload time and increased volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Fireballer2_Recipe",
+  "name": "Pyrocket Quickloader",
+  "short": "A schematic for a Pyrocket augmentation",
+  "long": "A schematic for a Pyrocket-specific augmentation that increases ammo capacity, reduces reload times and reduces overall volume, albeit at the cost of reduced accuracy and damage to shields.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_Flamethrower1_Recipe",
+  "name": "Flamethrower Amplifier",
+  "short": "A schematic for a Flamethrower augmentation",
+  "long": "A schematic for a flamethrower-specific augmentation that increases damage output and reduces recoil, but increases overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Flamethrower2_Recipe",
+  "name": "Flamethrower Superheater",
+  "short": "A schematic for a Flamethrower augmentation",
+  "long": "A schematic for a flamethrower-specific augmentation that sprays out flames faster and causes more painful burns, but reduces the effective range.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModFireDmgOverTime_D"
+ },
+ {
+  "id": "T6_Augment_Flamethrower3_Recipe",
+  "name": "Flamethrower Nozzle Extension",
+  "short": "A schematic for a Flamethrower augmentation",
+  "long": "A schematic for a flamethrower-specific augmentation that increases the effective range and ammo capacity at the cost of increased volume and recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_Flamethrower4_Recipe",
+  "name": "Flamethrower Quickloader",
+  "short": "A schematic for a Flamethrower augmentation",
+  "long": "A schematic for a flamethrower-specific augmentation that reduces recoil, reload time, and overall volume at the cost of damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_Headshotdamage1_Recipe",
+  "name": "Tactical Enhancer",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the headshot damage of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_HeavyPistol1_Recipe",
+  "name": "Rafiq Snubnose Heavy Kit",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for an augmentation for the Rafiq Snubnose heavy pistol which focuses on improving the stopping power of the gun, but makes it harder to handle.  This increases the damage and headshot damage of the gun at the cost of reducing the fire rate.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_HeavyPistol2_Recipe",
+  "name": "Rafiq Snubnose Disruptive Coating",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for a Rafiq Snubnose-specific augmentation that improves the stopping power and shield disruption effect of the pistol while reducing overall volume, but at the cost of ammo capacity and reload time.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_HeavyPistol3_Recipe",
+  "name": "Rafiq Snubnose Quickdraw Assembly",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for an augmentation for the Rafiq Snubnose which reduces recoil and reload time and improves accuracy but reduces overall stopping power.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_HeavyPistol4_Recipe",
+  "name": "Rafiq Snubnose Expander",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for a Rafiq Snubnose-specific augmentation that increases the ammo capacity of the pistol at the cost of recoil and increased overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_HeavyPistol5_Recipe",
+  "name": "Rafiq Snubnose Sprayer",
+  "short": "A schematic for a Rafiq Snubnose augmentation",
+  "long": "A schematic for an augmentation for the Rafiq Snubnose which increases the weapon's fire rate at the cost of shield damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Lasgun1_Recipe",
+  "name": "Lasgun Focuser",
+  "short": "A schematic for a Lasgun augmentation",
+  "long": "A schematic for a Lasgun-specific augmentation which increases the beam's damaging power and reduces overall volume, however the power drain and recoil suffer.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Lasgun2_Recipe",
+  "name": "Lasgun Extender",
+  "short": "A schematic for a Lasgun augmentation",
+  "long": "A schematic for a Lasgun-specific augmentation that increases the range and accuracy of the beam and reduces overall volume, but reduces overall damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Lasgun3_Recipe",
+  "name": "Lasgun Harmonizer",
+  "short": "A schematic for a Lasgun augmentation",
+  "long": "A schematic for an augmentation for Lasguns which increases the rate of fire of the beam, reduces recoil, and reduces power drain, however the range of the beam and its damage output are reduced, and overall volume is increased.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModPowerDrain_D"
+ },
+ {
+  "id": "T6_Augment_Lasgun4_Recipe",
+  "name": "Lasgun Amplifier",
+  "short": "A schematic for a Lasgun augmentation",
+  "long": "A schematic for a Lasgun-specific augmentation which increases damage output and reduces overall volume, but reduces range and increases recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Lmg1_Recipe",
+  "name": "VULCAN GAU-92 Expander",
+  "short": "A schematic for a VULCAN GAU-92 augmentation",
+  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases ammo capacity and improves reload times at the cost of accuracy, damage output, and overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_Lmg4_Recipe",
+  "name": "VULCAN GAU-92 Focuser",
+  "short": "A schematic for a VULCAN GAU-92 augmentation",
+  "long": "A schematic for an augmentation for the VULCAN GAU-92 which increases range and accuracy and reduces recoil, however rate of fire is reduced.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_Lmg5_Recipe",
+  "name": "VULCAN GAU-92 Disruptive Coating",
+  "short": "A schematic for a VULCAN GAU-92 augmentation",
+  "long": "A schematic for a VULCAN GAU-92-specific augmentation that increases shield damage output and overall damage output, but reduces accuracy and increases recoil and reload times.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_Lmg6_Recipe",
+  "name": "VULCAN GAU-92 Sprayer",
+  "short": "A schematic for a VULCAN GAU-92 augmentation",
+  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases rate of fire, but reduces effective range and accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Magazinecapacity1_Recipe",
+  "name": "Capacity Expander",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation that increases the ammo capacity of any ranged weapon, but increases overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_MaulaPistol1_Recipe",
+  "name": "Maula Pistol Sprayer",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for a Maula Pistol-specific augmentation which increases fire rate but reduces headshot damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_MaulaPistol2_Recipe",
+  "name": "Maula Pistol Disruptive Coating",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for a Maula Pistol-specific augmentation that increases damage and shield damage and reduces overall volume, but reduces ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_MaulaPistol3_Recipe",
+  "name": "Maula Pistol Expander",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for a Maula Pistol-specific augmentation that expands ammo capacity and increases fire rate, but reduces accuracy and overall damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_MaulaPistol4_Recipe",
+  "name": "Maula Pistol Barrel Extender",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for an augmentation for Maula Pistols that increases effective range and accuracy and reduces reload times, but reduces overall rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_MaulaPistol5_Recipe",
+  "name": "Maula Pistol Tactical Enhancer",
+  "short": "A schematic for a Maula Pistol augmentation",
+  "long": "A schematic for a Maula Pistol-specific augmentation that reduces recoil and overall volume while also increasing accuracy and headshot damage. However, rate of fire and ammo capacity are reduced.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_Melee1_Recipe",
+  "name": "Blade Sharpener",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for an augmentation which increases the damage output of any melee weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Melee2_Recipe",
+  "name": "Blade Grip Adjuster",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for an augmentation which reduces the stamina cost to attack of any melee weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
+ },
+ {
+  "id": "T6_Augment_Melee3_Recipe",
+  "name": "Blade Flexi-Coating",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for an augmentation which reduces the stamina cost to block of any melee weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaBlk_D"
+ },
+ {
+  "id": "T6_Augment_Melee4_Recipe",
+  "name": "Aggressive Grip Adjuster",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to attack, but increases the stamina cost to block.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
+ },
+ {
+  "id": "T6_Augment_Melee5_Recipe",
+  "name": "Lightweight Adjuster",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to attack and overall volume, but reduces damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
+ },
+ {
+  "id": "T6_Augment_Melee6_Recipe",
+  "name": "Heavy Blade Adjuster",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which increases damage, but increases stamina cost to block.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Melee7_Recipe",
+  "name": "Defensive Grip Adjuster",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to block, but increases the stamina cost to attack.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaBlk_D"
+ },
+ {
+  "id": "T6_Augment_Melee8_Recipe",
+  "name": "Blade Optimizer",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to block and attack, but reduces damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
+ },
+ {
+  "id": "T6_Augment_Melee9_Recipe",
+  "name": "Edge Optimizer",
+  "short": "A schematic for a melee weapon augmentation",
+  "long": "A schematic for a melee weapon augmentation which increases damage, but increases stamina cost to attack.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Powerpack1_Recipe",
+  "name": "Rapid-Cycle Regulator",
+  "short": "Increases power regeneration.",
+  "long": "A regulator that prioritizes rapid replenishment, allowing a power pack to recover quickly between demands.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPowerPackRegen_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Powerpack2_Recipe",
+  "name": "Deep-Reserve Capacitor",
+  "short": "Increases the power pool.",
+  "long": "An expanded capacitor that allows a power pack to hold a greater charge, sustaining equipment through longer periods of use.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPowerPackMaxPower_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Powerpack3_Recipe",
+  "name": "Auxiliary Power Bank",
+  "short": "Increases power regeneration, but reduces the power pool.",
+  "long": "An auxiliary bank that feeds a power pack's recharge systems, improving power regeneration beyond what a Rapid-Cycle Regulator can manage. The extra circuitry takes up room inside the pack, reducing the power pool.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPowerPackRegen_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Powerpack4_Recipe",
+  "name": "High-Capacity Regulator",
+  "short": "Increases the power pool, but reduces power regeneration.",
+  "long": "A regulator that packs more charge into a power pack than a Deep-Reserve Capacitor can hold. Refilling the larger reserve takes longer, reducing power regeneration.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModPowerPackMaxPower_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Range1_Recipe",
+  "name": "Barrel Extender",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the effective range of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Rateoffire1_Recipe",
+  "name": "Quick-release Trigger",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the rate of fire of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Recoil1_Recipe",
+  "name": "Recoil Adjuster",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which reduces the recoil of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRecoilStability_D"
+ },
+ {
+  "id": "T6_Augment_ReloadSpeed1_Recipe",
+  "name": "Quickloader",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which reduces the reload time of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_RocketLauncher1_Recipe",
+  "name": "Missile Launcher Fragmenter",
+  "short": "A schematic for a Missile Launcher augmentation",
+  "long": "A schematic for an augmentation for Missile Launchers which increases area of effect and reduces reload times, but reduces shield damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModSplashRadius_D"
+ },
+ {
+  "id": "T6_Augment_RocketLauncher2_Recipe",
+  "name": "Missile Launcher Disruptive Coating",
+  "short": "A schematic for a Missile Launcher augmentation",
+  "long": "A schematic for a Missile Launcher-specific augmentation which increases shield damage, but increases reload times.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_RocketLauncher3_Recipe",
+  "name": "Missile Launcher Quickloader",
+  "short": "A schematic for a Missile Launcher augmentation",
+  "long": "A schematic for a Missile Launcher-specific augmentation which reduces reload times and recoil and increases accuracy, but reduces overall damage.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_RocketLauncher4_Recipe",
+  "name": "Missile Launcher Heavy Payload",
+  "short": "A schematic for a Missile Launcher augmentation",
+  "long": "A schematic for an augmentation for Missile Launchers which increases their damage output, but reduces shield damage and area of effect.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun2_Recipe",
+  "name": "GRDA 44 Tactical Amplifier",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for a GRDA 44-specific augmentation which increases headshot damage, but reduces fire rate.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun4_Recipe",
+  "name": "GRDA 44 Expander",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for an augmentation for the GRDA 44 which increases ammo capacity and effective range, but increases shot spread and reduces damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun5_Recipe",
+  "name": "GRDA 44 Amplifier",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for a GRDA 44-specific augmentation which increases damage output and reduces shot spread, but reduces effective range.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun6_Recipe",
+  "name": "GRDA 44 Optimizer",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for an augmentation for the GRDA 44 which increases damage output, reduces shot spread and overall volume, but at the cost of ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun7_Recipe",
+  "name": "GRDA 44 Sprayer",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for a GRDA 44-specific augmentation which increases rate of fire, but reduces accuracy and increases recoil and shot spread.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Scattergun8_Recipe",
+  "name": "GRDA 44 Micro-Rigidity Coating",
+  "short": "A schematic for a GRDA 44 augmentation",
+  "long": "A schematic for an augmentation for the GRDA 44 which increases effective range and accuracy, and reduces recoil and overall volume, but reduces ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModAccuracy_D"
+ },
+ {
+  "id": "T6_Augment_Shield1_Recipe",
+  "name": "Field Reinforcement Module",
+  "short": "Reduces shield power drain.",
+  "long": "A reinforcement module that lets a shield absorb hits with less drain on its power pack. The design favors protection during the initial exchange.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModShieldMitigation_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Shield2_Recipe",
+  "name": "Field Recovery Regulator",
+  "short": "Shortens shield refresh time.",
+  "long": "A regulator that brings a shield back more quickly after firing. Favored by those who expect repeated engagements.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModShieldRecoveryRate_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Shield3_Recipe",
+  "name": "Steadfast Field Regulator",
+  "short": "Reduces shield power drain, but greatly lengthens shield refresh time.",
+  "long": "A heavy-duty regulator that lets a shield absorb hits with less drain on its power pack. Once the field drops after firing, it takes much longer to return.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModShieldMitigation_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Shield4_Recipe",
+  "name": "Rapid-Recovery Field Module",
+  "short": "Shortens shield refresh time, but increases shield power drain.",
+  "long": "A refined field module that brings a shield back faster than a Field Recovery Regulator, at the cost of greater power drain with every hit.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (armor)",
+  "i": "T_UI_IconAugmentModShieldRecoveryRate_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Shielddamage1_Recipe",
+  "name": "Disruptive Coating",
+  "short": "A schematic for a ranged weapon augmentation",
+  "long": "A schematic for an augmentation which increases the shield damage of any ranged weapon.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_Shotgun1_Recipe",
+  "name": "Drillshot FK7 Tactical Adjuster",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for a Drillshot FK7-specific augmentation which increases headshot damage, accuracy, and effective range, but reduces rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_Shotgun2_Recipe",
+  "name": "Drillshot FK7 Amplifier",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for an augmentation for the Drillshot FK7 which increases damage and reduces overall volume, but reduces ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Shotgun3_Recipe",
+  "name": "Drillshot FK7 Optimizer",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for a Drillshot FK7-specific augmentation which increases damage and reduces recoil, but reduces accuracy.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_Shotgun4_Recipe",
+  "name": "Drillshot FK7 Sprayer",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for an augmentation for the Drillshot FK7 which increases rate of fire and ammo capacity, but reduces damage output and increases recoil and overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_Shotgun5_Recipe",
+  "name": "Drillshot FK7 Quickloader",
+  "short": "A schematic for a Drillshot FK7 augmentation",
+  "long": "A schematic for a Drillshot FK7-specific augmentation that reduces reload times, improves headshot damage, and reduces overall volume, but reduces accuracy and ammo capacity and increases recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModReload_D"
+ },
+ {
+  "id": "T6_Augment_Smg5_Recipe",
+  "name": "Disruptor M11 Amplifier",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for a Disruptor-specific augmentation which increases damage output, but reduces rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_SpitdartRifle5_Recipe",
+  "name": "JABAL Spitdart Amplifier",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for an augmentation for the JABAL Spitdart Rifle which increases damage, but increases recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
+ },
+ {
+  "id": "T6_Augment_SpitdartRifle6_Recipe",
+  "name": "JABAL Spitdart Disruptive Coating",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases shield damage, but reduces ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_SpitdartRifle7_Recipe",
+  "name": "JABAL Spitdart Expander",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for an augmentation for JABAL Spitdart Rifles which increases ammo capacity and rate of fire, but reduces effective range, accuracy, and damage output and increases overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_SpitdartRifle8_Recipe",
+  "name": "JABAL Spitdart Toxicity Amplifier",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases poison damage dealt, but reduces shield damage dealt.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModPoisonDmg_D"
+ },
+ {
+  "id": "T6_Augment_Spitdartrifle2_Recipe",
+  "name": "JABAL Spitdart Tactical Enhancer",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for an augmentation for the JABAL Spitdart Rifle which increases headshot damage, but increases recoil.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModCritDmg_D"
+ },
+ {
+  "id": "T6_Augment_Spitdartrifle3_Recipe",
+  "name": "JABAL Spitdart Range Adjuster",
+  "short": "A schematic for a JABAL Spitdart augmentation",
+  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases accuracy and range, but increases reload times.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRange_D"
+ },
+ {
+  "id": "T6_Augment_Vehicle_AirHandling1_Recipe",
+  "name": "Slipstream Handling Kit",
+  "short": "Increases sideways and ascent speed for air vehicles.",
+  "long": "Modified control surfaces and lift systems improve lateral movement and climbing speed, giving an ornithopter greater freedom in the air.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModAscendSpeedSidewaysSpeed_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_Armor1_Recipe",
+  "name": "Hardcase Plating",
+  "short": "Increases vehicle armor.",
+  "long": "Additional layers of reinforced plating protect vulnerable vehicle systems from impacts, weapons fire, and the other hazards of prolonged operation.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxArmor_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_ColdProtection1_Recipe",
+  "name": "Wintercoat Plating",
+  "short": "Increases vehicle armor and cold protection.",
+  "long": "Layers of armor and thermal insulation are fitted around vulnerable systems, protecting the vehicle from both hostile fire and the killing cold of the Polar Sink.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModColdProtectionBonus_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_CrawlerHarvest1_Recipe",
+  "name": "Heavycut Harvester",
+  "short": "Increases Sandcrawler harvesting yield at the cost of speed.",
+  "long": "Heavier extraction equipment takes more material per pass, increasing the Sandcrawler's yield but adding enough weight to slow the entire machine.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModSandCrawlerHarvestSpeed_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_Crawler_Wormthreat1_Recipe",
+  "name": "Silent Harvest Package",
+  "short": "Reduces the vibrations a Sandcrawler generates, drawing less attention from sandworms.",
+  "long": "Harvesting is loud work, and a Sandcrawler on open sand calls the worm with every turn of its treads. The Silent Harvest Package dampens the vibrations of the crawler's machinery, buying the crew more time on the spice before wormsign appears.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModSandwormThreat_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_DurabilityRecovery1_Recipe",
+  "name": "Fieldmaster Overhaul",
+  "short": "Improves vehicle durability and recovery at the cost of armor.",
+  "long": "Components are rearranged for easier access and replaced with parts chosen for serviceability rather than protection, so damage and deterioration can be more easily repaired in the field.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_DurabilityRecovery2_Recipe",
+  "name": "Dreadnaught Reinforcement",
+  "short": "Improves vehicle armor and recovery, but greatly reduces sandworm escape speed.",
+  "long": "Heavy reinforcement keeps a vehicle serviceable under brutal conditions, though the added weight can prove disastrous when the sand starts moving.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_GroundHandling1_Recipe",
+  "name": "Terrainmaster Handling Kit",
+  "short": "Improves vehicle grip at the cost of maximum speed.",
+  "long": "Modified gearing and traction systems trade outright speed for a surer grip on treacherous ground.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModGroundWheelGrip_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_HeatReduction1_Recipe",
+  "name": "Heat Exchange System",
+  "short": "Increases heat loss and reduces heat gain at the cost of maximum heat and fuel capacity.",
+  "long": "Expanded heat exchangers let a vehicle gain heat slower and shed heat faster, trading thermal reserves and fuel capacity for better temperature control.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModHeatLoss_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_IceYield1_Recipe",
+  "name": "Overcut Harvester",
+  "short": "Increases ice gathering yield at the cost of heat loss.",
+  "long": "Modified extraction equipment takes a more aggressive cut from the ice, recovering more usable material while slowing the rate of heat loss from the vehicle.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_IceYield2_Recipe",
+  "name": "Icehound Mining Package",
+  "short": "Increases ice-gathering yield and mining speed, at the cost of mineral yield.",
+  "long": "Mining equipment optimized for working ice cuts faster and recovers more usable water, but sacrifices much of its effectiveness against mineral deposits.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_InventorySlots1_Recipe",
+  "name": "Freightmaster Cargo Rack",
+  "short": "Increases vehicle inventory capacity and slots at the cost of fuel efficiency and capacity.",
+  "long": "Expanded racks and storage compartments allow considerably more cargo to be packed aboard. The additional load leaves less room for fuel and makes every journey more expensive.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModIncreasedInventorySlots_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_InventoryVolume1_Recipe",
+  "name": "Longhaul Cargo Expansion",
+  "short": "Increases vehicle storage volume and water storage capacity at the cost of armor",
+  "long": "Extra cargo racks and mounting points extend a vehicle's range between resupply, sacrificing armor to make room for additional stores and water.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModIncreasedInventoryVolume_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_MaxDurability1_Recipe",
+  "name": "Ironclad Overhaul",
+  "short": "Increases vehicle armor, durability, and cold protection at the cost of handling.",
+  "long": "Heavy reinforcement and additional insulation turn a vehicle into a moving fortress. The added weight makes it slower to respond, but considerably harder for either weapons or weather to put out of action.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxDurability_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_MaxHeat1_Recipe",
+  "name": "Heatbank System",
+  "short": "Increases maximum vehicle heat.",
+  "long": "Additional thermal mass lets a vehicle build and retain more heat reserves before reaching its operating limit.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxHeat_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_MaxHeat2_Recipe",
+  "name": "Deepheat System",
+  "short": "Increases maximum heat and durability recovery at the cost of fuel capacity.",
+  "long": "Expanded thermal reserves and reinforced service systems allow a vehicle to withstand greater extremes of heat and wear, sacrificing fuel capacity to make room for the necessary equipment.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxHeat_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_MiningYield1_Recipe",
+  "name": "Fullbore Mining Package",
+  "short": "Increases mining speed and yield at the cost of greatly increased deterioration.",
+  "long": "Mining systems are driven beyond their recommended tolerances, extracting more material in less time while dramatically accelerating wear on the machinery.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModBuggyMiningAmount_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_MiningYield2_Recipe",
+  "name": "Rockhound Mining Package",
+  "short": "Increases mineral gathering yield and mining speed at the cost of ice yield.",
+  "long": "Mining equipment optimized for mineral extraction cuts deposits faster and recovers more usable material, sacrificing much of its effectiveness when working ice.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModBuggyMiningAmount_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_OverheatCooldown1_Recipe",
+  "name": "Quickcool System",
+  "short": "Improves overheat performance and cooldown at the cost of deterioration and slower heat loss.",
+  "long": "An aggressive thermal cycle lets a vehicle accumulate heat more slowly and recover from overheating more quickly but puts considerably more strain on its machinery and reduces the heat loss.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModOverheatCooldown_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_OverheatCooldown2_Recipe",
+  "name": "Deepcool System",
+  "short": "Reduces overheat cooldown and increases heat loss at the cost of increased heat gain and faster deterioration.",
+  "long": "High-capacity cooling systems shed excess heat quickly and shorten recovery from overheating, but they place additional strain on the machinery and make it heat up faster.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModOverheatCooldown_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_SandWormDetection1_Recipe",
+  "name": "Rhythm Breaker System",
+  "short": "Reduces the vibrations a vehicle generates, drawing less attention from sandworms.",
+  "long": "Spice crews have long known that rhythm calls the worm. Adapted from the systems that coordinate spotters and harvesters on the open sand, this equipment breaks up the regular vibration of a vehicle's machinery so it draws less attention from sandworms.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModSandwormThreat_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_ScanningRange1_Recipe",
+  "name": "Longsight Scanner Array",
+  "short": "Increases vehicle scanning range and scanning arc.",
+  "long": "An expanded sensor array extends both the reach and breadth of vehicle scans, revealing threats and resources across a wider area.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModScanningRangeArea_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_TransportOrniSpeed1_Recipe",
+  "name": "Velox Lift Package",
+  "short": "Increases Transport Ornithopter speed and acceleration.",
+  "long": "Upgraded drive and lift systems give a Transport Ornithopter considerably greater speed and acceleration, even under heavy load.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModMaxEnginePower_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_Vehicle_WaterStorage1_Recipe",
+  "name": "Tanker Module",
+  "short": "Increases vehicle water storage.",
+  "long": "Increases the carrying capacity of water storage modules. On Arrakis, that is often the more valuable load.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [],
+  "cat": "Augment (vehicle)",
+  "i": "T_UI_IconAugmentModIncreasedWaterStorageCapacity_D",
+  "new": 1
+ },
+ {
+  "id": "T6_Augment_smg1_Recipe",
+  "name": "Disruptor M11 Precision Tuning",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for a Disruptor-specific augmentation which increases ammo capacity and accuracy, and reduces recoil, but reduces damage output.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRecoilStability_D"
+ },
+ {
+  "id": "T6_Augment_smg2_Recipe",
+  "name": "Disruptor M11 Quickloader",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for an augmentation for the Disruptor M11 which reduces reload times and increases rate of fire, but reduces damage output and accuracy, and increases overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModRateofFire_D"
+ },
+ {
+  "id": "T6_Augment_smg3_Recipe",
+  "name": "Disruptor M11 Shield Breaker",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for a Disruptor-specific augmentation which increases shield damage and effective range, but reduces rate of fire.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModShieldDmg_D"
+ },
+ {
+  "id": "T6_Augment_smg4_Recipe",
+  "name": "Disruptor M11 Sprayer",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for an augmentation for the Disruptor M11 which increases ammo capacity and rate of fire, but increases reload times and overall volume.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModMagSize_D"
+ },
+ {
+  "id": "T6_Augment_smg7_Recipe",
+  "name": "Disruptor M11 Heavy Kit",
+  "short": "A schematic for a Disruptor M11 augmentation",
+  "long": "A schematic for an augmentation for the Disruptor M11 which increases damage and reduces overall volume, but reduces accuracy and ammo capacity.",
+  "kind": "augment",
+  "pool": null,
+  "pools": [
+   "Augment"
+  ],
+  "cat": "Augment (weapon)",
+  "i": "T_UI_IconAugmentModDmg_D"
  },
  {
   "id": "T6_ChoamLg2_Recipe",
   "name": "T6 ChoamLg2",
-  "short": "",
-  "long": "",
+  "short": "Schematic for a heavily modified and customized lasgun.",
+  "long": "Though the Imperium has forbidden the import of lasguns without a safety mechanism, there are other alternatives for bringing a lasgun to Arrakis. The smugglers have access to an entire offworld arsenal of lasguns that do not include the safety mechanisms put in place by the Landsraad council.\nUnfortunately, this <Unique>Unique</> lasgun is not one of them. It's just a regular lasgun with the serial numbers filed off.",
   "kind": "unique",
   "pool": null,
   "pools": [
    "Special: Rare"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnChoamLg2R_D"
  },
  {
   "id": "T6_UniqueFlamethrower_Prototype_2_Recipe",
   "name": "T6 UniqueFlamethrower Prototype 2",
-  "short": "",
-  "long": "",
+  "short": "Portable flamethrower.",
+  "long": "A <Unique>Unique</> item. Little known fact: Jared Garoti was a notorious pyromaniac in his early years and nearly burnt his ancestral home to the ground building one of his creations.",
   "kind": "unique",
   "pool": null,
   "pools": [
    "Special: Fire"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnFlamethrower_Prototype_2R_D"
+ },
+ {
+  "id": "TreadwheelBoost_Unique_LessHeat_6_Recipe",
+  "name": "Steady Treadwheel Boost Module Mk6",
+  "short": "Schematic for a modified treadwheel boost that sacrifices speed for range.",
+  "long": "This <Unique>Unique</> treadwheel booster provides a steady boost at a lower maximum speed, proving the adage \"slow and steady wins the race.\" On Arrakis, natives tend to modify it slightly saying, \"Only if you have enough fuel and the worm is very far away.\"",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehOETreadwheelBoostR_D"
+ },
+ {
+  "id": "TreadwheelEngine_Unique_Speed_6_Recipe",
+  "name": "Swift Treadwheel Engine Mk6",
+  "short": "Schematic for an engine that runs hot, but fast.",
+  "long": "Early explorers on Arrakis quickly came to appreciate the value of speed. This <Unique>Unique</> treadwheel engine configuration grants increased speed at the cost of additional heat generation - just the thing when reaching the next outcropping of rock fast is a matter of life or death!",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehOETreadwheelEngineR_D"
+ },
+ {
+  "id": "TreadwheelHull_Unique_Armored_6_Recipe",
+  "name": "Scrapwall Treadwheel Hull Mk6 Schematic",
+  "short": "Schematic for a heavily armored, insulated treadwheel hull",
+  "long": "The Blackfingers who escaped onto the tundra had no factories, only what they could strip from wrecks. This <Unique>Unique</> treadwheel hull is layered with salvaged plating and insulated against the cold – far tougher than a standard hull.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehOETreadwheelHullR_D",
+  "new": 1
+ },
+ {
+  "id": "TreadwheelLocomotion_Unique_SpikedTreads_6_Recipe",
+  "name": "Icespike Treadwheel Tread Mk6 Schematic",
+  "short": "Schematic for a spiked treadwheel tread that trades speed for handling and durability",
+  "long": "Studded with steel spikes that bite into ice and frozen ground, this <Unique>Unique</> tread handles better on the tundra and withstands far more damage than a standard tread. The extra grip comes at the cost of speed.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconVehOETreadwheelLocomotionR_D",
+  "new": 1
  },
  {
   "id": "UniqueAr4_recipe",
@@ -934,7 +4038,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Other"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueAr4R_D"
  },
  {
   "id": "UniqueAr6_Electric_Recipe",
@@ -946,7 +4051,8 @@
   "pools": [
    "Special: Electric"
   ],
-  "cat": "Other"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueAr_Burst_06R_D"
  },
  {
   "id": "UniqueAr_Burst_06_recipe",
@@ -958,7 +4064,8 @@
   "pools": [
    "Grade 1"
   ],
-  "cat": "Other"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueAr_Burst_06R_D"
  },
  {
   "id": "UniqueDirk_04_recipe",
@@ -970,7 +4077,8 @@
   "pools": [
    "Grade 5"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueDirk_04R_D"
  },
  {
   "id": "UniqueDualBlades_6_Recipe",
@@ -982,7 +4090,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeHarkDualDagger01_SandF01R_D"
  },
  {
   "id": "UniqueFlameThrower_02_recipe",
@@ -994,7 +4103,8 @@
   "pools": [
    "Special: Fire"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueFlameThrower_02R_D"
  },
  {
   "id": "UniqueRapier_03_recipe",
@@ -1007,7 +4117,8 @@
    "Grade 4",
    "Special: Poison"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueRapier_03R_D"
  },
  {
   "id": "UniqueRapier_Power_06_recipe",
@@ -1019,7 +4130,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueRapier_Power_06R_D"
  },
  {
   "id": "UniqueScattergun5_recipe",
@@ -1031,7 +4143,8 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueScattergun5R_D"
  },
  {
   "id": "UniqueScattergun_Fire_06_recipe",
@@ -1043,7 +4156,8 @@
   "pools": [
    "Special: Fire"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueScattergun_Fire_06R_D"
  },
  {
   "id": "UniqueSda6_recipe",
@@ -1055,7 +4169,8 @@
   "pools": [
    "Grade 2"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnIconUniqueSda6R_D"
  },
  {
   "id": "UniqueSda_Doubleshot_06_recipe",
@@ -1068,7 +4183,8 @@
    "Grade 2",
    "Special: Radiation"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueSda_Doubleshot_06R_D"
  },
  {
   "id": "UniqueSmg3_recipe",
@@ -1080,7 +4196,8 @@
   "pools": [
    "Grade 3"
   ],
-  "cat": "Ranged"
+  "cat": "Ranged",
+  "i": "T_UI_IconWpnUniqueSmg3R_D"
  },
  {
   "id": "UniqueSword_05_recipe",
@@ -1093,7 +4210,19 @@
    "Grade 4",
    "Special: Darkness"
   ],
-  "cat": "Melee"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueSword_05R_D"
+ },
+ {
+  "id": "Unique_MiscEquipment_FullSuspensorBelt_Durability_Recipe",
+  "name": "Elohim-Class Suspensor Belt",
+  "short": "Schematic for a suspensor belt marked for nobility.",
+  "long": "This item has additional durability.\n\nIt is said Baron Harkonnen floats into a room with the grotesque majesty of a glutinous god. He owes much of that awe to his superior suspensor belt. This <Unique>Unique</> model likewise bears the markings and fine materials designating it as a custom creation that belonged to, or was meant for, someone of high nobility.",
+  "kind": "unique",
+  "pool": null,
+  "pools": [],
+  "cat": "Other",
+  "i": "T_UI_IconWearChoamSuspensorFullReductionR_D"
  },
  {
   "id": "Unique_Sword_BleedyBlocky_6_Recipe",
@@ -1105,1266 +4234,7 @@
   "pools": [
    "Grade 4"
   ],
-  "cat": "Melee"
- },
- {
-  "id": "T6_Augment_Acuracy1_Recipe",
-  "name": "Precision Barrel Adjuster",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the accuracy of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Armor10_Recipe",
-  "name": "Energy Resistant Weave",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces energy damage taken, but increases poison damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor11_Recipe",
-  "name": "Detoxifying Fabrics",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces poison damage taken, but increases energy damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor12_Recipe",
-  "name": "Dart-proof Latticing",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces dart damage taken, but increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor13_Recipe",
-  "name": "Flame-resistant Fabrics",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces fire damage taken, but increases poison damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor14_Recipe",
-  "name": "Blade-warding Weave",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces blade damage taken, but increases dart damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor16_Recipe",
-  "name": "Radiation Absorbing Fabrics",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces radiation build up and fire damage taken, but increases blade and dart damage taken. This augmentation cannot be applied to Radiation Suits.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor17_Recipe",
-  "name": "Radiation Shielded Latticing",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces radiation build up, but increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor1_Recipe",
-  "name": "Concussive Dampening",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces concussive damage taken, but increases energy damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor2_Recipe",
-  "name": "Concussive Redirection",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces concussive damage taken, but increases dart damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor3_Recipe",
-  "name": "Woven Reinforcement",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces blade damage taken, but increases poison and fire damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor4_Recipe",
-  "name": "Penetrative Reinforcement",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces dart damage taken, but increases blade damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor5_Recipe",
-  "name": "Energy Dispersing Padding",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces energy damage taken, but increases concussive damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor6_Recipe",
-  "name": "Garment Reinforcement",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which increases armor value.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor8_Recipe",
-  "name": "Desert-tested Weave",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which increases heat protection, but increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Armor9_Recipe",
-  "name": "Curative-infused Padding",
-  "short": "A schematic for a garment augmentation",
-  "long": "A schematic for an augmentation for garments which reduces poison damage taken, but increases fire damage taken.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_BR1_Recipe",
-  "name": "Karpov 38 Pressurizer",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation that delays the release of fired darts in order to build up additional force, thus reducing the fire rate while increasing the damage output and accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_BR2_Recipe",
-  "name": "Karpov 38 Dart Sprayer",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation that opts for less power behind each dart in order to fire more darts. This reduces the overall damage of each dart fired but increases the fire rate.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_BR3_Recipe",
-  "name": "Karpov 38 Heavy Kit",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation that alters the magazine to hold more powerful darts but fewer of them, thus reducing the weapon's overall volume and magazine capacity while improving damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_BR4_Recipe",
-  "name": "Karpov 38 Focuser",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation which improves accuracy and reload times and reduces recoil, but the overall damage output is reduced.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_BR8_Recipe",
-  "name": "Karpov 38 Precision Kit",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation which focuses more on dealing critical damage to weak spots en-masse, thus increasing magazine capacity, headshot damage, and overall volume while reducing accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_BR1_Recipe",
-  "name": "Karpov 38 Sniper Barrel",
-  "short": "A schematic for a Karpov 38 augmentation",
-  "long": "A schematic for a Karpov 38-specific augmentation which increases range and accuracy but reduces reload speed.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Fireballer1_Recipe",
-  "name": "Pyrocket Decimator",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Pyrocket-specific augmentation which offers a massive bonus to shield damage but reduces magazine size and accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Flamethrower1_Recipe",
-  "name": "Flamethrower Decimator",
-  "short": "A schematic for a Flamethrower augmentation",
-  "long": "A schematic for a Flamethrower-specific augmentation which offers a massive bonus to shield damage but reduces the rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Heavypistol1_Recipe",
-  "name": "Rafiq Snubnose Marksman",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for a Rafiq Snubnose-specific augmentation which grants a significant bonus to range and some added recoil control — but reduces magazine size.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_LMG1_Recipe",
-  "name": "VULCAN GAU-92 Accelerator",
-  "short": "A schematic for a VULCAN GAU-92 augmentation",
-  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases accuracy, recoil control, and reload speed at the cost of its shield damaging capabilities.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Lasgun1_Recipe",
-  "name": "Lasgun Concentrator",
-  "short": "A schematic for a Lasgun augmentation",
-  "long": "A schematic for a Lasgun-specific augmentation which increases the beam’s damaging power and accuracy but reduces the rate of fire and magazine size.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Maulapistol1_Recipe",
-  "name": "Maula Pistol Antipersonnel Rounds",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for a Maula Pistol-specific augmentation which increases damage and critical damage at the cost of shield damage, range, and recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Melee1_Recipe",
-  "name": "Heavy Metal Blade Coating",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for an augmentation which increases the damage output of any melee weapon while greatly increasing its weight.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Melee3_Recipe",
-  "name": "Blade Blood Grooves",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for an augmentation, for any melee weapon, which reduces weight and stamina cost but reduces damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_RocketLauncher1_Recipe",
-  "name": "Missile Launcher Obliterator",
-  "short": "A schematic for a Missile Launcher augmentation",
-  "long": "A schematic for an augmentation for Missile Launchers which increases shield damage and recoil control, but reduces accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_SMG1_Recipe",
-  "name": "Disruptor M11 Personnel-Buster",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for a Disruptor M11-specific augmentation which increases critical damage and rate of fire, at the cost of shield damage, range, and recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Scattergun1_Recipe",
-  "name": "Scattergun Rampage-Enhancement",
-  "short": "A schematic for a Scattergun augmentation",
-  "long": "A schematic for a Scattergun-specific augmentation which increases damage and magazine size, at the cost of critical hit damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Shotgun1_Recipe",
-  "name": "Drillshot FK7 Spray-and-Pray",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for a  Drillshot FK7-specific augmentation which increases reload speed and rate of fire, at the cost of range, recoil, and magazine size.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Ch5_Spitdart1_Recipe",
-  "name": "JABAL Spitdart Focuser",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for a JABAL Spitdart-specific augmentation which increases reload speed and reduces recoil, at a cost to the rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Damage1_Recipe",
-  "name": "Heavy Caliber Upgrade",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the damage output of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Damage2_Recipe",
-  "name": "House Heavy Caliber Upgrade",
-  "short": "A schematic for a ranged weapon augmentation.",
-  "long": "A schematic for an experimental augmentation provided by your Great House which increases the damage output of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_DeathDurabilityOff_Recipe",
-  "name": "Protective Coating",
-  "short": "A schematic for a generic augmentation",
-  "long": "A schematic for an augmentation which removes the durability loss incurred when suffering defeat.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (armor)"
- },
- {
-  "id": "T6_Augment_Fireballer1_Recipe",
-  "name": "Pyrocket Supercharger",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Pyrocket-specific augmentation that increases damage output and fire rate, but at the cost of reload time and increased volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Fireballer2_Recipe",
-  "name": "Pyrocket Quickloader",
-  "short": "A schematic for a Pyrocket augmentation",
-  "long": "A schematic for a Pyrocket-specific augmentation that increases ammo capacity, reduces reload times and reduces overall volume, albeit at the cost of reduced accuracy and damage to shields.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Flamethrower1_Recipe",
-  "name": "Flamethrower Amplifier",
-  "short": "A schematic for a Flamethrower augmentation",
-  "long": "A schematic for a flamethrower-specific augmentation that increases damage output and reduces recoil, but increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Flamethrower2_Recipe",
-  "name": "Flamethrower Superheater",
-  "short": "A schematic for a Flamethrower augmentation",
-  "long": "A schematic for a flamethrower-specific augmentation that sprays out flames faster and causes more painful burns, but reduces the effective range.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Flamethrower3_Recipe",
-  "name": "Flamethrower Nozzle Extension",
-  "short": "A schematic for a Flamethrower augmentation",
-  "long": "A schematic for a flamethrower-specific augmentation that increases the effective range and ammo capacity at the cost of increased volume and recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Flamethrower4_Recipe",
-  "name": "Flamethrower Quickloader",
-  "short": "A schematic for a Flamethrower augmentation",
-  "long": "A schematic for a flamethrower-specific augmentation that reduces recoil, reload time, and overall volume at the cost of damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Headshotdamage1_Recipe",
-  "name": "Tactical Enhancer",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the headshot damage of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_HeavyPistol1_Recipe",
-  "name": "Rafiq Snubnose Heavy Kit",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for an augmentation for the Rafiq Snubnose heavy pistol which focuses on improving the stopping power of the gun, but makes it harder to handle.  This increases the damage and headshot damage of the gun at the cost of reducing the fire rate.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_HeavyPistol2_Recipe",
-  "name": "Rafiq Snubnose Disruptive Coating",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for a Rafiq Snubnose-specific augmentation that improves the stopping power and shield disruption effect of the pistol while reducing overall volume, but at the cost of ammo capacity and reload time.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_HeavyPistol3_Recipe",
-  "name": "Rafiq Snubnose Quickdraw Assembly",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for an augmentation for the Rafiq Snubnose which reduces recoil and reload time and improves accuracy but reduces overall stopping power.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_HeavyPistol4_Recipe",
-  "name": "Rafiq Snubnose Expander",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for a Rafiq Snubnose-specific augmentation that increases the ammo capacity of the pistol at the cost of recoil and increased overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_HeavyPistol5_Recipe",
-  "name": "Rafiq Snubnose Sprayer",
-  "short": "A schematic for a Rafiq Snubnose augmentation",
-  "long": "A schematic for an augmentation for the Rafiq Snubnose which increases the weapon's fire rate at the cost of shield damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lasgun1_Recipe",
-  "name": "Lasgun Focuser",
-  "short": "A schematic for a Lasgun augmentation",
-  "long": "A schematic for a Lasgun-specific augmentation which increases the beam's damaging power and reduces overall volume, however the power drain and recoil suffer.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lasgun2_Recipe",
-  "name": "Lasgun Extender",
-  "short": "A schematic for a Lasgun augmentation",
-  "long": "A schematic for a Lasgun-specific augmentation that increases the range and accuracy of the beam and reduces overall volume, but reduces overall damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lasgun3_Recipe",
-  "name": "Lasgun Harmonizer",
-  "short": "A schematic for a Lasgun augmentation",
-  "long": "A schematic for an augmentation for Lasguns which increases the rate of fire of the beam, reduces recoil, and reduces power drain, however the range of the beam and its damage output are reduced, and overall volume is increased.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lasgun4_Recipe",
-  "name": "Lasgun Amplifier",
-  "short": "A schematic for a Lasgun augmentation",
-  "long": "A schematic for a Lasgun-specific augmentation which increases damage output and reduces overall volume, but reduces range and increases recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lmg1_Recipe",
-  "name": "VULCAN GAU-92 Expander",
-  "short": "A schematic for a VULCAN GAU-92 augmentation",
-  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases ammo capacity and improves reload times at the cost of accuracy, damage output, and overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lmg4_Recipe",
-  "name": "VULCAN GAU-92 Focuser",
-  "short": "A schematic for a VULCAN GAU-92 augmentation",
-  "long": "A schematic for an augmentation for the VULCAN GAU-92 which increases range and accuracy and reduces recoil, however rate of fire is reduced.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lmg5_Recipe",
-  "name": "VULCAN GAU-92 Disruptive Coating",
-  "short": "A schematic for a VULCAN GAU-92 augmentation",
-  "long": "A schematic for a VULCAN GAU-92-specific augmentation that increases shield damage output and overall damage output, but reduces accuracy and increases recoil and reload times.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Lmg6_Recipe",
-  "name": "VULCAN GAU-92 Sprayer",
-  "short": "A schematic for a VULCAN GAU-92 augmentation",
-  "long": "A schematic for a VULCAN GAU-92-specific augmentation which increases rate of fire, but reduces effective range and accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Magazinecapacity1_Recipe",
-  "name": "Capacity Expander",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation that increases the ammo capacity of any ranged weapon, but increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_MaulaPistol1_Recipe",
-  "name": "Maula Pistol Sprayer",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for a Maula Pistol-specific augmentation which increases fire rate but reduces headshot damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_MaulaPistol2_Recipe",
-  "name": "Maula Pistol Disruptive Coating",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for a Maula Pistol-specific augmentation that increases damage and shield damage and reduces overall volume, but reduces ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_MaulaPistol3_Recipe",
-  "name": "Maula Pistol Expander",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for a Maula Pistol-specific augmentation that expands ammo capacity and increases fire rate, but reduces accuracy and overall damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_MaulaPistol4_Recipe",
-  "name": "Maula Pistol Barrel Extender",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for an augmentation for Maula Pistols that increases effective range and accuracy and reduces reload times, but reduces overall rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_MaulaPistol5_Recipe",
-  "name": "Maula Pistol Tactical Enhancer",
-  "short": "A schematic for a Maula Pistol augmentation",
-  "long": "A schematic for a Maula Pistol-specific augmentation that reduces recoil and overall volume while also increasing accuracy and headshot damage. However, rate of fire and ammo capacity are reduced.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee1_Recipe",
-  "name": "Blade Sharpener",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for an augmentation which increases the damage output of any melee weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee2_Recipe",
-  "name": "Blade Grip Adjuster",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for an augmentation which reduces the stamina cost to attack of any melee weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee3_Recipe",
-  "name": "Blade Flexi-Coating",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for an augmentation which reduces the stamina cost to block of any melee weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee4_Recipe",
-  "name": "Aggressive Grip Adjuster",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to attack, but increases the stamina cost to block.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee5_Recipe",
-  "name": "Lightweight Adjuster",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to attack and overall volume, but reduces damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee6_Recipe",
-  "name": "Heavy Blade Adjuster",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which increases damage, but increases stamina cost to block.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee7_Recipe",
-  "name": "Defensive Grip Adjuster",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to block, but increases the stamina cost to attack.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee8_Recipe",
-  "name": "Blade Optimizer",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which reduces the stamina cost to block and attack, but reduces damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Melee9_Recipe",
-  "name": "Edge Optimizer",
-  "short": "A schematic for a melee weapon augmentation",
-  "long": "A schematic for a melee weapon augmentation which increases damage, but increases stamina cost to attack.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Range1_Recipe",
-  "name": "Barrel Extender",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the effective range of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Rateoffire1_Recipe",
-  "name": "Quick-release Trigger",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the rate of fire of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Recoil1_Recipe",
-  "name": "Recoil Adjuster",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which reduces the recoil of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_ReloadSpeed1_Recipe",
-  "name": "Quickloader",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which reduces the reload time of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_RocketLauncher1_Recipe",
-  "name": "Missile Launcher Fragmenter",
-  "short": "A schematic for a Missile Launcher augmentation",
-  "long": "A schematic for an augmentation for Missile Launchers which increases area of effect and reduces reload times, but reduces shield damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_RocketLauncher2_Recipe",
-  "name": "Missile Launcher Disruptive Coating",
-  "short": "A schematic for a Missile Launcher augmentation",
-  "long": "A schematic for a Missile Launcher-specific augmentation which increases shield damage, but increases reload times.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_RocketLauncher3_Recipe",
-  "name": "Missile Launcher Quickloader",
-  "short": "A schematic for a Missile Launcher augmentation",
-  "long": "A schematic for a Missile Launcher-specific augmentation which reduces reload times and recoil and increases accuracy, but reduces overall damage.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_RocketLauncher4_Recipe",
-  "name": "Missile Launcher Heavy Payload",
-  "short": "A schematic for a Missile Launcher augmentation",
-  "long": "A schematic for an augmentation for Missile Launchers which increases their damage output, but reduces shield damage and area of effect.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun2_Recipe",
-  "name": "GRDA 44 Tactical Amplifier",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for a GRDA 44-specific augmentation which increases headshot damage, but reduces fire rate.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun4_Recipe",
-  "name": "GRDA 44 Expander",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for an augmentation for the GRDA 44 which increases ammo capacity and effective range, but increases shot spread and reduces damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun5_Recipe",
-  "name": "GRDA 44 Amplifier",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for a GRDA 44-specific augmentation which increases damage output and reduces shot spread, but reduces effective range.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun6_Recipe",
-  "name": "GRDA 44 Optimizer",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for an augmentation for the GRDA 44 which increases damage output, reduces shot spread and overall volume, but at the cost of ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun7_Recipe",
-  "name": "GRDA 44 Sprayer",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for a GRDA 44-specific augmentation which increases rate of fire, but reduces accuracy and increases recoil and shot spread.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Scattergun8_Recipe",
-  "name": "GRDA 44 Micro-Rigidity Coating",
-  "short": "A schematic for a GRDA 44 augmentation",
-  "long": "A schematic for an augmentation for the GRDA 44 which increases effective range and accuracy, and reduces recoil and overall volume, but reduces ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shielddamage1_Recipe",
-  "name": "Disruptive Coating",
-  "short": "A schematic for a ranged weapon augmentation",
-  "long": "A schematic for an augmentation which increases the shield damage of any ranged weapon.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shotgun1_Recipe",
-  "name": "Drillshot FK7 Tactical Adjuster",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for a Drillshot FK7-specific augmentation which increases headshot damage, accuracy, and effective range, but reduces rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shotgun2_Recipe",
-  "name": "Drillshot FK7 Amplifier",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for an augmentation for the Drillshot FK7 which increases damage and reduces overall volume, but reduces ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shotgun3_Recipe",
-  "name": "Drillshot FK7 Optimizer",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for a Drillshot FK7-specific augmentation which increases damage and reduces recoil, but reduces accuracy.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shotgun4_Recipe",
-  "name": "Drillshot FK7 Sprayer",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for an augmentation for the Drillshot FK7 which increases rate of fire and ammo capacity, but reduces damage output and increases recoil and overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Shotgun5_Recipe",
-  "name": "Drillshot FK7 Quickloader",
-  "short": "A schematic for a Drillshot FK7 augmentation",
-  "long": "A schematic for a Drillshot FK7-specific augmentation that reduces reload times, improves headshot damage, and reduces overall volume, but reduces accuracy and ammo capacity and increases recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Smg5_Recipe",
-  "name": "Disruptor M11 Amplifier",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for a Disruptor-specific augmentation which increases damage output, but reduces rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_SpitdartRifle5_Recipe",
-  "name": "JABAL Spitdart Amplifier",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for an augmentation for the JABAL Spitdart Rifle which increases damage, but increases recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_SpitdartRifle6_Recipe",
-  "name": "JABAL Spitdart Disruptive Coating",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases shield damage, but reduces ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_SpitdartRifle7_Recipe",
-  "name": "JABAL Spitdart Expander",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for an augmentation for JABAL Spitdart Rifles which increases ammo capacity and rate of fire, but reduces effective range, accuracy, and damage output and increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_SpitdartRifle8_Recipe",
-  "name": "JABAL Spitdart Toxicity Amplifier",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases poison damage dealt, but reduces shield damage dealt.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Spitdartrifle2_Recipe",
-  "name": "JABAL Spitdart Tactical Enhancer",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for an augmentation for the JABAL Spitdart Rifle which increases headshot damage, but increases recoil.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_Spitdartrifle3_Recipe",
-  "name": "JABAL Spitdart Range Adjuster",
-  "short": "A schematic for a JABAL Spitdart augmentation",
-  "long": "A schematic for a JABAL Spitdart Rifle-specific augmentation which increases accuracy and range, but increases reload times.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_smg1_Recipe",
-  "name": "Disruptor M11 Precision Tuning",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for a Disruptor-specific augmentation which increases ammo capacity and accuracy, and reduces recoil, but reduces damage output.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_smg2_Recipe",
-  "name": "Disruptor M11 Quickloader",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for an augmentation for the Disruptor M11 which reduces reload times and increases rate of fire, but reduces damage output and accuracy, and increases overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_smg3_Recipe",
-  "name": "Disruptor M11 Shield Breaker",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for a Disruptor-specific augmentation which increases shield damage and effective range, but reduces rate of fire.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_smg4_Recipe",
-  "name": "Disruptor M11 Sprayer",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for an augmentation for the Disruptor M11 which increases ammo capacity and rate of fire, but increases reload times and overall volume.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
- },
- {
-  "id": "T6_Augment_smg7_Recipe",
-  "name": "Disruptor M11 Heavy Kit",
-  "short": "A schematic for a Disruptor M11 augmentation",
-  "long": "A schematic for an augmentation for the Disruptor M11 which increases damage and reduces overall volume, but reduces accuracy and ammo capacity.",
-  "kind": "augment",
-  "pool": null,
-  "pools": [
-   "Augment"
-  ],
-  "cat": "Augment (weapon)"
+  "cat": "Melee",
+  "i": "T_UI_IconWpnMeleeUniqueSword_03R_D"
  }
 ]

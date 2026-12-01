@@ -1,0 +1,457 @@
+{
+"AggroRangeReduction": {
+"d": "Reduces the distance that enemies sense you.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_ReduceDistanceNPCSense_D",
+"n": "Enemy Detection Range"
+},
+"ArmoirAugmentSlots": {
+"d": "Allows additional augments to be slotted onto armors.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsArmor_D",
+"n": "Garment Augmentation Limit",
+"tier": "Major"
+},
+"ArmorAugment": {
+"d": "Allows additional augments to be slotted onto armors.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsArmor_D",
+"n": "Garment Augmentation Limit",
+"tier": "Major"
+},
+"AugmentCraftingCostDecrease": {
+"d": "Decreases the crafting cost for augments.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RecipeDecreaseUpgradeItems_D",
+"n": "Augment Fabrication Cost"
+},
+"BetterIceRefiningRate": {
+"d": "Reduces the amount of ice needed to craft Deuterium, as well as increases the water yield from ice.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RecycleJackpot_D",
+"n": "Ice Refining Efficiency"
+},
+"BonusBlood": {
+"d": "Increased blood harvested from corpses.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_AdditionalBloodCorpses_D",
+"n": "Blood Extraction Yield"
+},
+"BonusCorpseLoot": {
+"d": "Enemy corpses grant additional loot.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_ExtraLoot_D",
+"n": "What’s Theirs is Mine",
+"tier": "Major"
+},
+"BonusWater": {
+"d": "Increased water yield when using a dew reaper or scythe.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_AdditionalWaterPlants_D",
+"n": "Water Harvesting Yield"
+},
+"ByProductSalvage": {
+"d": "Adds a chance to gain additional resources from mineral nodes that aren't normally present when mining using analysis mode.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_ByproductSalvage_D",
+"n": "Bonus Yield Chance (Mineral)"
+},
+"ByproductSalvage": {
+"d": "Adds a chance to gain additional resources from mineral nodes that aren't normally present when mining using analysis mode.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_ByproductSalvage_D",
+"n": "Bonus Yield Chance (Mineral)"
+},
+"ClimbingStamina": {
+"d": "Reduced stamina drain when climbing.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_ClimbingStamina_D",
+"n": "Climbing Stamina Cost"
+},
+"ClimbingStaminaBonus": {
+"d": "Reduced stamina drain when climbing.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_ClimbingStamina_D",
+"n": "Climbing Stamina Cost"
+},
+"ColdSurvivalResistance": {
+"d": "Increases cold protection.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_ReduceTimeFrostBuildUp_D",
+"n": "Cold Protection"
+},
+"CompactorRange": {
+"d": "Increases the range for the static compactor.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Gathering_CompactorGatherRange_D",
+"n": "Static Compactor Area"
+},
+"CompactorThreat": {
+"d": "Reduced sandworm threat generation when using the static compactor.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_CompactorThreatGeneration_D",
+"n": "Static Compactor Threat"
+},
+"ConsumableBatchCrafting": {
+"d": "When crafting consumable objects such as healkits, ammo, and spice consumables, there is a chance to produce twice as many.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_ConsumableBatchCraftingBonus_D",
+"n": "Batch Crafting Chance"
+},
+"CraftingJackpot": {
+"d": "Increases the chance for better stats when crafting augments.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_CraftingJackpot_D",
+"n": "Improved Augment Chance"
+},
+"CraftingSpeedIncrease": {
+"d": "Increases the speed of all crafting and refining.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_CraftingRefiningSpeed_D",
+"n": "Refining Speed"
+},
+"CrashedShipBonusLoot": {
+"d": "Increases the amount of loot gained from crashed ships and buried treasures.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_BuriedTreasureBonus_D",
+"n": "Treasure Hunter"
+},
+"CrashedShipBonusLoot10": {
+"d": "Increases the amount of loot gained from crashed ships and buried treasures.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_BuriedTreasureBonus_D",
+"n": "Treasure Hunter"
+},
+"ExplosiveBarrels": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_MoreDamageExplosiveBarrels_D",
+"n": "Explosive Barrel Damage"
+},
+"ExtraLootOnCorpses": {
+"d": "Enemy corpses grant additional loot.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_ExtraLoot_D",
+"n": "What’s Theirs is Mine",
+"tier": "Major"
+},
+"FragmentUpgrade": {
+"d": "Unlocks a recipe in the Advanced Survival Fabricator which combines lower quality Schematic Patterns to create higher quality patterns.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_UpgradingFragmentsAbility_D",
+"n": "Fragment Upgrading",
+"tier": "Major"
+},
+"GhostData": {
+"d": "Chance to gain twice as many permits when learning a schematic.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_GhostDataAbility_D",
+"n": "Schematic Doubling Chance",
+"tier": "Major"
+},
+"Hat": {
+"d": "Headgear for those expert in the nefarious enterprise of undoing. Such devious souls can see a seemingly impenetrable wall, and know which single brick to remove in order to cause the whole thing to come tumbling down.\n\nUsed to customize helmets.",
+"i": "T_UI_IconSpecialization_Reward_Sabotage_MaleHelmet01_D",
+"n": "Saboteur’s Helm Variant"
+},
+"HeadshotDamage": {
+"d": "Increases damage dealt to enemies when shooting them in the head.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_Headshotdmg_D",
+"n": "Head Hunter"
+},
+"HouseCreditsBonus": {
+"d": "Gain additional House Scrip when completing Landsraad Missions.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_MoreHouseCredits_D",
+"n": "House Scrip Bonus"
+},
+"IncreasedIceMiningYield": {
+"d": "Increases ice mining yield when using a buggy fitted with an Ice Cutteray.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_IncreasedIceMiningYields_D",
+"n": "Ice Mining Yield"
+},
+"IncreasedTrapTimer": {
+"d": "Traps triggered by you take more time to detonate.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_TrapsTriggerDetonate_D",
+"n": "Trap Trigger Delay"
+},
+"LandsraadBribeCost": {
+"d": "The cost of bribing Landsraad envoys is reduced.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_BribingLandsraad_D",
+"n": "Landsraad Bribe Cost"
+},
+"LandsraadContribution": {
+"d": "When completing a Landsraad task, you contribute more points on behalf of your faction toward gaining the support of that House.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_ContributionLandsraad_D",
+"n": "Landsraad Contribution"
+},
+"LootPoolAlterations": {
+"d": "Grants a chance to find increased amounts of resources in loot containers.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_LootPoolAlterations_D",
+"n": "Hidden Caches",
+"tier": "Major"
+},
+"MaxDurabilityLossReduction": {
+"d": "Reduces the maximum durability cost of each repair on all types of items.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RepairMaxDurability_D",
+"n": "Max Durability Loss"
+},
+"MaxHealth": {
+"d": "Increased maximum health.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_CombaMaxHealth_D",
+"n": "Max Health Increase"
+},
+"MaxStamina": {
+"d": "Increased maximum stamina.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_CombaMaxStamina_D",
+"n": "Max Stamina Increase"
+},
+"MeleeAugment": {
+"d": "Allows additional augments to be slotted onto melee weapons.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsMelee_D",
+"n": "Melee Augmentation Limit",
+"tier": "Major"
+},
+"MeleeWeaponAugmentSlots": {
+"d": "Allows additional augments to be slotted onto melee weapons.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsMelee_D",
+"n": "Melee Augmentation Limit",
+"tier": "Major"
+},
+"NewCorpseType": {
+"d": "Corpses occupy less inventory volume.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Gathering_JellyfingCorpse_D",
+"n": "Corpse Volume",
+"tier": "Major"
+},
+"NoDurabilityLossOnAugmenting": {
+"d": "Removes the durability loss from applying augments to items.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RemoveDurabilityLoss_D",
+"n": "Augment Durability Loss"
+},
+"NoDurabilityOnAugmenting": {
+"d": "Removes the durability loss from applying augments to items.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RemoveDurabilityLoss_D",
+"n": "Augment Durability Loss"
+},
+"OverlandMapTravelSpeed": {
+"d": "Reduces vehicle deterioration when traveling by vehicle.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_ReduceActiveWearOnModules_D",
+"n": "Vehicle Travel Deterioration"
+},
+"PickupYield": {
+"d": "Increased amount collected when picking up items like scrap, stone, and ore.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Gathering_AdditionalYieldsPickups_D",
+"n": "Pickup Yield"
+},
+"PlayerInventorySlots": {
+"d": "Increases inventory size by 1 row.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_PlayerInventorySlots_D",
+"n": "Pack Mule",
+"tier": "Major"
+},
+"PrescienceDuration": {
+"d": "Extends the duration of prescience mode.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_CombaPrescienceModeLastsLonger_D",
+"n": "Prescience Duration"
+},
+"RangedAugment": {
+"d": "Allows additional augments to be slotted onto ranged weapons.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsRanged_D",
+"n": "Ranged Augmentation Limit",
+"tier": "Major"
+},
+"RangedWeaponAugmentSlots": {
+"d": "Allows additional augments to be slotted onto ranged weapons.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsRanged_D",
+"n": "Ranged Augmentation Limit",
+"tier": "Major"
+},
+"RecognitionReduction": {
+"d": "Reduces speed at which enemies recognize you as a threat.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_ReduceRecognitionSpeed_D",
+"n": "Enemy Recognition Speed"
+},
+"RecognitionSpeedReduction": {
+"d": "Reduces speed at which enemies recognize you as a threat.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_ReduceRecognitionSpeed_D",
+"n": "Enemy Recognition Speed"
+},
+"RecyclingJackpot": {
+"d": "When recycling, you may obtain rare additional items.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_RecycleJackpot_D",
+"n": "Recycle Jackpot Chance"
+},
+"RecyclingYield": {
+"d": "Recycling yields more resources.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_RecycleYield_D",
+"n": "Recycling Yield"
+},
+"ReducedScannedTime": {
+"d": "Reduces the scanning duration when you are scanned.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_ReduceTimeScanned_D",
+"n": "Scanned Duration Reduction"
+},
+"RefiningYield": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_SpiceRefiningYields_D",
+"n": "Bonus Yield Chance (Spice Refining)"
+},
+"RefiningYield_1": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_SpiceRefiningYields_D",
+"n": "Bonus Yield Chance (Spice Refining)"
+},
+"RefiningYield_2": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_ChemicalRefiningYields_D",
+"n": "Bonus Yield Chance (Chemical Refining)"
+},
+"RefiningYield_3": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_SpiceRefiningYields_D",
+"n": "Bonus Yield Chance (Spice Refining)"
+},
+"RefiningYield_4": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_RefiningYields_D",
+"n": "Bonus Yield Chance (Ore Refining)"
+},
+"RefiningYield_5": {
+"i": "T_UI_IconSpecialization_KeystoneMinor_Crafting_SpiceRefiningYields_D",
+"n": "Bonus Yield Chance (Spice Refining)"
+},
+"SandCrawlerEfficiency": {
+"d": "Increases the efficiency with which a Sandcrawler harvests spice from the ground.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_SandcrawlerReliability_D",
+"n": "Sandcrawler Harvest Efficiency"
+},
+"ScanningRange": {
+"d": "Increased range with scanners.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_ScanningRange_D",
+"n": "Scanning Range"
+},
+"ScanningRangeResistance": {
+"d": "Reduces range at which you can be scanned.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_ReduceRangeScanned_D",
+"n": "Scanned Range Requirement"
+},
+"ScanningResistance": {
+"d": "Reduces range at which you can be scanned.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Sabotage_ReduceRangeScanned_D",
+"n": "Scanned Range Requirement"
+},
+"SchematicsOnRecycling": {
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_SchematicsWhenRecycle_D",
+"n": "Schematic Recovery Chance",
+"tier": "Major"
+},
+"ScrapObjectsYield": {
+"d": "Scrap-yielding resource nodes have a chance to yield additional bonus components when mined using analysis mode.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Gathering_BonusYieldScrap_D",
+"n": "Effective Salvaging"
+},
+"SkillPoint": {
+"d": "Gain an additional skill point.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_CombaSkillPoints1_D",
+"n": "Skill Points"
+},
+"SlowResistance": {
+"d": "Reduces slowdown effects.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_CombaSlowDamageResistance_D",
+"n": "Slow Resistance"
+},
+"SubFiefLimit": {
+"d": "Increases the maximum number of Sub-fiefs you can own total, however this does not increase the per-location limits.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_IncreasedSubfiefLimit_D",
+"n": "Sub-fief Limit"
+},
+"SubfiefLimit": {
+"d": "Increases the maximum number of Sub-fiefs you can own total, however this does not increase the per-location limits.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_IncreasedSubfiefLimit_D",
+"n": "Sub-fief Limit"
+},
+"SurveyTime": {
+"d": "Time required to successfully survey with the survey probe is reduced.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_SurveyingTimeDecrease_D",
+"n": "Survey Time",
+"tier": "Major"
+},
+"SurveyTimeDecrease": {
+"d": "Time required to successfully survey with the survey probe is reduced.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_SurveyingTimeDecrease_D",
+"n": "Survey Time",
+"tier": "Major"
+},
+"SuspensorDrain": {
+"d": "Reduced power drain from suspensor belts.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_SuspensorPowerDrain_D",
+"n": "Suspensor Powerdrain Reduction"
+},
+"SuspensorDrainReduction": {
+"d": "Reduced power drain from suspensor belts.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_SuspensorPowerDrain_D",
+"n": "Suspensor Powerdrain Reduction"
+},
+"ToolPowerCostReduction": {
+"d": "Reduced power consumption from using tools.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Gathering_ToolUsageCostsPower_D",
+"n": "Tool Power Drain"
+},
+"UtilityAugment": {
+"d": "Allows additional augments to be slotted onto utilities (shields and powerpacks).",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsShieldsPowerpacks_D",
+"n": "Advanced Utility Tinkering",
+"tier": "Major"
+},
+"UtilityAugmentSlots": {
+"d": "Allows additional augments to be slotted onto utilities (shields and powerpacks).",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsShieldsPowerpacks_D",
+"n": "Advanced Utility Tinkering",
+"tier": "Major"
+},
+"VehicleAugment": {
+"d": "Allows additional augments to be slotted onto vehicle PSUs.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsVehicles_D",
+"n": "Vehicle PSU Augmentation Limit",
+"tier": "Major"
+},
+"VehicleAugmentSlots": {
+"d": "Allows additional augments to be slotted onto vehicle PSUs.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Crafting_AugmentSlotsVehicles_D",
+"n": "Vehicle PSU Augmentation Limit",
+"tier": "Major"
+},
+"VehicleBoostHeatReduction": {
+"d": "Reduced heat buildup when using vehicle boosts.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_VehicleBoostHeatReduction_D",
+"n": "Boost Heat Generation"
+},
+"VehicleDamageResistance": {
+"d": "Your piloting skill enables you to reduce the damage taken when piloting a vehicle.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_VehicleDamageResistance_D",
+"n": "Vehicle Damage Resistance"
+},
+"VehicleFuelEfficiency": {
+"d": "Reduced fuel consumption when piloting vehicles.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_VehicleFuelEfficiency_D",
+"n": "Vehicle Fuel Efficiency",
+"tier": "Major"
+},
+"VehicleHeatDiddipation": {
+"d": "Vehicles dissipate heat more rapidly.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_FasterVehicleHeat_D",
+"n": "Heat Dissipation Rate"
+},
+"VehicleHeatDissipation": {
+"d": "Vehicles dissipate heat more rapidly.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_FasterVehicleHeat_D",
+"n": "Heat Dissipation Rate"
+},
+"VehicleRecoveryCostReduction": {
+"d": "Reduces the cost of Vehicle Recovery.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_ReduceCostVehicleRecovery_D",
+"n": "Vehicle Recovery Cost"
+},
+"VehicleSandStormDamageReduction": {
+"d": "Reduced vehicle damage taken from sandstorms.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_SandstormDamageReduction_D",
+"n": "Vehicle Sandstorm Damage"
+},
+"VehicleSandstormDamageReduction": {
+"d": "Reduced vehicle damage taken from sandstorms.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_SandstormDamageReduction_D",
+"n": "Vehicle Sandstorm Damage"
+},
+"VehicleSpeedBonus": {
+"d": "Increased maximum travel speed when piloting vehicles.",
+"i": "T_UI_IconSpecialization_KeystoneMinor_Exploration_VehicleSpeedBonus_D",
+"n": "Vehicle Speed",
+"tier": "Major"
+},
+"VehicleTravelDeterioration": {
+"d": "Reduces vehicle deterioration when traveling by vehicle.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Exploration_ReduceActiveWearOnModules_D",
+"n": "Vehicle Travel Deterioration"
+},
+"VendorSellPrice": {
+"d": "The price for wares sold to vendors is increased.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Sabotage_IncreasedVendorSellPrice_D",
+"n": "Vendor Sell Price"
+},
+"YieldJackpot": {
+"d": "Adds a chance to gain additional resources when mining a resource node.",
+"i": "T_UI_IconSpecialization_KeystoneMajor_Gathering_YieldJackpot_D",
+"n": "Jackpot Yield Chance",
+"tier": "Major"
+}
+}
