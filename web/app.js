@@ -176,6 +176,11 @@ async function renderOverview(v) {
   const ownPanel = h('div', { class: 'panel' }, h('h3', { class: 'ph' }, 'Premium items you own'),
     own ? h('p', { class: 'note', style: 'margin:0 0 12px' }, `Recorded ${own.taken}: ${fmt(own.skins)} premium skins and swatches; building sets: ${own.building === 'all' ? 'all owned' : fmt(own.building) + ' premium sets'}. Premium (MTX) items are tagged owned / not owned in the Skins and Building tabs.`)
         : h('p', { class: 'note', style: 'margin:0 0 12px' }, 'The MTX prefix covers purchases, gifts, DLC and event rewards, so ownership is read from your save: the game removes premium skins your account does not own when it loads a save. Record what your save holds now to tag items as owned.'),
+    h('label', { class: 'f', style: 'margin:0 0 12px' }, 'Shop items in the editor', (() => {
+      const sel = h('select', {}, [['all', 'Hide all shop items (even ones I own)'], ['unowned', 'Hide the ones I do not own'], ['off', 'Show everything']].map(([k, l]) => h('option', { value: k, selected: sum.hide_mode === k }, l)));
+      sel.addEventListener('change', guard(async () => { await api('/api/shopmode', { mode: sel.value }); S.cust = S.building = S.inv = null; await refreshState(); render(); toast('Saved. Shop items stay in your save either way.'); }));
+      return sel;
+    })()),
     h('button', { class: 'btn', onclick: guard(async () => {
       const all = h('input', { type: 'checkbox' });
       if (!await ask('Record the premium items you own?', [h('p', {}, 'Uses the save as it was when you opened it (not your staged edits). Best done on a save the game has loaded since your last edits.'),
@@ -440,7 +445,7 @@ async function renderBuilding(v) {
   const have = new Set(P.sets), q = F.q.trim().toLowerCase();
   const bOwn = S.building.ownership || {}, isPrem = id => /^(MTX_|MKT_|TMobile)/i.test(id), bOwned = id => bOwn.building === 'all' || (bOwn.building || []).includes(id);
   const bHidden = new Set(S.building.hidden || []);
-  const all = Object.entries(cat.sets).filter(([id]) => F.showHidden || !bHidden.has(id) || have.has(id)).map(([id, s]) => ({ id, ...s, group: bGroup(id) }));
+  const all = Object.entries(cat.sets).filter(([id]) => F.showHidden || !bHidden.has(id) || (S.building.hide_mode !== 'all' && have.has(id))).map(([id, s]) => ({ id, ...s, group: bGroup(id) }));
   const shown = all.filter(s => (!F.onlyNew || s.new) && (F.show === 'all' || (F.show === 'have') === have.has(s.id)) && (F.group === 'all' || s.group === F.group)
     && (!q || s.name.toLowerCase().includes(q) || s.id.toLowerCase().includes(q) || s.pieces.some(p => (cat.pieces[p] || p).toLowerCase().includes(q))));
   const unknown = P.sets.filter(x => !cat.sets[x]);
@@ -461,7 +466,7 @@ async function renderBuilding(v) {
       h('button', { title: 'Remove', onclick: () => { P.pieces = P.pieces.filter(y => y !== x); renderBuilding(v); } }, '×')))));
   v.replaceChildren(
     h('div', { class: 'stickybar' }, h('div', { class: 'row' },
-      h('span', {}, dirty ? 'Building changes pending' : `${P.sets.length} of ${all.length} building sets learned`), h('span', { style: 'margin-left:auto' }),
+      h('span', {}, dirty ? 'Building changes pending' : `${all.filter(s => have.has(s.id)).length} of ${all.length} building sets learned`), h('span', { style: 'margin-left:auto' }),
       h('button', { class: 'btn', disabled: !dirty, onclick: () => { S.building = null; renderBuilding(v); } }, 'Revert'),
       h('button', { class: 'btn primary', disabled: !dirty, onclick: guard(async () => { await api('/api/building', P); S.building = null; await refreshState(); render(); toast('Staged. Use “Write to game” to save.'); }) }, 'Apply')),
       h('div', { class: 'row', style: 'margin-top:12px' }, search,
@@ -471,7 +476,7 @@ async function renderBuilding(v) {
         chip('All', F.show === 'all', () => { F.show = 'all'; renderBuilding(v); }), chip('Learned', F.show === 'have', () => { F.show = 'have'; renderBuilding(v); }),
         chip('Not learned', F.show === 'no', () => { F.show = 'no'; renderBuilding(v); }),
         chip(`New (${all.filter(s => s.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderBuilding(v); }),
-        ...(bHidden.size ? [chip(`Show premium I do not own (${bHidden.size})`, !!F.showHidden, () => { F.showHidden = !F.showHidden; renderBuilding(v); })] : []), h('span', { style: 'width:14px' }),
+        ...(bHidden.size ? [chip(`Show hidden shop items (${bHidden.size})`, !!F.showHidden, () => { F.showHidden = !F.showHidden; renderBuilding(v); })] : []), h('span', { style: 'width:14px' }),
         chip('Any type', F.group === 'all', () => { F.group = 'all'; renderBuilding(v); }),
         ...B_GROUPS.map(g => chip(g, F.group === g, () => { F.group = g; renderBuilding(v); })))),
     aboutBox('Catalogue read from the game files: every building set (“patent”) with its pieces. Learning a set unlocks all its pieces in-game. Store & event bundles are cosmetic items normally sold or given as rewards.'),
@@ -491,7 +496,8 @@ async function renderCustom(v) {
   if (!S.cust) { S.cust = await api('/api/customization'); S.cPending = new Set(S.cust.owned); }
   const catAll = S.cust.catalog, P = S.cPending, F = S.cFilter = S.cFilter || { q: '', kind: 'all', domain: 'armor', show: 'all' };
   const hiddenSet = new Set(S.cust.hidden || []);                  // premium / shop skins this account does not own (see Overview > Premium items you own)
-  const cat = F.showHidden ? catAll : catAll.filter(e => !hiddenSet.has(e.id) || P.has(e.id));
+  const hideAll = S.cust.hide_mode === 'all';                       // 'all': shop items are hidden even when owned (they stay in the save)
+  const cat = F.showHidden ? catAll : catAll.filter(e => !hiddenSet.has(e.id) || (!hideAll && P.has(e.id)));
   const orig = new Set(S.cust.owned), q = F.q.trim().toLowerCase();
   const dirty = P.size !== orig.size || [...P].some(x => !orig.has(x));
   const known = new Set(catAll.map(e => e.id)), unknown = [...P].filter(x => !known.has(x));
@@ -537,7 +543,7 @@ async function renderCustom(v) {
         h('span', { style: 'width:14px' }),
         chip('All', F.show === 'all', () => { F.show = 'all'; renderCustom(v); }), chip('Unlocked', F.show === 'have', () => { F.show = 'have'; renderCustom(v); }), chip('Locked', F.show === 'no', () => { F.show = 'no'; renderCustom(v); }), h('span', { style: 'width:14px' }),
         chip(`New (${cat.filter(e => e.new).length})`, !!F.onlyNew, () => { F.onlyNew = !F.onlyNew; renderCustom(v); }),
-        ...(hiddenSet.size ? [chip(`Show premium I do not own (${hiddenSet.size})`, !!F.showHidden, () => { F.showHidden = !F.showHidden; renderCustom(v); })] : []))),
+        ...(hiddenSet.size ? [chip(`Show hidden shop items (${hiddenSet.size})`, !!F.showHidden, () => { F.showHidden = !F.showHidden; renderCustom(v); })] : []))),
     aboutBox('Catalogue read from the game files: every skin (mesh / material variant) and swatch (dye pack) for armor, stillsuits, weapons, vehicles and placeables. Unlocking adds the entry to your customisation library. Store (MTX) skins are re-checked by the game against your account and are removed again when you do not own them: for those use “Get unlock item”, which puts the game’s own unlock consumable in your backpack. Store & event items are normally sold or given as rewards.'),
     ...(unknown.length ? [h('div', { class: 'note', style: 'margin-top:10px' }, `Kept as-is (not in the catalogue): ${unknown.join(', ')}`)] : []),
     h('h2', { class: 'sect' }, `Skins & swatches (${shown.length})`),
@@ -634,7 +640,7 @@ async function renderInventory(v) {
       h('div', { class: 'row' }, h('h3', { class: 'ph', style: 'margin:0' }, 'Add to backpack'), h('span', { style: 'margin-left:auto' }), h('button', { class: 'btn sm', onclick: () => { F.mode = 'view'; again(); } }, 'Close')),
       h('div', { class: 'note', style: 'margin:8px 0 12px' }, F.slot != null ? `Target: slot ${F.slot + 1}` : 'Target: first free slot', free != null ? ` · ${free} of ${backpack.max_items} slots free` : ''),
       search, h('div', { style: 'height:10px' }), sel, h('div', { class: 'row', style: 'margin-top:10px;gap:18px' }, tog(`New only (${Object.entries(cat).filter(([id, e]) => e.new && !e.ph && e.c !== 'contract' && !invHidden.has(id)).length})`, 'onlyNew'),
-        ...(invHidden.size ? [tog(`Show premium I do not own (${invHidden.size})`, 'showPrem')] : []), tog('Show entries without a game name', 'ph')),
+        ...(invHidden.size ? [tog(`Show hidden shop items (${invHidden.size})`, 'showPrem')] : []), tog('Show entries without a game name', 'ph')),
       h('div', { class: 'pick' }, pool.length ? pool.slice(0, 80).map(([id, e]) => h('button', { class: 'pickrow' + (id === chosen ? ' sel' : ''), onclick: () => { F.sel = id; again(); } },
         h('span', { class: 'pn' }, iconOr(e.i, iGlyph(e.c), 'rowpic'), h('span', {}, e.n, e.new ? newTag() : null)), h('span', { class: 'meta' }, (e.g ? e.g.split('.').pop() + ' ' : '') + (e.t ? 'T' + e.t : '') + (e.m > 1 ? ` ×${fmt(e.m)}` : '')))) : [h('div', { class: 'muted', style: 'padding:14px' }, 'No items match.')]),
       pool.length > 80 ? h('div', { class: 'note' }, `First 80 of ${fmt(pool.length)} matches — refine the search.`) : null,

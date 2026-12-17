@@ -101,7 +101,10 @@ which file is open, a warning if the game is running, and the **Discard changes 
 * **Premium items you own:** the game's `MTX_` prefix covers purchases, gifts, DLC and event rewards, so the id alone does not say what
   you own. **Record what I own** reads your save (the game drops premium skins your account does not own when it loads a save) and
   remembers the premium skins it holds; you can also say you own every building set. The result is stored in `local/owned.json`, which
-  is never committed. Once recorded, premium / shop items your account does **not** own are **hidden** everywhere (Skins, Building, the Inventory *Add* list,
+  is never committed. The **Shop items in the editor** setting on that panel chooses what happens to shop (store) items: **Hide all shop items** (even ones you
+  own; they stay in your save untouched), **Hide the ones I do not own**, or **Show everything**. Community / platform promotions,
+  streamer rewards, event gifts and DLC (B1C2 to B1C6) are never treated as shop items. With *Hide the ones I do not own* (needs the recording):
+  premium / shop items your account does **not** own are **hidden** everywhere (Skins, Building, the Inventory *Add* list,
   the counts and the NEW shortcuts); a **Show premium I do not own (n)** switch brings them back. Premium items you own are tagged
   **Premium · owned**. DLC (B1C2 to B1C6) and event items are never hidden. Without a recording nothing is hidden and premium items just say
   **Premium**. This is a per-account view driven by `local/owned.json`; the shared catalogue in `data/` stays complete.

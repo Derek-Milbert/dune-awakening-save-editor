@@ -53,6 +53,7 @@ def summary(conn):
         'backpack': [len([i for i in bp['items'] if i['slot'] < (bp['max_items'] or 10 ** 9)]), bp['max_items']] if bp else [0, 0],
         'items': len(snap['items']),
         'meta': meta,
+        'hide_mode': ownership.mode(),
         'ownership': ({'skins': len(o.get('skins', [])), 'building': o['building'] if o.get('building') == 'all' else len(o.get('building', [])), 'taken': o.get('taken')} if (o := ownership.load()) else None),
     }
 

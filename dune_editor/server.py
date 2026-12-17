@@ -53,15 +53,15 @@ def route_get(path, q):
         s = _need_save()
         return {'catalog': load_json('recipes.json'), 'known': editors.get_recipes(s.conn)}
     if path == '/api/building':
-        return {**editors.get_building(_need_save().conn), 'catalog': load_json('building.json'), 'ownership': ownership.load(), 'hidden': ownership.hidden()['building']}
+        return {**editors.get_building(_need_save().conn), 'catalog': load_json('building.json'), 'ownership': ownership.load(), 'hidden': ownership.hidden()['building'], 'hide_mode': ownership.mode()}
     if path == '/api/cleanup':
         return ownership.cleanup_preview(_need_save().conn)
     if path == '/api/customization':
         conn = _need_save().conn
         bp = next((g['id'] for g in editors.get_inventory(conn) if g['can_add']), None)
-        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(conn), 'unlock': editors.unlock_items(), 'backpack': bp, 'ownership': ownership.load(), 'hidden': ownership.hidden()['skins']}
+        return {'catalog': load_json('customization.json'), 'owned': editors.get_customization(conn), 'unlock': editors.unlock_items(), 'backpack': bp, 'ownership': ownership.load(), 'hidden': ownership.hidden()['skins'], 'hide_mode': ownership.mode()}
     if path == '/api/inventory':
-        return {'catalog': editors.load_json('items.json'), 'inventories': editors.get_inventory(_need_save().conn), 'hidden': ownership.hidden()['items']}
+        return {'catalog': editors.load_json('items.json'), 'inventories': editors.get_inventory(_need_save().conn), 'hidden': ownership.hidden()['items'], 'hide_mode': ownership.mode()}
     if path == '/api/summary':
         return changes.summary(_need_save().conn)
     if path == '/api/changes':
@@ -116,6 +116,9 @@ def route_post(path, body):
         res = ownership.apply_cleanup(c)
         s.dirty = True
         return res
+    elif path == '/api/shopmode':
+        ownership.set_mode(body.get('mode', ''))
+        return {'mode': ownership.mode()}
     elif path == '/api/ownership':
         orig = s.original()                       # the save as the game left it, not the staged edits
         try:

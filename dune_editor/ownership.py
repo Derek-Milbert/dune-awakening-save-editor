@@ -43,25 +43,46 @@ def snapshot(conn, all_building: bool = False) -> dict:
 
 
 # ---------------------------------------------------------------- premium items the account does not own
-EXEMPT = re.compile(r'B1C\d|Halloween|Event', re.I)          # DLC chapters and event gifts are not "shop" content
+# DLC chapters, event gifts, community / platform promotions and streamer rewards are not "shop" content
+EXEMPT = re.compile(r'B1C\d|Halloween|Event|Community|Xbox|_PS_|_PS$|TMobile|Twitch|Reward|Console', re.I)
+SETTINGS = ROOT / 'local' / 'settings.json'
+MODES = ('all', 'unowned', 'off')
 
 
 def _shop(ident: str, name: str = '') -> bool:
     return is_premium(ident) and not EXEMPT.search(ident + ' ' + name)
 
 
+def mode() -> str:
+    """What the editor does with shop items: 'all' hides every shop item (even ones you own: they stay in the save untouched),
+    'unowned' hides the ones the recorded ownership says the account lacks, 'off' hides nothing."""
+    try:
+        m = json.loads(SETTINGS.read_text(encoding='utf-8')).get('hide_shop')
+    except (OSError, ValueError):
+        m = None
+    return m if m in MODES else ('unowned' if load() else 'off')
+
+
+def set_mode(m: str) -> str:
+    if m not in MODES:
+        raise EditError('unknown mode')
+    SETTINGS.parent.mkdir(exist_ok=True)
+    SETTINGS.write_text(json.dumps({'hide_shop': m}, indent=1), encoding='utf-8')
+    return m
+
+
 def hidden() -> dict:
-    """Premium / shop entries this account does not own, which the editor hides (needs a recorded snapshot, see snapshot()).
-    skins: skin / swatch ids; building: set ids (only when ownership of sets was recorded as a list); items: premium item
-    templates whose skin the account does not own (building patents follow their set). Nothing is hidden without a snapshot."""
-    own = load()
-    if not own:
+    """Shop entries the editor hides (see mode()). skins: skin / swatch ids; building: set ids; items: premium item templates
+    (unlock items follow their skin, building patents follow their set). 'all' needs no recorded ownership; 'unowned' does."""
+    md, own = mode(), load()
+    if md == 'off' or (md == 'unowned' and not own):
         return {'skins': [], 'building': [], 'items': []}
-    owned = set(own.get('skins', []))
-    skins = [e['id'] for e in load_json('customization.json') if _shop(e['id'], e['name']) and e['id'] not in owned]
+    allm = md == 'all'
+    owned = set(own.get('skins', [])) if own else set()
+    skins = [e['id'] for e in load_json('customization.json') if _shop(e['id'], e['name']) and (allm or e['id'] not in owned)]
     bld = []
-    if own.get('building') != 'all':
-        have = set(own.get('building', []))
+    if allm or own.get('building') != 'all':
+        have = set(own.get('building', [])) if own and not allm else set()
         bld = [k for k, v in load_json('building.json')['sets'].items() if _shop(k, v['name']) and k not in have]
     hs, hb = set(skins), set(bld)
     unlock = editors.unlock_items()
@@ -76,6 +97,8 @@ def hidden() -> dict:
             if k in hb:
                 items.append(k)
         elif k in by_item and all(s in hs for s in by_item[k]):
+            items.append(k)
+        elif allm and v['c'] in ('cosmetic', 'armor'):          # shop cosmetics without a mapped skin are shop items too
             items.append(k)
     return {'skins': skins, 'building': bld, 'items': items}
 
