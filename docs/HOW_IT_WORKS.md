@@ -190,7 +190,8 @@ catalogues after a game patch. The text and pictures in these files belong to th
   Cleanup panel uses that list to find leftovers in a save (`dune_editor/ownership.py`).
 * The `MTX_` prefix is not proof of purchase. `tools/mark_owned.py` (or the Overview's *Record what I own*) records the premium skins a
   save holds, because the game removes premium skins the account does not own when it loads a save. The record lives in `local/owned.json`
-  (git-ignored: it describes one account).
+  (git-ignored: it describes one account). `ownership.hidden()` turns it into the list of premium skins, sets and unlock items the account does not own;
+  the API sends it with each catalogue and the UI hides those entries unless asked, so the shared catalogue is never tailored to one person.
 
 ### Re-indexing after a game update
 

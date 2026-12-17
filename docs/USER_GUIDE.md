@@ -101,8 +101,10 @@ which file is open, a warning if the game is running, and the **Discard changes 
 * **Premium items you own:** the game's `MTX_` prefix covers purchases, gifts, DLC and event rewards, so the id alone does not say what
   you own. **Record what I own** reads your save (the game drops premium skins your account does not own when it loads a save) and
   remembers the premium skins it holds; you can also say you own every building set. The result is stored in `local/owned.json`, which
-  is never committed. Premium skins and sets are then tagged **Premium · owned** (green) or **Premium · not owned** (red), and the
-  Skins tab gets a **Hide premium I do not own** filter. Without a recording they just say **Premium**.
+  is never committed. Once recorded, premium / shop items your account does **not** own are **hidden** everywhere (Skins, Building, the Inventory *Add* list,
+  the counts and the NEW shortcuts); a **Show premium I do not own (n)** switch brings them back. Premium items you own are tagged
+  **Premium · owned**. DLC (B1C2 to B1C6) and event items are never hidden. Without a recording nothing is hidden and premium items just say
+  **Premium**. This is a per-account view driven by `local/owned.json`; the shared catalogue in `data/` stays complete.
 * **Cleanup:** the editor's catalogues leave out unfinished / test entries (names such as `XX_`, `PH_`, `NOTUSED`); the full list is in
   `data/removed_wip.json`. If your save still holds some of them, this panel lists them and **Remove from my save** stages their removal
   (building sets, skins, inventory items). Entries a save already holds are never filtered out of the catalogue, because the game

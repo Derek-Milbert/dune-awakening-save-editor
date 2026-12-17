@@ -42,6 +42,44 @@ def snapshot(conn, all_building: bool = False) -> dict:
     return data
 
 
+# ---------------------------------------------------------------- premium items the account does not own
+EXEMPT = re.compile(r'B1C\d|Halloween|Event', re.I)          # DLC chapters and event gifts are not "shop" content
+
+
+def _shop(ident: str, name: str = '') -> bool:
+    return is_premium(ident) and not EXEMPT.search(ident + ' ' + name)
+
+
+def hidden() -> dict:
+    """Premium / shop entries this account does not own, which the editor hides (needs a recorded snapshot, see snapshot()).
+    skins: skin / swatch ids; building: set ids (only when ownership of sets was recorded as a list); items: premium item
+    templates whose skin the account does not own (building patents follow their set). Nothing is hidden without a snapshot."""
+    own = load()
+    if not own:
+        return {'skins': [], 'building': [], 'items': []}
+    owned = set(own.get('skins', []))
+    skins = [e['id'] for e in load_json('customization.json') if _shop(e['id'], e['name']) and e['id'] not in owned]
+    bld = []
+    if own.get('building') != 'all':
+        have = set(own.get('building', []))
+        bld = [k for k, v in load_json('building.json')['sets'].items() if _shop(k, v['name']) and k not in have]
+    hs, hb = set(skins), set(bld)
+    unlock = editors.unlock_items()
+    by_item: dict = {}
+    for skin, item in unlock.items():
+        by_item.setdefault(item, []).append(skin)
+    items = []
+    for k, v in load_json('items.json').items():
+        if not _shop(k, v['n']):
+            continue
+        if v['c'] == 'building':
+            if k in hb:
+                items.append(k)
+        elif k in by_item and all(s in hs for s in by_item[k]):
+            items.append(k)
+    return {'skins': skins, 'building': bld, 'items': items}
+
+
 # ---------------------------------------------------------------- cleanup of unfinished entries
 def _removed() -> dict:
     try:

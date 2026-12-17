@@ -36,15 +36,23 @@ def summary(conn):
     cat = {'sets': load_json('building.json')['sets'], 'skins': {e['id'] for e in load_json('customization.json')},
            'recipes': {e['id'] for e in load_json('recipes.json')}, 'nodes': {n['tag'] for n in load_json('skills.json')['nodes']}}
     bp = next((g for g in editors.get_inventory(conn) if g['type'] == 0), None)
+    hid = ownership.hidden()                                   # premium entries this account does not own are not counted
+    hs, hb = set(hid['skins']), set(hid['building'])
+    meta = load_json('meta.json')
+    new = dict(meta.get('new', {}))
+    new['skins'] = sum(1 for e in load_json('customization.json') if e.get('new') and e['id'] not in hs)
+    new['building'] = sum(1 for k, s in cat['sets'].items() if s.get('new') and k not in hb)
+    new['items'] = sum(1 for k, v in load_json('items.json').items() if v.get('new') and k not in set(hid['items']))
+    meta['new'] = new
     return {
-        'building': [len(snap['sets'] & set(cat['sets'])), len(cat['sets'])],
-        'skins': [len(snap['skins'] & cat['skins']), len(cat['skins'])],
+        'building': [len(snap['sets'] & (set(cat['sets']) - hb)), len(set(cat['sets']) - hb)],
+        'skins': [len(snap['skins'] & (cat['skins'] - hs)), len(cat['skins'] - hs)],
         'recipes': [len(set(snap['recipes']) & cat['recipes']), len(cat['recipes'])],
         'skills': [len(set(snap['ranks']) & cat['nodes']), len(cat['nodes'])],
         'spec': [sum(snap['spec_levels'].values()), 100 * len(snap['spec_levels'])],
         'backpack': [len([i for i in bp['items'] if i['slot'] < (bp['max_items'] or 10 ** 9)]), bp['max_items']] if bp else [0, 0],
         'items': len(snap['items']),
-        'meta': load_json('meta.json'),
+        'meta': meta,
         'ownership': ({'skins': len(o.get('skins', [])), 'building': o['building'] if o.get('building') == 'all' else len(o.get('building', [])), 'taken': o.get('taken')} if (o := ownership.load()) else None),
     }
 
