@@ -1,43 +1,12 @@
 {
- "game_build": "26983797",
- "updated": "2026-12-01",
+ "game_build": "27415414",
+ "updated": "2026-12-17",
  "new": {
-  "items": 338,
-  "recipes": 127,
-  "building": 75,
-  "skins": 36,
-  "traits": 30
+  "items": 16,
+  "recipes": 0,
+  "building": 2,
+  "skins": 41,
+  "traits": 0
  },
- "new_traits": [
-  "Combat_CombatKeystone_PrescienceDuration98",
-  "Combat_CombatKeystone_SlowResistance5",
-  "Combat_CombatKeystone_SlowResistance23",
-  "Combat_CombatKeystone_SlowResistance50",
-  "Combat_CombatKeystone_SlowResistance72",
-  "Combat_CombatKeystone_SlowResistance87",
-  "Crafting_CraftingKeystone_NoDurabilityOnAugmenting98",
-  "Crafting_CraftingKeystone_BetterIceRefiningRate6",
-  "Crafting_CraftingKeystone_BetterIceRefiningRate50",
-  "Crafting_CraftingKeystone_VehicleAugmentSlots9",
-  "Crafting_CraftingKeystone_VehicleAugmentSlots81",
-  "Crafting_CraftingKeystone_UtilityAugmentSlots11",
-  "Exploration_ExplorationKeystone_VehicleTravelDeterioration47",
-  "Exploration_ExplorationKeystone_ColdSurvivalResistance4",
-  "Exploration_ExplorationKeystone_ColdSurvivalResistance21",
-  "Exploration_ExplorationKeystone_ColdSurvivalResistance61",
-  "Exploration_ExplorationKeystone_ColdSurvivalResistance86",
-  "Exploration_ExplorationKeystone_ColdSurvivalResistance99",
-  "Gathering_GatheringKeystone_SandCrawlerEfficiency92",
-  "Gathering_GatheringKeystone_IncreasedIceMiningYield6",
-  "Gathering_GatheringKeystone_IncreasedIceMiningYield19",
-  "Gathering_GatheringKeystone_IncreasedIceMiningYield51",
-  "Gathering_GatheringKeystone_IncreasedIceMiningYield69",
-  "Gathering_GatheringKeystone_IncreasedIceMiningYield88",
-  "Sabotage_ExplorationKeystone_SubFiefLimit4",
-  "Sabotage_SabotageKeystone_VendorSellPrice31",
-  "Sabotage_SabotageKeystone_VendorSellPrice56",
-  "Sabotage_SabotageKeystone_VendorSellPrice68",
-  "Sabotage_SabotageKeystone_VendorSellPrice92",
-  "Sabotage_SabotageKeystone_VendorSellPrice97"
- ]
+ "new_traits": []
 }

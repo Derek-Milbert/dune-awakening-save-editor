@@ -177,7 +177,7 @@ grids of slots. Everything here is staged immediately when you act on it.
 
 * **Click an item** to open its panel: change the **amount** (− / + / typed value / Min, Half, Double, Full stack;
   limited to the item's real stack size), set **durability** with the slider (or **Repair fully**), or **Remove** it.
-* **Click an empty backpack slot** (or *Add item…*) to add something: search all ~2,900 catalogued items (each with its picture and description), pick one,
+* **Click an empty backpack slot** (or *Add item…*) to add something: search all ~2,800 catalogued items (each with its picture and description), pick one,
   set the quantity and press **Add to backpack**. Amounts bigger than a stack are split over several slots.
 * New items go to the **backpack only**. Equip them in the game.
 

@@ -169,7 +169,8 @@ def main(src, loc_path=None, previous=None):
             if re.match(r'(Halloween)?Currenc|Solaris$', grp) or re.search(r'Currenc', ' '.join(tags)): e['c'] = 'currency'   # coins and event tokens
             if not name: e['u'] = 1                           # no in-game name found: shown as a tidied-up id
             if not name or PLACEHOLDER.search(e['n']): e['ph'] = 1   # unfinished / unused entry: hidden from the add list by default
-            if prev is not None and rid not in prev and not e.get('ph') and e['c'] != 'contract': e['new'] = 1   # unfinished entries and quest items are not "content"
+            released = prev is not None and rid in prev and prev[rid].get('u') and not e.get('u')       # existed unnamed before, now has its in-game name: newly released
+            if prev is not None and (rid not in prev or released) and not e.get('ph') and e['c'] != 'contract': e['new'] = 1   # unfinished entries and quest items are not "content"
             if tier is not None: e['t'] = tier
             if rar: e['r'] = rar
             if r.get('MaxDurability', 0) > 0: e['d'] = 1

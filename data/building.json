@@ -3238,8 +3238,7 @@
 "IsotopeGenerator_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamIsotopeGenerator_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamIsotopeGenerator_D"
 },
 "AmmoContainer_Patent": {
 "name": "Ammunition Chest",
@@ -3248,8 +3247,7 @@
 "AmmoContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamAmmoContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamAmmoContainer_D"
 },
 "MedicalContainer_Patent": {
 "name": "Medical Storage Bin",
@@ -3258,8 +3256,7 @@
 "MedicalContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamMedicalContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamMedicalContainer_D"
 },
 "ComponentsContainer_Patent": {
 "name": "Salvage Locker",
@@ -3268,8 +3265,7 @@
 "ComponentsContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamComponentsContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamComponentsContainer_D"
 },
 "SandContainer_Patent": {
 "name": "Sand Silo",
@@ -3278,8 +3274,7 @@
 "SandContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamSandContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamSandContainer_D"
 },
 "OreContainer_Patent": {
 "name": "Mineral Vault",
@@ -3288,8 +3283,7 @@
 "OreContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamOreContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamOreContainer_D"
 },
 "SchematicContainer_Patent": {
 "name": "Schematic Archive",
@@ -3298,8 +3292,7 @@
 "SchematicContainer_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamSchematicContainer_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamSchematicContainer_D"
 },
 "FastRefinery_Patent": {
 "name": "Rapid Refinery",
@@ -3308,8 +3301,7 @@
 "FastRefinery_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacChoamFastRefinery_D",
-"new": 1
+"i": "T_UI_IconMTXPlacChoamFastRefinery_D"
 },
 "Event_Fireplace_Patent": {
 "name": "Caladan Hallfire",
@@ -3318,8 +3310,7 @@
 "MTX_MovieTeaser_FirePlace_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlayerPropAtreMovieTeaserFirePlaceR_D",
-"new": 1
+"i": "T_UI_IconPlayerPropAtreMovieTeaserFirePlaceR_D"
 },
 "SuperCooler_Patent": {
 "name": "Industrial Cooling System",
@@ -3328,8 +3319,7 @@
 "SuperCooler_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXPlacWaterSBaseCooler_D",
-"new": 1
+"i": "T_UI_IconMTXPlacWaterSBaseCooler_D"
 },
 "MTX_Reception_Room_Patent": {
 "name": "Reception Hall",
@@ -3343,8 +3333,7 @@
 "MTX_ReceptionSet_Mural_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Wall_Reliefs_&_Artwork_pack_Patent": {
 "name": "MTX Wall Reliefs & Artwork pack",
@@ -3356,8 +3345,7 @@
 "MTX_ReceptionSet_WallRelief_Small_Placeable"
 ],
 "named": false,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Atreides_Deco_Set_Patent": {
 "name": "Atreides Decoration Set",
@@ -3370,8 +3358,7 @@
 "MTX_ReceptionSet_WallRelief_Small_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Kaitain_Bird_House_Patent": {
 "name": "Kaitain Bird House",
@@ -3380,8 +3367,7 @@
 "MTX_KaitanGardens_KaitanBirdhouse_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Kaitain_Gardens_Patent": {
 "name": "Kaitain Solido Garden",
@@ -3398,8 +3384,7 @@
 "MTX_KaitanGardens_Tree_Corner_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Kaitain_Topiary_pack_Patent": {
 "name": "Kaitain Topiary Pack",
@@ -3411,8 +3396,7 @@
 "MTX_KaitanGardens_Tree_Corner_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Leto_Ceiling_Light_Patent": {
 "name": "Atreides Ceiling Light",
@@ -3421,8 +3405,7 @@
 "MTX_AtreDecoSet_Light_Ceiling_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Board_Games_pack_Patent": {
 "name": "Board Games Pack",
@@ -3432,8 +3415,7 @@
 "MTX_Frem_FremKit_BoardGame_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Parlour_Games_Patent": {
 "name": "Parlour Games & Curiosities",
@@ -3443,8 +3425,7 @@
 "MTX_Frem_FremKit_BoardGame_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Jail_Building_Set_Patent": {
 "name": "Jail Building Kit",
@@ -3454,8 +3435,7 @@
 "Neut_JailSet_WaterPoint_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Leto_Flag_w._Flagpole_Patent": {
 "name": "Atreides Flagpole",
@@ -3464,8 +3444,7 @@
 "MTX_Atre_Flagpole_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Jail_Block_Patent": {
 "name": "Jail Block",
@@ -3475,8 +3454,7 @@
 "Neut_JailSet_WaterPoint_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Reception_Light_&_Carpet_pack_Patent": {
 "name": "MTX Reception Light & Carpet pack",
@@ -3486,8 +3464,7 @@
 "MTX_ReceptionSet_LightWall_Placeable"
 ],
 "named": false,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Kaitain_Large_Fountain_Patent": {
 "name": "Kaitain Large Fountain",
@@ -3496,8 +3473,7 @@
 "MTX_KaitanGardens_Fountain_Large_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Letos_Meeting_Room_Patent": {
 "name": "Duke Leto's Office",
@@ -3512,8 +3488,7 @@
 "MTX_ReceptionSet_LightWall_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Leto_Chair_&_Desk_pack_Patent": {
 "name": "MTX Leto Chair & Desk pack",
@@ -3523,8 +3498,7 @@
 "MTX_Atre_Movie_LargeDesk_Placeable"
 ],
 "named": false,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Kaitain_Small_Fountain_Patent": {
 "name": "Kaitain Small Fountain",
@@ -3533,8 +3507,7 @@
 "MTX_KaitanGardens_Fountain_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Dancer_Projections_pack_Patent": {
 "name": "Dancer Projections",
@@ -3544,8 +3517,7 @@
 "MTX_DancerMale_Hologram_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_WaterCrisis_Deco_Ice_Block_Patent": {
 "name": "Decorative Ice Block",
@@ -3554,8 +3526,7 @@
 "MTX_DecoIceBlock_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWaterSDecoIceBlockReward_D",
-"new": 1
+"i": "T_UI_IconMTXEnvPropWaterSDecoIceBlockReward_D"
 },
 "MTX_WaterCrisis_Deco_Painting_Patent": {
 "name": "Polar Bastion Painting",
@@ -3564,8 +3535,7 @@
 "MTX_DecoPainting_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWaterSDecoPaintingReward_D",
-"new": 1
+"i": "T_UI_IconMTXEnvPropWaterSDecoPaintingReward_D"
 },
 "MTX_WaterCrisis_Glowglobe_Lighting_Patent": {
 "name": "Arctic Glowglobe",
@@ -3574,8 +3544,7 @@
 "MTX_GlowglobeLighting_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWaterSGlowGlobeReward_D",
-"new": 1
+"i": "T_UI_IconMTXEnvPropWaterSGlowGlobeReward_D"
 },
 "MTX_WaterCrisis_Navigator_Sarcophagus_Patent": {
 "name": "Navigator’s Sarcophagus",
@@ -3584,8 +3553,7 @@
 "MTX_NavigatorSarcophagus_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MKT_Item_Furniture_Throne_MovieTickets_001": {
 "name": "MKT Item Furniture Throne Movie Tickets 001",
@@ -3593,8 +3561,7 @@
 "pieces": [
 "MTX_Env_Prop_MovieTeaser_Throne_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_WaterCrisis_Polar_Cap_Map_Table_Patent": {
 "name": "Polar Sink Map Table",
@@ -3603,8 +3570,7 @@
 "MTX_PolarCap_Map_Table_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWindPTableMapReward_D",
-"new": 1
+"i": "T_UI_IconMTXEnvPropWindPTableMapReward_D"
 },
 "MTX_Item_WallDeco_ReliefBig_AtreidesDeco_001": {
 "name": "MTX Item Wall Deco Relief Big Atreides Deco 001",
@@ -3612,8 +3578,7 @@
 "pieces": [
 "MTX_ReceptionSet_WallRelief_Big_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_WallDeco_ReliefSmall_AtreidesDeco_001": {
 "name": "MTX Item Wall Deco Relief Small Atreides Deco 001",
@@ -3621,8 +3586,7 @@
 "pieces": [
 "MTX_ReceptionSet_WallRelief_Small_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_Atreides_001": {
 "name": "MTX Item Deco Roof Spire Pack Atreides 001",
@@ -3630,8 +3594,7 @@
 "pieces": [
 "MTX_Atre_Sculpture_01_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_CHOAM_001": {
 "name": "MTX Item Deco Roof Spire Pack CHOAM 001",
@@ -3639,8 +3602,7 @@
 "pieces": [
 "MTX_Choam_Sculpture_01_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_Harkonnen_001": {
 "name": "MTX Item Deco Roof Spire Pack Harkonnen 001",
@@ -3648,8 +3610,7 @@
 "pieces": [
 "MTX_Hark_Sculpture_01_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Bush_KaitainGardens_001": {
 "name": "MTX Item Deco Bush Kaitain Gardens 001",
@@ -3658,8 +3619,7 @@
 "MTX_KaitanGardens_Bush_Placeable",
 "MTX_KaitanGardens_Bush_Corner_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Flowerbed_KaitainGardens_001": {
 "name": "MTX Item Deco Flowerbed Kaitain Gardens 001",
@@ -3668,8 +3628,7 @@
 "MTX_KaitanGardens_FlowerBed_Placeable",
 "MTX_KaitanGardens_FlowerBed_Corner_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_FountainLarge_KaitainGardens_001": {
 "name": "MTX Item Deco Fountain Large Kaitain Gardens 001",
@@ -3677,8 +3636,7 @@
 "pieces": [
 "MTX_KaitanGardens_Fountain_Large_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_FountainSmall_KaitainGardens_001": {
 "name": "MTX Item Deco Fountain Small Kaitain Gardens 001",
@@ -3686,8 +3644,7 @@
 "pieces": [
 "MTX_KaitanGardens_Fountain_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Tree_KaitainGardens_001": {
 "name": "MTX Item Deco Tree Kaitain Gardens 001",
@@ -3696,8 +3653,7 @@
 "MTX_KaitanGardens_Tree_Placeable",
 "MTX_KaitanGardens_Tree_Corner_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Furniture_Chair_LetoMeetingRoom_001": {
 "name": "MTX Item Furniture Chair Leto Meeting Room 001",
@@ -3705,8 +3661,7 @@
 "pieces": [
 "MTX_Leto_MeetingRoom_Chair_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Furniture_Desk_LetoMeetingRoom_001": {
 "name": "MTX Item Furniture Desk Leto Meeting Room 001",
@@ -3714,8 +3669,7 @@
 "pieces": [
 "MTX_Atre_Movie_LargeDesk_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_WallDeco_Seal_LetoMeetingRoom_001": {
 "name": "MTX Item Wall Deco Seal Leto Meeting Room 001",
@@ -3723,8 +3677,7 @@
 "pieces": [
 "MTX_Atre_LetosSeal_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_PS5_Placeable": {
 "name": "MTX PS5",
@@ -3732,8 +3685,7 @@
 "pieces": [
 "MTX_PS5_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Xbox_Placeable": {
 "name": "MTX Xbox",
@@ -3741,8 +3693,7 @@
 "pieces": [
 "MTX_Xbox_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_WallDeco_MuralLandsraad_ReceptionRoom_001": {
 "name": "MTX Item Wall Deco Mural Landsraad Reception Room 001",
@@ -3750,8 +3701,7 @@
 "pieces": [
 "MTX_Artwork_Landsraad_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_WallDeco_MuralEmperor_ReceptionRoom_001": {
 "name": "MTX Item Wall Deco Mural Emperor Reception Room 001",
@@ -3759,8 +3709,7 @@
 "pieces": [
 "MTX_Artwork_Emperor_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_Atreides_002": {
 "name": "MTX Item Deco Roof Spire Pack Atreides 002",
@@ -3768,8 +3717,7 @@
 "pieces": [
 "MTX_Atre_Sculpture_02_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Lighting_Ceiling_AtreidesDeco_001": {
 "name": "MTX Item Lighting Ceiling Atreides Deco 001",
@@ -3777,8 +3725,7 @@
 "pieces": [
 "MTX_AtreDecoSet_Light_Ceiling_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_SolidoDancerMale_ParlourGames_001": {
 "name": "MTX Item Deco Solido Dancer Male Parlour Games 001",
@@ -3786,8 +3733,7 @@
 "pieces": [
 "MTX_DancerMale_Hologram_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_SolidoDancerFemale_ParlourGames_001": {
 "name": "MTX Item Deco Solido Dancer Female Parlour Games 001",
@@ -3795,8 +3741,7 @@
 "pieces": [
 "MTX_DancerFemale_Hologram_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Furniture_Bed_PrisonBlock_001": {
 "name": "MTX Item Furniture Bed Prison Block 001",
@@ -3804,8 +3749,7 @@
 "pieces": [
 "Neut_JailSet_Bed_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_WaterPoint_PrisonBlock_001": {
 "name": "MTX Item Deco Water Point Prison Block 001",
@@ -3813,8 +3757,7 @@
 "pieces": [
 "Neut_JailSet_WaterPoint_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Ornamental_GameCheops_ParlourGames_001": {
 "name": "MTX Item Ornamental Game Cheops Parlour Games 001",
@@ -3822,8 +3765,7 @@
 "pieces": [
 "MTX_ParlorGames_KaitanCheops_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_CHOAM_002": {
 "name": "MTX Item Deco Roof Spire Pack CHOAM 002",
@@ -3831,8 +3773,7 @@
 "pieces": [
 "MTX_Choam_Sculpture_02_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Ornamental_GameDesert_ParlourGames_001": {
 "name": "MTX Item Ornamental Game Desert Parlour Games 001",
@@ -3840,8 +3781,7 @@
 "pieces": [
 "MTX_Frem_FremKit_BoardGame_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_FloorFlag_AtreidesDeco_001": {
 "name": "MTX Item Deco Floor Flag Atreides Deco 001",
@@ -3849,8 +3789,7 @@
 "pieces": [
 "MTX_Atre_Flagpole_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_RoofSpirePack_Harkonnen_002": {
 "name": "MTX Item Deco Roof Spire Pack Harkonnen 002",
@@ -3858,8 +3797,7 @@
 "pieces": [
 "MTX_Hark_Sculpture_02_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Carpet_ReceptionRoom_001": {
 "name": "MTX Item Deco Carpet Reception Room 001",
@@ -3867,8 +3805,7 @@
 "pieces": [
 "MTX_ReceptionSet_LargeCarpet_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Lighting_Ceiling_ReceptionRoom_001": {
 "name": "MTX Item Lighting Ceiling Reception Room 001",
@@ -3876,8 +3813,7 @@
 "pieces": [
 "MTX_ReceptionSet_Light_Ceiling_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Carpet_LetoMeetingRoom_001": {
 "name": "MTX Item Deco Carpet Leto Meeting Room 001",
@@ -3885,8 +3821,7 @@
 "pieces": [
 "MTX_Leto_MeetingRoom_Carpet_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "LingarBewtBust_Patent": {
 "name": "Bust of Lingar Bewt",
@@ -3895,15 +3830,13 @@
 "LingarBewtBust_Placeable"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWaterSBewtBustReward_D",
-"new": 1
+"i": "T_UI_IconMTXEnvPropWaterSBewtBustReward_D"
 },
 "MTX_Item_WallDeco_Painting_Generic_001": {
 "name": "MTX Item Wall Deco Painting Generic 001",
 "desc": "",
 "pieces": [],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Furniture_Chair_ReceptionRoom_001": {
 "name": "MTX Item Furniture Chair Reception Room 001",
@@ -3911,8 +3844,7 @@
 "pieces": [
 "MTX_ReceptionSet_Chair_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_WallDeco_MuralReception_ReceptionRoom_001": {
 "name": "MTX Item Wall Deco Mural Reception Reception Room 001",
@@ -3920,8 +3852,7 @@
 "pieces": [
 "MTX_ReceptionSet_Mural_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Deco_Carpet_AtreidesDeco_001": {
 "name": "MTX Item Deco Carpet Atreides Deco 001",
@@ -3929,8 +3860,7 @@
 "pieces": [
 "MTX_Atre_Movie_SmallCarpet_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_Item_Lighting_Wall_ReceptionRoom_001": {
 "name": "MTX Item Lighting Wall Reception Room 001",
@@ -3938,8 +3868,7 @@
 "pieces": [
 "MTX_ReceptionSet_LightWall_Placeable"
 ],
-"named": false,
-"new": 1
+"named": false
 },
 "MTX_JailBuildingSet_Patent": {
 "name": "MTX Jail Building Set",
@@ -3954,8 +3883,7 @@
 "MTX_Env_PB_Neut_JailSet_Wall_02"
 ],
 "named": false,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Reception_Building_Set_Patent": {
 "name": "Reception Hall Building Kit",
@@ -3972,8 +3900,7 @@
 "MTX_Env_PB_Choam_ReceptionSet_Window_Wide"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_Harkonnen_Extension_Building_Set_Patent": {
 "name": "Harkonnen Stronghold Building Extension",
@@ -3994,8 +3921,7 @@
 "MTX_Env_PB_Hark_WallRoundCorner_Int"
 ],
 "named": true,
-"i": "T_UI_IconPlacChoamWatercisternSmall01I_D",
-"new": 1
+"i": "T_UI_IconPlacChoamWatercisternSmall01I_D"
 },
 "MTX_WatershipperWindowEXtention_Patent": {
 "name": "Water Shipper Windows",
@@ -4005,7 +3931,24 @@
 "MTX_Player_PB_WaterS_Window_Tall"
 ],
 "named": true,
-"i": "T_UI_IconMTXEnvPropWaterSWindowTallReward_D",
+"i": "T_UI_IconMTXEnvPropWaterSWindowTallReward_D"
+},
+"MTX_Player_Prop_Arrak_Chair": {
+"name": "MTX Player Prop Arrak Chair",
+"desc": "",
+"pieces": [
+"MTX_Player_Prop_Arrak_Chair"
+],
+"named": false,
+"new": 1
+},
+"MTX_Player_Prop_Arrak_Desk": {
+"name": "MTX Player Prop Arrak Desk",
+"desc": "",
+"pieces": [
+"MTX_Player_Prop_Arrak_Desk"
+],
+"named": false,
 "new": 1
 }
 },
@@ -4811,6 +4754,8 @@
 "MTX_PhaedraPortrait_Placeable": "MTX Phaedra Portrait",
 "MTX_Player_PB_WaterS_Window_Tall": "Vertical Segmented Window",
 "MTX_Player_PB_WaterS_Window_Wide2": "Horizontal Segmented Window",
+"MTX_Player_Prop_Arrak_Chair": "MTX Player Prop Arrak Chair",
+"MTX_Player_Prop_Arrak_Desk": "MTX Player Prop Arrak Desk",
 "MTX_PolarCap_Map_Table_Placeable": "MTX Polar Cap Map Table",
 "MTX_ReceptionSet_Chair_Placeable": "MTX Reception Set Chair",
 "MTX_ReceptionSet_LargeCarpet_Placeable": "MTX Reception Set Large Carpet",

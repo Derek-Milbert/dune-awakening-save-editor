@@ -34,8 +34,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconConsumPotentThermoCapR_D",
-  "new": 1
+  "i": "T_UI_IconConsumPotentThermoCapR_D"
  },
  {
   "id": "B1C4_Unique_Consumable_T2_Recipe",
@@ -57,8 +56,7 @@
   "pool": null,
   "pools": [],
   "cat": "Melee",
-  "i": "T_UI_IconWpnMeleeHarkDagger01R5_DyePack_Tseida_01R_D",
-  "new": 1
+  "i": "T_UI_IconWpnMeleeHarkDagger01R5_DyePack_Tseida_01R_D"
  },
  {
   "id": "B1C4_Unique_Dirk2_Recipe",
@@ -95,8 +93,7 @@
   "pool": null,
   "pools": [],
   "cat": "Melee",
-  "i": "T_UI_IconWpnMeleeUniqueDualDaggerMikarrolR_D",
-  "new": 1
+  "i": "T_UI_IconWpnMeleeUniqueDualDaggerMikarrolR_D"
  },
  {
   "id": "B1C4_Unique_HarkAr1_Recipe",
@@ -107,8 +104,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueArMoritaniR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueArMoritaniR_D"
  },
  {
   "id": "B1C4_Unique_HarkAr2_Recipe",
@@ -132,8 +128,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnHeavyPistol_Unique_WydrasR_D",
-  "new": 1
+  "i": "T_UI_IconWpnHeavyPistol_Unique_WydrasR_D"
  },
  {
   "id": "B1C4_Unique_HeavyPistol2_Recipe",
@@ -157,8 +152,7 @@
   "pool": null,
   "pools": [],
   "cat": "Melee",
-  "i": "T_UI_IconWpnMeleeKindjal_Unique_TalgariR_D",
-  "new": 1
+  "i": "T_UI_IconWpnMeleeKindjal_Unique_TalgariR_D"
  },
  {
   "id": "B1C4_Unique_Kindjal2_Recipe",
@@ -182,8 +176,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnLMG_Unique_EcazR_D",
-  "new": 1
+  "i": "T_UI_IconWpnLMG_Unique_EcazR_D"
  },
  {
   "id": "B1C4_Unique_LMG2_Recipe",
@@ -207,8 +200,7 @@
   "pool": null,
   "pools": [],
   "cat": "Melee",
-  "i": "T_UI_IconWpnMeleeUniqueRapier_KenolaR_D",
-  "new": 1
+  "i": "T_UI_IconWpnMeleeUniqueRapier_KenolaR_D"
  },
  {
   "id": "B1C4_Unique_Rapier2_Recipe",
@@ -232,8 +224,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconTool1HChoamVehicleWeldingToolR_D",
-  "new": 1
+  "i": "T_UI_IconTool1HChoamVehicleWeldingToolR_D"
  },
  {
   "id": "B1C4_Unique_SMG1_Recipe",
@@ -244,8 +235,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueSmgThorvaldR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueSmgThorvaldR_D"
  },
  {
   "id": "B1C4_Unique_SMG2_Recipe",
@@ -269,8 +259,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueScattergun_KirabR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueScattergun_KirabR_D"
  },
  {
   "id": "B1C4_Unique_Sda1_Recipe",
@@ -281,8 +270,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnIconUniqueImotaR_D",
-  "new": 1
+  "i": "T_UI_IconWpnIconUniqueImotaR_D"
  },
  {
   "id": "B1C4_Unique_Shotgun1_Recipe",
@@ -293,8 +281,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnShotgun_Unique_WallachR_D",
-  "new": 1
+  "i": "T_UI_IconWpnShotgun_Unique_WallachR_D"
  },
  {
   "id": "B1C4_Unique_SmugDmr1_Recipe",
@@ -318,8 +305,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconToolStaticCompactor_Unique_CompacMoritaniR_D",
-  "new": 1
+  "i": "T_UI_IconToolStaticCompactor_Unique_CompacMoritaniR_D"
  },
  {
   "id": "B1C4_Unique_Sword1_Recipe",
@@ -330,8 +316,7 @@
   "pool": null,
   "pools": [],
   "cat": "Melee",
-  "i": "T_UI_IconWpnMeleeUniqueSword_VerniusR_D",
-  "new": 1
+  "i": "T_UI_IconWpnMeleeUniqueSword_VerniusR_D"
  },
  {
   "id": "B1C4_Unique_Sword2_Recipe",
@@ -355,8 +340,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueArSpinetteR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueArSpinetteR_D"
  },
  {
   "id": "B1C6_Unique_HarkAr2_Recipe",
@@ -367,8 +351,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueArThorvaldR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueArThorvaldR_D"
  },
  {
   "id": "B1C6_Unique_HeavyPistol1_Recipe",
@@ -379,8 +362,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnHeavyPistol_Unique_NovebrunsR_D",
-  "new": 1
+  "i": "T_UI_IconWpnHeavyPistol_Unique_NovebrunsR_D"
  },
  {
   "id": "B1C6_Unique_LMG2_Recipe",
@@ -391,8 +373,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnLMG_Unique_VarotaR_D",
-  "new": 1
+  "i": "T_UI_IconWpnLMG_Unique_VarotaR_D"
  },
  {
   "id": "B1C6_Unique_SMG1_Recipe",
@@ -403,8 +384,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueSmgMoritaniR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueSmgMoritaniR_D"
  },
  {
   "id": "B1C6_Unique_SMG2_Recipe",
@@ -415,8 +395,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueSmgSpinetteR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueSmgSpinetteR_D"
  },
  {
   "id": "B1C6_Unique_Scattergun1_Recipe",
@@ -427,8 +406,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueScattergun_VerniusR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueScattergun_VerniusR_D"
  },
  {
   "id": "B1C6_Unique_Scattergun2_Recipe",
@@ -439,8 +417,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnUniqueScattergun_TseidaR_D",
-  "new": 1
+  "i": "T_UI_IconWpnUniqueScattergun_TseidaR_D"
  },
  {
   "id": "B1C6_Unique_Sda1_Recipe",
@@ -451,8 +428,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnIconUniqueMarosR_D",
-  "new": 1
+  "i": "T_UI_IconWpnIconUniqueMarosR_D"
  },
  {
   "id": "B1C6_Unique_Shotgun1_Recipe",
@@ -463,8 +439,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnShotgun_Unique_NovebrunsR_D",
-  "new": 1
+  "i": "T_UI_IconWpnShotgun_Unique_NovebrunsR_D"
  },
  {
   "id": "B1C6_Unique_SmugDmr1_Recipe",
@@ -475,8 +450,7 @@
   "pool": null,
   "pools": [],
   "cat": "Ranged",
-  "i": "T_UI_IconWpnLongRifle_Unique_VarotaR_D",
-  "new": 1
+  "i": "T_UI_IconWpnLongRifle_Unique_VarotaR_D"
  },
  {
   "id": "Bloodsack_Unique_Durable_06_recipe",
@@ -520,8 +494,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCCBEngineR_D",
-  "new": 1
+  "i": "T_UI_IconVehCCBEngineR_D"
  },
  {
   "id": "BuggyLocomotion_Unique_ArmoredFastBreaks_6_Recipe",
@@ -532,8 +505,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCCBTreadsR_D",
-  "new": 1
+  "i": "T_UI_IconVehCCBTreadsR_D"
  },
  {
   "id": "BuggyMining_Unique_Polarcap_6_Recipe",
@@ -544,8 +516,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCCBMiningLaserR_D",
-  "new": 1
+  "i": "T_UI_IconVehCCBMiningLaserR_D"
  },
  {
   "id": "BuggyWaterStorage_Unique_1_Recipe",
@@ -556,8 +527,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconCCBWaterSUR_D",
-  "new": 1
+  "i": "T_UI_IconCCBWaterSUR_D"
  },
  {
   "id": "Combat_Hark_MedUnique02_Boots_recipe",
@@ -945,8 +915,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconWearChoamShield01R_D",
-  "new": 1
+  "i": "T_UI_IconWearChoamShield01R_D"
  },
  {
   "id": "DewReaper_1h_Unique_Compact_06_recipe",
@@ -1003,8 +972,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleShoesR_D"
  },
  {
   "id": "ExplorationSuit_Choam_06_Unique_Gloves_Recipe",
@@ -1015,8 +983,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleGlovesR_D"
  },
  {
   "id": "ExplorationSuit_Choam_06_Unique_Mask_Recipe",
@@ -1027,8 +994,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleHeadR_D"
  },
  {
   "id": "ExplorationSuit_Choam_06_Unique_Top_Recipe",
@@ -1039,8 +1005,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackMaask_MaleTopR_D"
  },
  {
   "id": "Fireballer_3_Recipe",
@@ -1112,8 +1077,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleShoesR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Heavy06_Unique_Bottom_Recipe",
@@ -1124,8 +1088,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleBottomR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleBottomR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Heavy06_Unique_Gloves_Recipe",
@@ -1136,8 +1099,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleGlovesR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Heavy06_Unique_Helmet_Recipe",
@@ -1148,8 +1110,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleHeadR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Heavy06_Unique_Top_Recipe",
@@ -1160,8 +1121,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackTsei_MaleTopR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Light06_Unique_Boots_Recipe",
@@ -1172,8 +1132,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleShoesR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Light06_Unique_Bottom_Recipe",
@@ -1184,8 +1143,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleBottomR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleBottomR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Light06_Unique_Gloves_Recipe",
@@ -1196,8 +1154,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleGlovesR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Light06_Unique_Helmet_Recipe",
@@ -1208,8 +1165,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleHeadR_D"
  },
  {
   "id": "InsulatedCryo_Combat_Light06_Unique_Top_Recipe",
@@ -1220,8 +1176,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackLindaren_MaleTopR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Heavy06_Unique_Boots_Recipe",
@@ -1232,8 +1187,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleShoesR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Heavy06_Unique_Bottom_Recipe",
@@ -1244,8 +1198,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleBottomR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleBottomR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Heavy06_Unique_Gloves_Recipe",
@@ -1256,8 +1209,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleGlovesR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Heavy06_Unique_Helmet_Recipe",
@@ -1268,8 +1220,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleHeadR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Heavy06_Unique_Top_Recipe",
@@ -1280,8 +1231,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_HeavyAmror_DyePackKenola_MaleTopR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Light06_Unique_Boots_Recipe",
@@ -1292,8 +1242,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleShoesR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Light06_Unique_Bottom_Recipe",
@@ -1304,8 +1253,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleBottomR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleBottomR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Light06_Unique_Gloves_Recipe",
@@ -1316,8 +1264,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleGlovesR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Light06_Unique_Helmet_Recipe",
@@ -1328,8 +1275,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleHeadR_D"
  },
  {
   "id": "Insulated_Combat_Choam_Light06_Unique_Top_Recipe",
@@ -1340,8 +1286,7 @@
   "pool": null,
   "pools": [],
   "cat": "Armor",
-  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_Rusher_DyePackMikarrol_MaleTopR_D"
  },
  {
   "id": "Kindjal_Unique_Blood_06_recipe",
@@ -1442,8 +1387,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconToolMiningTool_2h_UniqueKenolaR_D",
-  "new": 1
+  "i": "T_UI_IconToolMiningTool_2h_UniqueKenolaR_D"
  },
  {
   "id": "OrnithopterLightLocomotion_Unique_DragonflySpeedBoost_6_Recipe",
@@ -1454,8 +1398,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCOLWingsR_D",
-  "new": 1
+  "i": "T_UI_IconVehCOLWingsR_D"
  },
  {
   "id": "OrnithopterLightLocomotion_Unique_Speed_6_Recipe",
@@ -1477,8 +1420,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconCOLWaterSUR_D",
-  "new": 1
+  "i": "T_UI_IconCOLWaterSUR_D"
  },
  {
   "id": "OrnithopterMediumBoost_Unique_LessHeat_6_Recipe",
@@ -1500,8 +1442,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCMOBoostR_D",
-  "new": 1
+  "i": "T_UI_IconVehCMOBoostR_D"
  },
  {
   "id": "OrnithopterMediumLocomotion_Unique_Strafe_6_Recipe",
@@ -1523,8 +1464,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconCMOWaterSUR_D",
-  "new": 1
+  "i": "T_UI_IconCMOWaterSUR_D"
  },
  {
   "id": "OrnithopterTransportHull_Unique_Armored_6_Recipe",
@@ -1535,8 +1475,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCTOCockpitR_D",
-  "new": 1
+  "i": "T_UI_IconVehCTOCockpitR_D"
  },
  {
   "id": "OrnithopterTransportLocomotion_Unique_HighGlideSpeed_6_Recipe",
@@ -1547,8 +1486,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCTOLocomotionR_D",
-  "new": 1
+  "i": "T_UI_IconVehCTOLocomotionR_D"
  },
  {
   "id": "OrnithopterTransportLocomotion_Unique_Speed_6_Recipe",
@@ -1581,8 +1519,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconWearChoamPowerpack01R_D",
-  "new": 1
+  "i": "T_UI_IconWearChoamPowerpack01R_D"
  },
  {
   "id": "PowerPack_Unique_Regen_06_recipe",
@@ -1652,8 +1589,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCIGCCockpitR_D",
-  "new": 1
+  "i": "T_UI_IconVehCIGCCockpitR_D"
  },
  {
   "id": "SandcrawlerLocomotion_Unique_HeavydutyTracks_6_Recipe",
@@ -1664,8 +1600,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehCIGCTreadsR_D",
-  "new": 1
+  "i": "T_UI_IconVehCIGCTreadsR_D"
  },
  {
   "id": "SandcrawlerSpiceContainer_Unique_Capacity_6_Recipe",
@@ -1880,8 +1815,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleShoesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleShoesR_D"
  },
  {
   "id": "Stillsuit_Unique_ThermalSuit_06_Gloves_Recipe",
@@ -1892,8 +1826,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleGlovesR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleGlovesR_D"
  },
  {
   "id": "Stillsuit_Unique_ThermalSuit_06_Mask_Recipe",
@@ -1904,8 +1837,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleHeadR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleHeadR_D"
  },
  {
   "id": "Stillsuit_Unique_ThermalSuit_06_Top_Recipe",
@@ -1916,8 +1848,7 @@
   "pool": null,
   "pools": [],
   "cat": "Stillsuit",
-  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleTopR_D",
-  "new": 1
+  "i": "T_UI_IconClothWaterS_WarmsuiDyePackSlav_MaleTopR_D"
  },
  {
   "id": "T6_Augment_Acuracy1_Recipe",
@@ -2201,8 +2132,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModColdProtection_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModColdProtection_D"
  },
  {
   "id": "T6_Augment_Ch5_Armor2_Recipe",
@@ -2213,8 +2143,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModCryoDamageMitigation_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModCryoDamageMitigation_D"
  },
  {
   "id": "T6_Augment_Ch5_Armor3_Recipe",
@@ -2225,8 +2154,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModDashCostLessStamina_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModDashCostLessStamina_D"
  },
  {
   "id": "T6_Augment_Ch5_Armor4_Recipe",
@@ -2237,8 +2165,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModCryoDamageMitigation_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModCryoDamageMitigation_D"
  },
  {
   "id": "T6_Augment_Ch5_Armor5_Recipe",
@@ -2249,8 +2176,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModColdProtection_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModColdProtection_D"
  },
  {
   "id": "T6_Augment_Ch5_Armor6_Recipe",
@@ -2261,8 +2187,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModDashCostLessStamina_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModDashCostLessStamina_D"
  },
  {
   "id": "T6_Augment_Ch5_BR1_Recipe",
@@ -2286,8 +2211,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModCritDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModCritDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_ColdProtection1_Recipe",
@@ -2298,8 +2222,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModColdProtection_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModColdProtection_D"
  },
  {
   "id": "T6_Augment_Ch5_Fireballer1_Recipe",
@@ -2349,8 +2272,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModMagSize_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMagSize_D"
  },
  {
   "id": "T6_Augment_Ch5_LMG1_Recipe",
@@ -2374,8 +2296,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModShieldDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_Lasgun1_Recipe",
@@ -2399,8 +2320,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModMagSize_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMagSize_D"
  },
  {
   "id": "T6_Augment_Ch5_Maulapistol1_Recipe",
@@ -2424,8 +2344,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModAccuracy_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModAccuracy_D"
  },
  {
   "id": "T6_Augment_Ch5_Maulapistol3_Recipe",
@@ -2436,8 +2355,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModShieldDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee1_Recipe",
@@ -2461,8 +2379,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModStaminaBlk_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModStaminaBlk_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee3_Recipe",
@@ -2486,8 +2403,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModStaminaBlk_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModStaminaBlk_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee5_Recipe",
@@ -2498,8 +2414,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModStaminaAtk_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModStaminaAtk_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee6_Recipe",
@@ -2510,8 +2425,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModStaminaBlk_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModStaminaBlk_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee7_Recipe",
@@ -2522,8 +2436,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_Melee8_Recipe",
@@ -2534,8 +2447,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_RocketLauncher1_Recipe",
@@ -2572,8 +2484,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModShieldDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_Scattergun1_Recipe",
@@ -2597,8 +2508,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModCritDmg_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModCritDmg_D"
  },
  {
   "id": "T6_Augment_Ch5_Shotgun1_Recipe",
@@ -2622,8 +2532,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModRateofFire_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModRateofFire_D"
  },
  {
   "id": "T6_Augment_Ch5_Spitdart1_Recipe",
@@ -2647,8 +2556,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (weapon)",
-  "i": "T_UI_IconAugmentModReload_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModReload_D"
  },
  {
   "id": "T6_Augment_Ch5_Volume1_Recipe",
@@ -2659,8 +2567,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModVolume_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModVolume_D"
  },
  {
   "id": "T6_Augment_Damage1_Recipe",
@@ -3165,8 +3072,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModPowerPackRegen_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModPowerPackRegen_D"
  },
  {
   "id": "T6_Augment_Powerpack2_Recipe",
@@ -3177,8 +3083,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModPowerPackMaxPower_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModPowerPackMaxPower_D"
  },
  {
   "id": "T6_Augment_Powerpack3_Recipe",
@@ -3189,8 +3094,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModPowerPackRegen_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModPowerPackRegen_D"
  },
  {
   "id": "T6_Augment_Powerpack4_Recipe",
@@ -3201,8 +3105,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModPowerPackMaxPower_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModPowerPackMaxPower_D"
  },
  {
   "id": "T6_Augment_Range1_Recipe",
@@ -3395,8 +3298,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModShieldMitigation_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldMitigation_D"
  },
  {
   "id": "T6_Augment_Shield2_Recipe",
@@ -3407,8 +3309,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModShieldRecoveryRate_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldRecoveryRate_D"
  },
  {
   "id": "T6_Augment_Shield3_Recipe",
@@ -3419,8 +3320,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModShieldMitigation_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldMitigation_D"
  },
  {
   "id": "T6_Augment_Shield4_Recipe",
@@ -3431,8 +3331,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (armor)",
-  "i": "T_UI_IconAugmentModShieldRecoveryRate_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModShieldRecoveryRate_D"
  },
  {
   "id": "T6_Augment_Shielddamage1_Recipe",
@@ -3612,8 +3511,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModAscendSpeedSidewaysSpeed_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModAscendSpeedSidewaysSpeed_D"
  },
  {
   "id": "T6_Augment_Vehicle_Armor1_Recipe",
@@ -3624,8 +3522,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxArmor_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxArmor_D"
  },
  {
   "id": "T6_Augment_Vehicle_ColdProtection1_Recipe",
@@ -3636,8 +3533,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModColdProtectionBonus_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModColdProtectionBonus_D"
  },
  {
   "id": "T6_Augment_Vehicle_CrawlerHarvest1_Recipe",
@@ -3648,8 +3544,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModSandCrawlerHarvestSpeed_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModSandCrawlerHarvestSpeed_D"
  },
  {
   "id": "T6_Augment_Vehicle_Crawler_Wormthreat1_Recipe",
@@ -3660,8 +3555,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModSandwormThreat_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModSandwormThreat_D"
  },
  {
   "id": "T6_Augment_Vehicle_DurabilityRecovery1_Recipe",
@@ -3672,8 +3566,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D"
  },
  {
   "id": "T6_Augment_Vehicle_DurabilityRecovery2_Recipe",
@@ -3684,8 +3577,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxVehicleDurabilityRecoveryCost_D"
  },
  {
   "id": "T6_Augment_Vehicle_GroundHandling1_Recipe",
@@ -3696,8 +3588,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModGroundWheelGrip_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModGroundWheelGrip_D"
  },
  {
   "id": "T6_Augment_Vehicle_HeatReduction1_Recipe",
@@ -3708,8 +3599,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModHeatLoss_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModHeatLoss_D"
  },
  {
   "id": "T6_Augment_Vehicle_IceYield1_Recipe",
@@ -3720,8 +3610,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D"
  },
  {
   "id": "T6_Augment_Vehicle_IceYield2_Recipe",
@@ -3732,8 +3621,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModBuggyMiningAmountIceNodes_D"
  },
  {
   "id": "T6_Augment_Vehicle_InventorySlots1_Recipe",
@@ -3744,8 +3632,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModIncreasedInventorySlots_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModIncreasedInventorySlots_D"
  },
  {
   "id": "T6_Augment_Vehicle_InventoryVolume1_Recipe",
@@ -3756,8 +3643,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModIncreasedInventoryVolume_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModIncreasedInventoryVolume_D"
  },
  {
   "id": "T6_Augment_Vehicle_MaxDurability1_Recipe",
@@ -3768,8 +3654,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxDurability_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxDurability_D"
  },
  {
   "id": "T6_Augment_Vehicle_MaxHeat1_Recipe",
@@ -3780,8 +3665,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxHeat_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxHeat_D"
  },
  {
   "id": "T6_Augment_Vehicle_MaxHeat2_Recipe",
@@ -3792,8 +3676,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxHeat_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxHeat_D"
  },
  {
   "id": "T6_Augment_Vehicle_MiningYield1_Recipe",
@@ -3804,8 +3687,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModBuggyMiningAmount_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModBuggyMiningAmount_D"
  },
  {
   "id": "T6_Augment_Vehicle_MiningYield2_Recipe",
@@ -3816,8 +3698,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModBuggyMiningAmount_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModBuggyMiningAmount_D"
  },
  {
   "id": "T6_Augment_Vehicle_OverheatCooldown1_Recipe",
@@ -3828,8 +3709,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModOverheatCooldown_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModOverheatCooldown_D"
  },
  {
   "id": "T6_Augment_Vehicle_OverheatCooldown2_Recipe",
@@ -3840,8 +3720,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModOverheatCooldown_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModOverheatCooldown_D"
  },
  {
   "id": "T6_Augment_Vehicle_SandWormDetection1_Recipe",
@@ -3852,8 +3731,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModSandwormThreat_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModSandwormThreat_D"
  },
  {
   "id": "T6_Augment_Vehicle_ScanningRange1_Recipe",
@@ -3864,8 +3742,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModScanningRangeArea_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModScanningRangeArea_D"
  },
  {
   "id": "T6_Augment_Vehicle_TransportOrniSpeed1_Recipe",
@@ -3876,8 +3753,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModMaxEnginePower_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModMaxEnginePower_D"
  },
  {
   "id": "T6_Augment_Vehicle_WaterStorage1_Recipe",
@@ -3888,8 +3764,7 @@
   "pool": null,
   "pools": [],
   "cat": "Augment (vehicle)",
-  "i": "T_UI_IconAugmentModIncreasedWaterStorageCapacity_D",
-  "new": 1
+  "i": "T_UI_IconAugmentModIncreasedWaterStorageCapacity_D"
  },
  {
   "id": "T6_Augment_smg1_Recipe",
@@ -4013,8 +3888,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehOETreadwheelHullR_D",
-  "new": 1
+  "i": "T_UI_IconVehOETreadwheelHullR_D"
  },
  {
   "id": "TreadwheelLocomotion_Unique_SpikedTreads_6_Recipe",
@@ -4025,8 +3899,7 @@
   "pool": null,
   "pools": [],
   "cat": "Other",
-  "i": "T_UI_IconVehOETreadwheelLocomotionR_D",
-  "new": 1
+  "i": "T_UI_IconVehOETreadwheelLocomotionR_D"
  },
  {
   "id": "UniqueAr4_recipe",
